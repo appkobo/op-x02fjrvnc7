@@ -2,11 +2,12 @@
 """one-pagerビューア 組み立てスクリプト。
 使い方: python3 build.py <PDFのあるフォルダ> <出力フォルダ> <plan.json>
 PDFのフォルダには <id>.pdf を置く。載せるシートは plan.json の publish（plan.py が確認リストから作る）。
+公開範囲が「管理者」のシートは enc.js で暗号化して a/ に置く（keys.json が必要）。
 """
 import sys, os, re, json, shutil, hashlib, subprocess, unicodedata
 from PIL import Image, ImageDraw
 
-VERSION = "1.5"
+VERSION = "1.6"
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "src")
 PDFJS = os.path.join(HERE, "node_modules", "pdfjs-dist", "build")
@@ -54,6 +55,21 @@ def icon(size, path, maskable=False):
     im.save(path)
 
 
+def gitshow(path):
+    """公開中のサイト（origin/main）から1ファイル取り出す。なければ None"""
+    r = subprocess.run(["git", "-C", HERE, "show", "origin/main:" + path], capture_output=True)
+    return r.stdout if r.returncode == 0 else None
+
+
+def encrypt(data, dst):
+    tmp = dst + ".plain"
+    open(tmp, "wb").write(data)
+    try:
+        subprocess.run(["node", os.path.join(HERE, "enc.js"), os.path.join(HERE, "keys.json"), tmp, dst], check=True)
+    finally:
+        os.remove(tmp)
+
+
 def main():
     pdf_dir, out = sys.argv[1], sys.argv[2]
     if os.path.exists(out):
@@ -62,15 +78,36 @@ def main():
     os.makedirs(os.path.join(out, "lib"))
     os.makedirs(os.path.join(out, "html"))
     hmap = json.load(open(os.path.join(HERE, "html.json"), encoding="utf-8")) if os.path.exists(os.path.join(HERE, "html.json")) else {}
+    kp = os.path.join(HERE, "keys.json")
+    keys = json.load(open(kp, encoding="utf-8")) if os.path.exists(kp) else None
     plan = json.load(open(sys.argv[3], encoding="utf-8"))
-    sheets, index = [], {}
+    sheets, index, adm = [], {}, []
     order = [c["id"] for c in CATS]
-    for e in sorted(plan["publish"], key=lambda e: (order.index(e["cat"]), e["order"])):
+    entries = sorted(plan["publish"], key=lambda e: (order.index(e["cat"]), e["order"]))
+    if any(e.get("scope") == "adm" for e in entries):
+        if not keys:
+            sys.exit("管理者のみのシートがあるのに keys.json がない")
+        os.makedirs(os.path.join(out, "a"))
+        if any(e.get("scope") == "adm" and e["action"] == "keep" for e in entries):
+            subprocess.run(["git", "-C", HERE, "fetch", "-q", "--depth", "1", "origin", "main"], check=True)
+    for e in entries:
         sid, cat, name, sub, fn = e["id"], e["cat"], e["name"], e["sub"], e["title"]
+        is_adm = e.get("scope") == "adm"
+        if is_adm and e["action"] == "keep":
+            # 中身が変わっていない管理者のみのシートは、公開中の暗号化済みファイルをそのまま使う（元のPDFは要らない）
+            fid = e["fid"]
+            for ext, need in (("m", True), ("p", True), ("h", bool(e.get("hsig")))):
+                d = gitshow("a/%s.%s" % (fid, ext))
+                if d is None:
+                    if need:
+                        sys.exit("公開中のサイトに a/%s.%s がない（%s）" % (fid, ext, name))
+                    continue
+                open(os.path.join(out, "a", "%s.%s" % (fid, ext)), "wb").write(d)
+            adm.append(fid)
+            continue
         p = os.path.join(pdf_dir, sid + ".pdf")
         data = open(p, "rb").read()
         h = hashlib.sha1(data).hexdigest()[:8]
-        shutil.copy(p, os.path.join(out, "pdf", sid + ".pdf"))
         pages = page_texts(p)
         w, hgt = page_size(p)
         r = subprocess.run(["node", os.path.join(HERE, "toc.js"), p], capture_output=True)
@@ -79,7 +116,7 @@ def main():
         except Exception:
             toc = []
         # HTML版：そのPDFと同じ版から作ったと記録してあるものだけ使う（PDFが新しくなったら使わない）
-        hv = None
+        hv, hs = None, None
         hp = os.path.join(HERE, "html", sid + ".html")
         hm = hmap.get(sid)
         if hm and os.path.exists(hp) and hm.get("driveId") == e.get("driveId") and hm.get("modified") == e.get("modified"):
@@ -87,27 +124,51 @@ def main():
             hs = re.sub(r'<link[^>]*fonts\.(?:googleapis|gstatic)\.com[^>]*>', "", hs)      # 外部の書体は読み込まない（圏外でも待たされない）
             hs = hs.replace("<head>", '<head><meta name="robots" content="noindex, nofollow">', 1)
             if not re.search(r'(?:src|href)\s*=\s*["\'](?!#|data:)', hs):                      # 外部ファイル（画像など）を参照するものは使わない
-                open(os.path.join(out, "html", sid + ".html"), "w", encoding="utf-8").write(hs)
                 hv = hashlib.sha1(hs.encode("utf-8")).hexdigest()[:8]
-        sheets.append({"id": sid, "cat": cat, "name": name, "sub": sub, "n": len(pages),
-                       "w": w, "h": hgt, "v": h, "kb": round(len(data) / 1024), "toc": toc, "html": hv})
-        index[sid] = [clean(t) for t in pages]
+            else:
+                hs = None
+        meta = {"id": sid, "cat": cat, "name": name, "sub": sub, "n": len(pages),
+                "w": w, "h": hgt, "v": h, "kb": round(len(data) / 1024), "toc": toc, "html": hv}
+        text = [clean(t) for t in pages]
+        if is_adm:
+            # 管理者のみ：題名・検索用の本文・PDF・HTMLをすべて暗号化して置く。公開側の一覧（catalog.js / search.js）には載せない
+            fid = e["fid"]
+            encrypt(json.dumps(dict(meta, order=e["order"], text=text), ensure_ascii=False).encode("utf-8"), os.path.join(out, "a", fid + ".m"))
+            encrypt(data, os.path.join(out, "a", fid + ".p"))
+            if hs:
+                encrypt(hs.encode("utf-8"), os.path.join(out, "a", fid + ".h"))
+            adm.append(fid)
+            print("管理者のみ", sid, len(pages), "p", meta["kb"], "KB", "HTML" if hs else "")
+            continue
+        shutil.copy(p, os.path.join(out, "pdf", sid + ".pdf"))
+        if hs:
+            open(os.path.join(out, "html", sid + ".html"), "w", encoding="utf-8").write(hs)
+        sheets.append(meta)
+        index[sid] = text
+    if keys:
+        # 合言葉で暗号化された秘密鍵と、置いてあるファイルの一覧。どちらも見られてよいもの
+        os.makedirs(os.path.join(out, "a"), exist_ok=True)
+        json.dump({k: keys[k] for k in ("kid", "salt", "iter", "iv", "priv")}, open(os.path.join(out, "a", "key.json"), "w"))
+        json.dump({"items": adm}, open(os.path.join(out, "a", "index.json"), "w"))
     import datetime, zoneinfo
     updated = datetime.datetime.now(zoneinfo.ZoneInfo("Asia/Tokyo")).strftime("%Y.%m.%d %H:%M")
-    cat = {"version": VERSION, "updated": updated, "news": NEWS, "links": LINKS, "feedback": FEEDBACK, "cats": [c for c in CATS if any(x["cat"] == c["id"] for x in sheets)], "sheets": sheets}
+    cat = {"version": VERSION, "updated": updated, "news": NEWS, "links": LINKS, "feedback": FEEDBACK, "cats": [c for c in CATS if any(x["cat"] == c["id"] for x in sheets)], "allCats": CATS,
+           "admin": keys["kid"] if keys else None, "sheets": sheets}
     with open(os.path.join(out, "catalog.js"), "w", encoding="utf-8") as f:
         f.write("window.CATALOG=" + json.dumps(cat, ensure_ascii=False, separators=(",", ":")) + ";\n")
     with open(os.path.join(out, "search.js"), "w", encoding="utf-8") as f:
         f.write("window.SEARCH=" + json.dumps(index, ensure_ascii=False, separators=(",", ":")) + ";\n")
     for fn in ["pdf.min.js", "pdf.worker.min.js"]:
         shutil.copy(os.path.join(PDFJS, fn), os.path.join(out, "lib", fn))
-    for fn in ["index.html", "app.js", "style.css", "manifest.webmanifest", "robots.txt"]:
+    for fn in ["index.html", "app.js", "adm.js", "style.css", "manifest.webmanifest", "robots.txt"]:
         shutil.copy(os.path.join(SRC, fn), os.path.join(out, fn))
     icon(192, os.path.join(out, "icon-192.png"))
     icon(512, os.path.join(out, "icon-512.png"))
     icon(512, os.path.join(out, "icon-maskable.png"), maskable=True)
-    shell = ["./", "index.html", "app.js", "style.css", "catalog.js", "search.js", "lib/pdf.min.js",
+    shell = ["./", "index.html", "app.js", "adm.js", "style.css", "catalog.js", "search.js", "lib/pdf.min.js",
              "lib/pdf.worker.min.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"]
+    if keys:
+        shell += ["a/key.json", "a/index.json"]
     stamp = hashlib.sha1()
     for fn in shell[1:]:
         stamp.update(open(os.path.join(out, fn), "rb").read())

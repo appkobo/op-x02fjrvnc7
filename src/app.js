@@ -1,7 +1,7 @@
 /* one-pagerビューア 本体 */
 (function () {
   "use strict";
-  var C = window.CATALOG, SHEETS = C.sheets, BY = {};
+  var C = window.CATALOG, SHEETS = C.sheets.slice(), BY = {};
   SHEETS.forEach(function (s) { BY[s.id] = s; });
   var PDF_CACHE = "op-pdf-v1";
   var $ = function (id) { return document.getElementById(id); };
@@ -11,8 +11,7 @@
   /* ---------- 端末内の記録（お気に入り・最近・読んでいた位置） ---------- */
   var st = { fav: [], recent: [], pos: {}, fs: 0, usePdf: {}, posH: {} };
   try { var raw = JSON.parse(localStorage.getItem("op1") || "{}"); st.fav = raw.fav || []; st.recent = raw.recent || []; st.pos = raw.pos || {}; st.fs = [0, 1, 2].indexOf(raw.fs) >= 0 ? raw.fs : 0; st.usePdf = raw.usePdf || {}; st.posH = raw.posH || {}; } catch (e) {}
-  st.fav = st.fav.filter(function (i) { return BY[i]; });
-  st.recent = st.recent.filter(function (i) { return BY[i]; });
+  function known(i) { return !!BY[i]; }   // 管理者のみのシートは解錠するまで一覧にない。記録は消さず、出すときに絞る
   function save() { try { localStorage.setItem("op1", JSON.stringify(st)); } catch (e) {} }
 
   var toastT;
@@ -23,25 +22,46 @@
 
   /* ---------- PDFの取得と端末への保存 ---------- */
   var saved = {};
-  function pdfUrl(s) { return "pdf/" + s.id + ".pdf?v=" + s.v; }
-  function htmlUrl(s) { return "html/" + s.id + ".html?v=" + s.html; }
+  function pdfUrl(s) { return s.adm ? "a/" + s.adm + ".p" : "pdf/" + s.id + ".pdf?v=" + s.v; }
+  function htmlUrl(s) { return s.adm ? "a/" + s.adm + ".h" : "html/" + s.id + ".html?v=" + s.html; }
   function hasCaches() { return typeof caches !== "undefined"; }
   function refreshSaved() {
     if (!hasCaches()) return Promise.resolve();
     return caches.open(PDF_CACHE).then(function (c) { return c.keys(); }).then(function (keys) {
-      var sp = {}, sh = {};
+      var sp = {}, sh = {}, ap = {}, ah = {};
       keys.forEach(function (r) {
         var u = new URL(r.url), m = u.pathname.match(/\/pdf\/([^/]+)\.pdf$/), h = u.pathname.match(/\/html\/([^/]+)\.html$/);
+        var a = u.pathname.match(/\/a\/([0-9a-f]+)\.([pmh])$/);
+        if (a) { if (a[2] === "p") ap[a[1]] = true; if (a[2] === "h") ah[a[1]] = true; return; }   // 管理者のみ（暗号化されたまま保存）
         if (m && BY[m[1]] && u.searchParams.get("v") === BY[m[1]].v) sp[m[1]] = true;
         else if (m && !BY[m[1]]) caches.open(PDF_CACHE).then(function (c) { c.delete(r); });   // 収録から外したシートは端末からも消す
         if (h && BY[h[1]] && BY[h[1]].html && u.searchParams.get("v") === BY[h[1]].html) sh[h[1]] = true;
         else if (h) caches.open(PDF_CACHE).then(function (c) { c.delete(r); });                 // 古いHTML版も消す
       });
       saved = {};
-      SHEETS.forEach(function (s) { if (sp[s.id] && (!s.html || sh[s.id])) saved[s.id] = true; });
+      SHEETS.forEach(function (s) {
+        if (s.adm ? (ap[s.adm] && (!s.html || ah[s.adm])) : (sp[s.id] && (!s.html || sh[s.id]))) saved[s.id] = true;
+      });
     }).catch(function () {});
   }
   function fetchPdf(s) {
+    var p = fetchRaw(s);
+    return s.adm ? p.then(function (buf) { return ADM.open(admKey, buf); }) : p;   // 管理者のみのシートは端末の中で復号する
+  }
+  function cacheGet(url) {   // 端末に保存してあればそれを、なければ取りに行って保存する
+    var net = function (c) {
+      return fetch(url).then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        if (c) c.put(url, res.clone()).catch(function () {});
+        return res.arrayBuffer();
+      });
+    };
+    if (!hasCaches()) return net(null);
+    return caches.open(PDF_CACHE).then(function (c) {
+      return c.match(url).then(function (hit) { return hit ? hit.arrayBuffer() : net(c); });
+    }, function () { return net(null); });
+  }
+  function fetchRaw(s) {
     var url = pdfUrl(s);
     var net = function (cache) {
       return fetch(url).then(function (res) {
@@ -78,7 +98,7 @@
   function cardHtml(s) {
     var on = st.fav.indexOf(s.id) >= 0;
     return '<div class="card" role="button" tabindex="0" data-open="' + s.id + '"><span class="t"><span class="n">' + esc(s.name) +
-      '</span><span class="s">' + (s.sub ? esc(s.sub) + "・" : "") + s.n + "ページ" + (saved[s.id] ? '<i class="off">保存済</i>' : "") +
+      '</span><span class="s">' + (s.sub ? esc(s.sub) + "・" : "") + s.n + "ページ" + (s.adm ? '<i class="off adm">管理者のみ</i>' : "") + (saved[s.id] ? '<i class="off">保存済</i>' : "") +
       '</span></span><button class="st' + (on ? " on" : "") + '" data-star="' + s.id + '" aria-label="お気に入り' + (on ? "から外す" : "に入れる") + '">' + STAR + "</button></div>";
   }
   var EXT = '<svg viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg>';
@@ -96,7 +116,10 @@
   }
   function renderHome() {
     var h = "";
-    $("chips").innerHTML = [{ id: "all", name: "すべて" }].concat(C.cats).map(function (c) {
+    var CATS = cats(), nAdm = SHEETS.filter(function (s) { return s.adm; }).length;
+    if (chip !== "all" && chip !== "adm" && !CATS.some(function (c) { return c.id === chip; })) chip = "all";
+    if (chip === "adm" && !nAdm) chip = "all";
+    $("chips").innerHTML = [{ id: "all", name: "すべて" }].concat(nAdm ? [{ id: "adm", name: "管理者のみ" }] : [], CATS).map(function (c) {
       return '<button class="chip' + (chip === c.id ? " on" : "") + '" data-chip="' + c.id + '">' + esc(c.name) + "</button>";
     }).join("");
     $("qClear").hidden = !query;
@@ -119,22 +142,24 @@
       if (hits.length) h += '<div class="grp">本文（' + total + "ページ" + (total > 60 ? "、うち60件を表示" : "") + "）</div>" + hits.join("");
       if (!h) h = '<div class="empty">「' + esc(query) + "」は見つからなかった。<br>ひらがなでもカタカナでも探せる。</div>";
     } else if (chip === "all") {
-      h += '<p class="upd">最終更新：' + esc(C.updated) + "</p>";
+      h += '<p class="upd">最終更新：' + esc(C.updated) + (admKey ? "　／　管理者として表示中" : "") + "</p>";
       if (C.news && C.news.length) {
         h += '<div class="grp">News</div><div class="news">' + C.news.slice(0, 2).map(newsRow).join("") +
           (C.news.length > 2 ? '<button class="more" data-act="news">これまでのNewsを見る</button>' : "") + "</div>";
       }
-      h += group("お気に入り", st.fav.map(function (i) { return BY[i]; }));
-      h += group("最近見たもの", st.recent.filter(function (i) { return st.fav.indexOf(i) < 0; }).slice(0, 4).map(function (i) { return BY[i]; }));
-      C.cats.forEach(function (c) { h += group(c.name, SHEETS.filter(function (s) { return s.cat === c.id; })); });
+      h += group("お気に入り", st.fav.filter(known).map(function (i) { return BY[i]; }));
+      h += group("最近見たもの", st.recent.filter(known).filter(function (i) { return st.fav.indexOf(i) < 0; }).slice(0, 4).map(function (i) { return BY[i]; }));
+      CATS.forEach(function (c) { h += group(c.name, SHEETS.filter(function (s) { return s.cat === c.id; })); });
       if (C.links && C.links.length) {
         h += '<div class="grp">関連ツール</div><div class="cards">' + C.links.map(function (l) {
           return '<a class="card" href="' + esc(l.url) + '" target="_blank" rel="noopener"><span class="t"><span class="n">' + esc(l.name) + '</span><span class="s wrap">' + esc(l.sub) + '</span></span><span class="st">' + EXT + "</span></a>";
         }).join("") + "</div>";
       }
       if (C.feedback) h += '<button class="big ghost fb" data-act="feedback">ご意見・お問い合わせ</button>';
+    } else if (chip === "adm") {
+      h += group("管理者のみ", SHEETS.filter(function (s) { return s.adm; }));
     } else {
-      var c = C.cats.filter(function (x) { return x.id === chip; })[0];
+      var c = CATS.filter(function (x) { return x.id === chip; })[0];
       h += group(c.name, SHEETS.filter(function (s) { return s.cat === chip; }));
     }
     $("list").innerHTML = h;
@@ -222,7 +247,13 @@
     if (push) history.pushState({ s: id }, "", "#" + id);
     st.recent = [id].concat(st.recent.filter(function (i) { return i !== id; })).slice(0, 8); save();
     setLoading("読み込み中");
-    fetch(htmlUrl(s)).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); }).then(function () {
+    var load = s.adm
+      ? cacheGet(htmlUrl(s)).then(function (b) { return ADM.open(admKey, b); }).then(function (pt) {   // 復号した本文は保存せず、開いている間だけ持つ
+          if (cur !== my) return "";
+          my.blob = URL.createObjectURL(new Blob([pt], { type: "text/html;charset=utf-8" })); return my.blob;
+        })
+      : fetch(htmlUrl(s)).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.text(); }).then(function () { return new URL(htmlUrl(s), location.href).href; });
+    load.then(function (target) {
       if (cur !== my) return;
       hframe.onload = function () {
         if (cur !== my) return;
@@ -254,7 +285,7 @@
         if (term && q) { q.value = term; q.dispatchEvent(new Event("input", { bubbles: true })); }
         else if (st.posH[id]) w.scrollTo(0, st.posH[id]);
       };
-      hframe.contentWindow.location.replace(new URL(htmlUrl(s), location.href).href);   // 履歴を増やさずに読み込む
+      hframe.contentWindow.location.replace(target);   // 履歴を増やさずに読み込む
     }).catch(function (err) {
       if (cur !== my) return;
       console.warn(err);
@@ -317,6 +348,7 @@
     if (cur.html) {
       try { var y = Math.round(hframe.contentWindow.scrollY || 0); if (y > 0) st.posH[cur.s.id] = y; else delete st.posH[cur.s.id]; save(); } catch (e) {}
       hframe.onload = null; try { hframe.contentWindow.location.replace("about:blank"); } catch (e) {}
+      if (cur.blob) { try { URL.revokeObjectURL(cur.blob); } catch (e) {} }
     }
     if (cur.io) cur.io.disconnect();
     if (cur.task) { try { cur.task.cancel(); } catch (e) {} }
@@ -552,6 +584,12 @@
     if (fsb) { setFs(+fsb.dataset.fs); return; }
     var g = e.target.closest("[data-go]");
     if (g) { var pg = +g.dataset.go, fr = +g.dataset.f || 0; closePanel(); setTimeout(function () { scrollToPage(pg - 1, fr, false); flash(pg - 1); }, 60); return; }
+    if (e.target.id === "admOpen") { openAdm(false); return; }
+    if (e.target.id === "admRe") { openAdm(true); return; }
+    if (e.target.id === "admGo") { admUnlock(e.target); return; }
+    if (e.target.id === "admMake") { admMake(e.target); return; }
+    if (e.target.id === "admCopy") { admCopy(); return; }
+    if (e.target.id === "admLock") { admLock(); closePanel(); toast("ロックした"); return; }
     if (e.target.id === "saveAll") saveAll(e.target);
     if (e.target.id === "fbSend") sendFeedback(e.target);
     if (e.target.id === "fbOpen") { hidePanel(); openFeedback(cur ? cur.s.id : null); }
@@ -571,12 +609,15 @@
       "<h3>文字サイズ</h3>" + fsHtml() +
       "<h3>操作</h3><p>拡大はピンチ、ダブルタップ、右下の＋−。倍率の数字を押すと元に戻る。文字サイズは右上の「あ」からも変えられる。HTML版があるシートは、文字を大きくしても画面の幅で折り返す。右上の「PDF」「HTML」で表示を切り替えられる。目次の行をタップするとその項目へ移動する。前回読んでいたページから再開する。</p>" +
       "<h3>注意</h3><p>個人で作成した学習用のまとめで、内容の正確さを保証するものではない。診療に使うときは、各シートに記載の原典・最新のガイドライン・添付文書を確認すること。患者情報は入力・保存しない。</p>" +
+      "<h3>管理者</h3>" + (admKey
+        ? "<p>管理者として表示中。管理者のみのシートは " + SHEETS.filter(function (s) { return s.adm; }).length + "枚。ロックすると、この端末では合言葉を入れ直すまで開けなくなる。</p><button class=\"big ghost\" id=\"admLock\">ロックする</button>"
+        : "<p>管理者のみのシートは、合言葉を入れた端末でだけ開ける。</p><button class=\"big ghost\" id=\"admOpen\">管理者ページを開く</button>") +
       (C.feedback ? '<h3>ご意見・お問い合わせ</h3><p>内容の誤りや使いにくい点があれば知らせてください。</p><button class="big ghost" id="fbOpen">ご意見・お問い合わせを書く</button>' : "") +
       '<button class="big ghost" id="reload">最新版を確認して読み込み直す</button>' +
       '<p style="color:var(--mut);font-size:12px;margin-top:12px">最終更新 ' + esc(C.updated) + "　版 " + esc(C.version) + "</p>";
   }
   function openFeedback(preId) {
-    var opts = ['<option value="アプリ全体">アプリ全体（特定のページではない）</option>'].concat(SHEETS.map(function (s) {
+    var opts = ['<option value="アプリ全体">アプリ全体（特定のページではない）</option>'].concat(SHEETS.filter(function (s) { return !s.adm; }).map(function (s) {
       return '<option value="' + esc(s.name) + '"' + (preId === s.id ? " selected" : "") + ">" + esc(s.name) + "</option>";
     }));
     openPanel("<h2>ご意見・お問い合わせ</h2>" +
@@ -622,6 +663,104 @@
     })();
   }
 
+  /* ---------- 管理者のみのシート ----------
+     中身は暗号化して置いてあり、合言葉を入れた端末でだけ開ける。合言葉は保存しない。
+     解錠した鍵は「書き出せない鍵」としてこの端末のブラウザに置き、次からは入れ直さなくてよい。 */
+  var ADM = window.OPADM, admKey = null;
+  function cats() { return (C.allCats || C.cats).filter(function (c) { return SHEETS.some(function (s) { return s.cat === c.id; }); }); }
+  function idb(mode, fn) {
+    return new Promise(function (res, rej) {
+      var o; try { o = indexedDB.open("op-adm", 1); } catch (e) { rej(e); return; }
+      o.onupgradeneeded = function () { o.result.createObjectStore("k"); };
+      o.onerror = function () { rej(o.error); };
+      o.onsuccess = function () {
+        var db = o.result, tx = db.transaction("k", mode), rq = fn(tx.objectStore("k"));
+        tx.oncomplete = function () { db.close(); res(rq && rq.result); };
+        tx.onerror = tx.onabort = function () { db.close(); rej(tx.error); };
+      };
+    });
+  }
+  function admClear() {
+    SHEETS.forEach(function (s) { if (s.adm) { delete BY[s.id]; delete window.SEARCH[s.id]; } });
+    SHEETS = SHEETS.filter(function (s) { return !s.adm; }); NS = null;
+  }
+  function admLock() {
+    admKey = null; admClear();
+    idb("readwrite", function (st) { return st.delete("priv"); }).catch(function () {});
+    if (cur && cur.s.adm) goHome(); else renderHome();
+  }
+  function admLoad() {
+    var key = admKey;
+    return fetch("a/index.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (ix) {
+      return Promise.all(ix.items.map(function (fid) {
+        return cacheGet("a/" + fid + ".m").then(function (b) {
+          return ADM.open(key, b).then(function (pt) { return { fid: fid, m: JSON.parse(new TextDecoder().decode(pt)) }; }, function () { return { fid: fid, bad: true }; });
+        }, function () { return { fid: fid, miss: true }; });   // 圏外で未保存のものは出さない
+      })).then(function (rs) {
+        if (admKey !== key) return;
+        if (rs.length && rs.every(function (r) { return r.bad; })) { admLock(); toast("鍵が変わった。合言葉を入れ直してください"); return; }
+        admClear();
+        rs.filter(function (r) { return r.m; }).sort(function (a, b) { return a.m.order - b.m.order; }).forEach(function (r) {
+          var m = r.m; if (BY[m.id]) return;
+          var s = { id: m.id, cat: m.cat, name: m.name, sub: m.sub, n: m.n, w: m.w, h: m.h, v: m.v, kb: m.kb, toc: m.toc, html: m.html, adm: r.fid };
+          SHEETS.push(s); BY[s.id] = s; window.SEARCH[s.id] = m.text;
+        });
+        NS = null;
+        if (hasCaches()) {   // 置き場所から消えた古い暗号化ファイルを端末からも消す
+          var live = {}; ix.items.forEach(function (f) { live[f] = 1; });
+          caches.open(PDF_CACHE).then(function (c) { return c.keys().then(function (ks) { ks.forEach(function (r) { var a = new URL(r.url).pathname.match(/\/a\/([0-9a-f]+)\.[pmh]$/); if (a && !live[a[1]]) c.delete(r); }); }); }).catch(function () {});
+        }
+        return refreshSaved();
+      });
+    }).then(function () { if (!cur) renderHome(); }, function (e) { console.warn(e); });
+  }
+  function admInput(id, ph, ac) { return '<label class="fl">' + ph + '<input id="' + id + '" type="password" autocomplete="' + ac + '" autocapitalize="off" spellcheck="false"></label>'; }
+  function openAdm(remake) {
+    if (!ADM || !ADM.ok || typeof indexedDB === "undefined") { openPanel("<h2>管理者ページ</h2><p>このブラウザでは使えない。Chrome などの新しいブラウザで、https のアドレスから開いてください。</p>"); return; }
+    if (C.admin && !remake) {
+      openPanel("<h2>管理者ページ</h2><p>合言葉を入れると、管理者のみのシートがこの端末で開けるようになる。合言葉は保存されない。</p>" +
+        admInput("admPass", "合言葉", "current-password") + '<button class="big" id="admGo">開く</button>' +
+        '<button class="more" id="admRe">合言葉を作り直す（管理者向け）</button>');
+    } else {
+      openPanel("<h2>" + (C.admin ? "合言葉を作り直す" : "管理者ページの準備") + "</h2>" +
+        "<p>管理者だけが知る合言葉を決める。12文字以上で、他で使っていない長めの文（単語を4つ以上並べるなど）にする。置いてあるデータは誰でも取れるので、短い合言葉は総当たりで破られる。</p>" +
+        "<p>合言葉はこの画面の外に出ない。忘れると開けなくなり、作り直しになる。</p>" +
+        admInput("admP1", "合言葉", "new-password") + admInput("admP2", "もう一度", "new-password") +
+        '<button class="big" id="admMake">登録用コードを作る</button><div id="admOut"></div>');
+    }
+  }
+  function admUnlock(btn) {
+    var pass = $("admPass").value;
+    if (!pass) { toast("合言葉を入れてください"); return; }
+    btn.disabled = true; btn.textContent = "確認中";
+    fetch("a/key.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("net"); return r.json(); }).then(function (kj) {
+      return ADM.unlock(pass, kj).then(function (key) {
+        admKey = key;
+        idb("readwrite", function (st) { return st.put({ key: key, kid: kj.kid }, "priv"); }).catch(function () {});
+        if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
+        $("sheetBody").innerHTML = "<h2>開きました</h2><p>管理者のみのシートが一覧に出る（「管理者のみ」の印が付く）。この端末では次から合言葉は要らない。共用の端末では、使い終わったら「このアプリについて」からロックすること。</p>";
+        return admLoad();
+      }, function () { btn.disabled = false; btn.textContent = "開く"; toast("合言葉が違う"); });
+    }, function () { btn.disabled = false; btn.textContent = "開く"; toast("通信できる場所でもう一度"); });
+  }
+  function admMake(btn) {
+    var a = $("admP1").value.normalize("NFKC").trim(), b = $("admP2").value.normalize("NFKC").trim();
+    if (a.length < 12) { toast("12文字以上にしてください"); return; }
+    if (a !== b) { toast("2つの合言葉が一致しない"); return; }
+    btn.disabled = true; btn.textContent = "作成中";
+    ADM.setup(a).then(function (code) {
+      btn.hidden = true;
+      $("admOut").innerHTML = "<h3>登録用コード</h3><p>このコードをコピーして、Claudeとのチャットに貼って送る。登録が済むと、この合言葉で開けるようになる。コードに合言葉そのものは入っていない。</p>" +
+        '<label class="fl"><textarea id="admCode" rows="5" readonly></textarea></label><button class="big" id="admCopy">コードをコピー</button>';
+      $("admCode").value = code;
+    }, function () { btn.disabled = false; btn.textContent = "登録用コードを作る"; toast("作成できなかった"); });
+  }
+  function admCopy() {
+    var t = $("admCode"), done = function () { toast("コピーした"); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t.value).then(done, function () { t.select(); document.execCommand("copy"); done(); });
+    else { t.select(); document.execCommand("copy"); done(); }
+  }
+
   /* ---------- 画面の行き来（端末の「戻る」に対応） ---------- */
   window.addEventListener("popstate", function (e) {
     var s = e.state || {};
@@ -660,4 +799,12 @@
   renderHome();
   refreshSaved().then(function () { if (!cur) renderHome(); });
   if (m && BY[m[1]]) openSheet(m[1], m[2] ? +m[2] : null, true);
+  if (C.admin && ADM && ADM.ok && typeof indexedDB !== "undefined") {
+    idb("readonly", function (st) { return st.get("priv"); }).then(function (rec) {
+      if (!rec || !rec.key) return;
+      if (rec.kid !== C.admin) { idb("readwrite", function (st) { return st.delete("priv"); }).catch(function () {}); return; }   // 合言葉が作り直された
+      admKey = rec.key;
+      return admLoad().then(function () { if (m && !cur && BY[m[1]] && BY[m[1]].adm) openSheet(m[1], m[2] ? +m[2] : null, true); });
+    }).catch(function () {});
+  }
 })();
