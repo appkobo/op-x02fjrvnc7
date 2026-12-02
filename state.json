@@ -3,82 +3,98 @@
   "dm": {
    "driveId": "1orScihonVdefc152CCBPMAWNz_f7UyZN",
    "modified": "2026-11-23T22:44:25.799Z",
-   "name": "糖尿病"
+   "name": "糖尿病",
+   "scope": "pub"
   },
   "aki": {
    "driveId": "1eQTREh-z5MqSPP4Rokpb3Bn4d3P55Jgv",
    "modified": "2026-11-23T22:44:12.500Z",
-   "name": "AKI・薬剤性腎障害"
+   "name": "AKI・薬剤性腎障害",
+   "scope": "pub"
   },
   "pna": {
    "driveId": "1a5AiOMqDTz123R6kh-oc7pyHaNGFWQ50",
    "modified": "2026-11-23T22:44:49.539Z",
-   "name": "肺炎"
+   "name": "肺炎",
+   "scope": "pub"
   },
   "uti": {
    "driveId": "1PGdAHPuRANAfLxtip8yYrCSp9jzXI6yR",
    "modified": "2026-11-23T22:44:51.765Z",
-   "name": "尿路感染症"
+   "name": "尿路感染症",
+   "scope": "pub"
   },
   "hu": {
    "driveId": "1d0w-n2xJjI_x4o5Z2RSnGZnEqo5JvNx1",
    "modified": "2026-11-23T22:44:29.917Z",
-   "name": "血尿・腎生検・頻尿"
+   "name": "血尿・腎生検・頻尿",
+   "scope": "pub"
   },
   "ha": {
    "driveId": "1vzdOjAXAk6itoGkQ5ShYnVQe0CDKWMZ-",
    "modified": "2026-11-23T22:44:27.882Z",
-   "name": "頭痛"
-  },
-  "an": {
-   "driveId": "1RP6aBBXAp4Iamyfm1HddvrVASXfaltGj",
-   "modified": "2026-11-27T01:23:30.799Z",
-   "name": "神経性やせ症"
+   "name": "頭痛",
+   "scope": "pub"
   },
   "flow": {
    "driveId": "1XdPF39aWdTjAWvuRz2UWEOobgXsP_BUL",
    "modified": "2026-11-23T22:44:42.724Z",
-   "name": "腎臓診療フロー"
+   "name": "腎臓診療フロー",
+   "scope": "pub"
   },
   "ckd": {
    "driveId": "1nZeZuqQKUfRsYzFarpflKhXLAC06PUrJ",
    "modified": "2026-11-23T22:44:21.294Z",
-   "name": "CKD"
+   "name": "CKD",
+   "scope": "pub"
   },
   "kca": {
    "driveId": "1JMNHP0bL_F8WiIYU-aQwVvjvmjY0Mkiu",
    "modified": "2026-11-23T22:44:40.687Z",
-   "name": "K・Ca異常"
+   "name": "K・Ca異常",
+   "scope": "pub"
   },
   "na": {
    "driveId": "1hMhBZ75RZ-0rkGSY_t9elO38gfGh6O9M",
    "modified": "2026-11-23T22:44:44.999Z",
-   "name": "Na異常"
+   "name": "Na異常",
+   "scope": "pub"
   },
   "vol": {
    "driveId": "1O9MxEfgbYwrjtyTSlWzk-pdLmT8biV4W",
    "modified": "2026-11-23T22:44:53.569Z",
-   "name": "体液量・浮腫・利尿薬"
+   "name": "体液量・浮腫・利尿薬",
+   "scope": "pub"
   },
   "ie": {
    "driveId": "1Z7mQ4OBtGFxjEVm3SZ1pHPSwLwL48D69",
    "modified": "2026-11-23T22:44:38.894Z",
-   "name": "感染性心内膜炎"
+   "name": "感染性心内膜炎",
+   "scope": "pub"
   },
   "pleura": {
    "driveId": "1mHZ0S_icET8PXz6XKj9kYedsgpD1FjWw",
    "modified": "2026-11-23T22:44:47.105Z",
-   "name": "胸膜・肺の感染症"
+   "name": "胸膜・肺の感染症",
+   "scope": "pub"
   },
   "dem": {
    "driveId": "1NooINvPR_Jy0sIZKsNRIMq7RR6WrxBFD",
    "modified": "2026-11-23T22:44:23.371Z",
-   "name": "認知症"
+   "name": "認知症",
+   "scope": "pub"
   },
   "crbsi": {
    "driveId": "14-6ehAIdCQzdONiG4wels3bKReAkUSa6",
    "modified": "2026-11-25T12:46:19.335Z",
-   "name": "カテーテル関連血流感染症"
+   "name": "カテーテル関連血流感染症",
+   "scope": "pub"
+  },
+  "x154842": {
+   "driveId": "17htgz8EPXRBVtEW1ksPsvgEMB-B1Vrr2",
+   "modified": "2026-11-29T13:02:48.773Z",
+   "name": "薬剤耐性菌",
+   "scope": "pub"
   }
  }
 }

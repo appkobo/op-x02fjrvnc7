@@ -3,10 +3,10 @@
   python3 plan.py rows.json drive.json            → plan.json を書き、変更の有無を表示
   python3 plan.py --news plan.json                → 組み立ての前に news.json へ1行足す
   python3 plan.py --state plan.json               → 公開が成功したあと state.json を更新
-rows.json : 確認リストの行の配列（A列からO列まで、列の順のまま）。A〜G は [テーマ, エビデンス確認, ハルシネーション確認, A4版, スマホ版, iPad版, PDFは最新か]。
-            見出し行を必ず含める。「公開範囲」の列は見出しの名前で探す（今はO列。途中の空欄は null で埋めて列の位置を保つこと）
+rows.json : 確認リストの行の配列（A列からO列まで、列の順のまま）。A〜C は [テーマ, エビデンス確認, ハルシネーション確認]。「HTML版は最新か」の列は見出しの名前で探す。
+            見出し行を必ず含める。「公開範囲」の列は見出しの名前で探す（今はM列。途中の空欄は null で埋めて列の位置を保つこと）
 drive.json: Driveの検索結果の files の配列（id, title, parentId, modifiedTime を使う）
-掲載の基準: エビデンス確認＝済、ハルシネーション確認＝済、PDFは最新か＝最新 の3つがそろい、スマホ版PDFがDriveにあること。
+掲載の基準: エビデンス確認＝済、ハルシネーション確認＝済、HTML版は最新か＝最新 の3つがそろい、スマホ版PDFがDriveにあること。
 公開範囲  : 「公開範囲」の列が「管理者」の行は、公開側には出さず、暗号化して管理者のみに出す（済・最新でなくても出す。下書きを自分で見るため）。
             鍵（keys.json）が未登録のあいだは、管理者の行はどこにも出さない。
 """
@@ -31,8 +31,9 @@ def make(rows_p, drive_p):
     if not head or "公開範囲" not in head[0]:   # この列を読み落とすと、管理者のみのシートを公開してしまう。必ず止める
         print("changed: STOP（確認リストの見出しに「公開範囲」の列が見当たらない。A1:O200 を見出し行ごと読むこと）"); sys.exit(2)
     SC = head[0].index("公開範囲")
-    if head[0][:3] != ["テーマ", "エビデンス確認", "ハルシネーション確認"] or head[0][6] != "PDFは最新か":
+    if head[0][:3] != ["テーマ", "エビデンス確認", "ハルシネーション確認"] or "HTML版は最新か" not in head[0]:
         print("changed: STOP（確認リストの列の並びが変わっている。見出し: %s）" % "、".join(head[0][:8])); sys.exit(2)
+    LC = head[0].index("HTML版は最新か")   # 掲載の基準の3つ目。2026-12-03 Akaneの指示で「PDFは最新か」から変更。見出しの名前で探す
     rows = [r for r in allrows if r and r[0] and r[0] != "テーマ"]
     files = load(drive_p)
     kid = load(J("keys.json"))["kid"] if os.path.exists(J("keys.json")) else None
@@ -42,9 +43,9 @@ def make(rows_p, drive_p):
     by_theme = {s["theme"]: (i, s) for i, s in enumerate(conf["sheets"])}
     pub, blocked, unknown, nokey = [], [], [], []
     for r in rows:
-        r = list(r) + [None] * (SC + 8)
+        r = list(r) + [None] * (max(SC, LC) + 8)
         sc = "adm" if str(r[SC] or "").strip().startswith("管理者") else "pub"
-        theme, ok = r[0].strip(), (sc == "adm" or (r[1] == "済" and r[2] == "済" and r[6] == "最新"))
+        theme, ok = r[0].strip(), (sc == "adm" or (r[1] == "済" and r[2] == "済" and r[LC] == "最新"))
         if not ok:
             continue
         if sc == "adm" and not kid:      # 鍵がないうちは暗号化できない。公開側にも出さない
