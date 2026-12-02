@@ -240,49 +240,81 @@
     b.setAttribute("aria-label", h ? "PDFで表示する" : "HTML版で表示する");
     $("viewer").classList.toggle("hm", h); hframe.hidden = !h;
   }
-  /* 大きい表を読みやすくする。列が5つ以上の表は、文字の多い列がつぶれて縦長にならないよう表の幅を広げ、
-     画面の幅に収まらない表は左端の列を固定して横に動かせるようにする。元のHTMLは書き換えない（表示のときだけ） */
+  /* 表を読みやすくする（HTML版）。元のHTMLはA4の紙面用に列の幅を決めてあるので、スマホの幅では
+     短い見出しの列が1〜2文字幅につぶれたり、文字が欄からはみ出して重なったりする。そこで表示のときだけ、
+     1) 列の幅を中身に合わせて決め直し、2) それでも画面に収まらない表は左端の列を固定して横に動かせるようにする。
+     元のHTMLは書き換えない。欄を結合している表も、欄の位置を数え直して扱う */
   function fitTables(d) {
+    var W = d.defaultView, mw = d.getElementById("mw"); if (!mw) return;
     var tlen = function (c) {      // その欄でいちばん長い行の長さ（全角1、半角0.55）
       return (c.innerText || "").split("\n").reduce(function (m, l) {
-        var n = 0; for (var i = 0; i < l.length; i++) n += l.charCodeAt(i) < 0x2000 ? 0.55 : 1;
+        var n = 0; l = l.trim(); for (var i = 0; i < l.length; i++) n += l.charCodeAt(i) < 0x2000 ? 0.55 : 1;
         return Math.max(m, n);
       }, 0);
     };
-    Array.prototype.forEach.call(d.querySelectorAll("#mw .tw"), function (tw) {
-      var tb = tw.querySelector("table"); if (!tb || !tb.rows.length || !tw.clientWidth) return;
-      var rows = Array.prototype.slice.call(tb.rows), n = 0, span = false;
-      Array.prototype.forEach.call(rows[0].cells, function (c) { n += c.colSpan || 1; });
-      rows.forEach(function (r) { Array.prototype.forEach.call(r.cells, function (c) { if (c.rowSpan > 1 || c.colSpan > 1) span = true; }); });
-      tb.classList.remove("opw"); tw.classList.remove("opx", "opf"); tb.style.minWidth = "";
-      rows.forEach(function (r) { if (r.cells[0]) { r.cells[0].classList.remove("opl", "opn"); r.cells[0].style.maxWidth = ""; } });
-      if (n >= 5 && !span) {
-        var L = []; for (var i = 0; i < n; i++) L.push(0);
-        rows.forEach(function (r) { Array.prototype.forEach.call(r.cells, function (c, i) { L[i] = Math.max(L[i], tlen(c)); }); });
-        var em = parseFloat(d.defaultView.getComputedStyle(tb).fontSize) || 10, sum = 0;
-        L.forEach(function (l, i) { sum += (i === 0 ? Math.min(Math.max(l, 3), 6) : l <= 5 ? Math.max(l, 2) : Math.min(l, 11)) + 1.2; });
-        if (sum * em > tw.clientWidth) tb.style.minWidth = Math.round(sum * em) + "px";
+    var clear = /rgba\(0, 0, 0, 0\)|transparent/;
+    Array.prototype.forEach.call(mw.querySelectorAll("table"), function (tb) {
+      if (tb.querySelector("table") || !tb.rows.length) return;
+      var tw = tb.parentElement;
+      if (!tw.classList.contains("tw")) {      // 横に動かす枠がない表には枠を付ける
+        tw = d.createElement("div"); tw.className = "tw opq"; tb.parentNode.insertBefore(tw, tb); tw.appendChild(tb);
       }
-      var over = function () { return tb.offsetWidth > tw.clientWidth + 4; };
-      if (!over()) return;
-      if (!span) {                 // まず左端の列の折り返しを許す。それで収まり、縦にも伸びないなら横には動かさない
-        var h0 = tb.offsetHeight;
-        rows.forEach(function (r) { if (r.cells[0]) r.cells[0].classList.add("opn"); });
-        if (!over() && tb.offsetHeight <= h0 * 1.15) return;
-        rows.forEach(function (r) { if (r.cells[0]) r.cells[0].classList.remove("opn"); });
+      if (!tw.clientWidth) return;             // 閉じている項目の中。開いたときにやり直す
+      var rows = Array.prototype.slice.call(tb.rows), cells = [], occ = [], n = 0;
+      rows.forEach(function (r, ri) {          // 結合を数えて、各欄が何列目にあるかを出す
+        var ci = 0; occ[ri] = occ[ri] || [];
+        Array.prototype.forEach.call(r.cells, function (c) {
+          while (occ[ri][ci]) ci++;
+          var cs = c.colSpan || 1, rs = c.rowSpan || 1;
+          for (var y = 0; y < rs; y++) { occ[ri + y] = occ[ri + y] || []; for (var x = 0; x < cs; x++) occ[ri + y][ci + x] = 1; }
+          cells.push({ c: c, col: ci, cs: cs }); ci += cs; n = Math.max(n, ci);
+        });
+      });
+      tb.classList.remove("opw", "opa", "opt");
+      var fixed = W.getComputedStyle(tb).tableLayout === "fixed";   // 紙面用に列の幅を固定してある表。スマホでは文字がはみ出す
+      tb.classList.add("opt"); tw.classList.remove("opx", "opf"); tb.style.minWidth = "";
+      cells.forEach(function (x) { x.c.classList.remove("opl", "opn"); x.c.style.minWidth = ""; x.c.style.maxWidth = ""; if (x.c.dataset.opbg) { x.c.style.backgroundColor = ""; delete x.c.dataset.opbg; } });
+      var em = parseFloat(W.getComputedStyle(tb).fontSize) || 10, box = tw.clientWidth;
+      var L = [], rep = [], i;
+      for (i = 0; i < n; i++) { L.push(0); rep.push(null); }
+      cells.forEach(function (x) { if (x.cs === 1) { L[x.col] = Math.max(L[x.col], tlen(x.c)); if (!rep[x.col]) rep[x.col] = x.c; } });
+      // 手を入れるのは、はっきり読みにくい表だけ：文字が欄からはみ出して重なる／列が2文字ぶんもなく縦に並ぶ／
+      // 画面の幅に収まらない／列が5つ以上ある。それ以外の表は元のままにする
+      var span = cells.some(function (x) { return x.cs > 1 || (x.c.rowSpan || 1) > 1; });
+      var bad = fixed || (n >= 5 && !span) || tb.offsetWidth > box + 4 || cells.some(function (x) { return x.c.scrollWidth > x.c.clientWidth + 2; }) ||
+        rep.some(function (c, i) { return c && L[i] >= 3 && c.offsetWidth < 2.9 * em; });
+      if (!bad) return;
+      // 列ごとの最低の幅。短い語の列は1行に収まる幅、文の列は全角4文字ぶん
+      var need = L.map(function (l, i) { return l <= 0 ? 1.5 : l <= 7 ? l + 1.2 : (i === 0 ? 7.2 : 5.2); });
+      tb.classList.add("opa");                 // 紙面用の幅の指定をやめて、中身に合わせる
+      var sum = need.reduce(function (a, v) { return a + v; }, 0);
+      if (sum * em > box) {                    // どうしても収まらない。横に動かす前提で、文の列をゆったり取る
+        need = L.map(function (l, i) { return l <= 0 ? 1.5 : l <= 7 ? l + 1.2 : (i === 0 ? 7.2 : Math.min(l, 10) + 1.2); });
       }
-      tb.classList.add("opw"); tw.classList.add("opx");
-      if (span) return;            // 欄を結合している表は、左端の欄を取り違えるので固定しない
-      tw.classList.add("opf");
-      var lim = Math.round(tw.clientWidth * 0.36), wide = rows.some(function (r) { return r.cells[0] && r.cells[0].offsetWidth > lim; });
-      rows.forEach(function (r) {
-        var c = r.cells[0]; if (!c) return;
-        c.classList.add("opl");
-        if (wide) { c.classList.add("opn"); c.style.maxWidth = lim + "px"; }   // 固定する列が画面をふさがないよう、広すぎるときだけ折り返す
-        if (!c.style.backgroundColor && /rgba\(0, 0, 0, 0\)|transparent/.test(d.defaultView.getComputedStyle(c).backgroundColor)) {
-          var bg = d.defaultView.getComputedStyle(r).backgroundColor; c.style.backgroundColor = /rgba\(0, 0, 0, 0\)|transparent/.test(bg) ? "#fff" : bg;
+      rep.forEach(function (c, i) { if (c) c.style.minWidth = Math.round(need[i] * em) + "px"; });
+      if (tb.offsetWidth <= box + 4) return;
+      tb.classList.add("opw"); tw.classList.add("opx", "opf");
+      var lim = Math.round(box * 0.38), wide = cells.some(function (x) { return x.col === 0 && x.cs === 1 && x.c.offsetWidth > lim; });
+      cells.forEach(function (x) {
+        if (x.col !== 0 || x.cs !== 1) return;
+        var c = x.c; c.classList.add("opl");
+        if (wide) { c.classList.add("opn"); c.style.minWidth = c.style.maxWidth = lim + "px"; }   // 固定する列が画面をふさがないようにする
+        if (!c.style.backgroundColor && clear.test(W.getComputedStyle(c).backgroundColor)) {
+          var bg = W.getComputedStyle(c.parentElement).backgroundColor; c.style.backgroundColor = clear.test(bg) ? "#fff" : bg; c.dataset.opbg = "1";
         }
       });
+      if (tb.offsetWidth <= box + 4) { tw.classList.remove("opx", "opf"); tb.classList.remove("opw"); cells.forEach(function (x) { x.c.classList.remove("opl"); }); }
+    });
+  }
+  /* 紙面の下端に置く指定（出典など）が、スマホでは本文の上に重なる。本文の流れに戻す */
+  function unpin(d) {
+    var mw = d.getElementById("mw"); if (!mw) return;
+    Array.prototype.forEach.call(mw.querySelectorAll("div,p,footer,section,ul,table"), function (e) {
+      if (e.closest(".wtools,.svgw,svg")) return;
+      var cs = d.defaultView.getComputedStyle(e);
+      if ((cs.position === "absolute" || cs.position === "fixed") && (e.textContent || "").trim().length >= 20) {
+        e.style.setProperty("position", "static", "important"); e.style.setProperty("margin-top", "10px", "important");
+      }
     });
   }
   function openHtml(s, page, push, term) {
@@ -315,18 +347,23 @@
           // 幅に収まらない表：左端の列を固定して横に動かす（fitTables が印を付ける）
           "#mw table.opw{border-collapse:separate!important;border-spacing:0;border-top:.25mm solid #C9D6E0;border-left:.25mm solid #C9D6E0}" +
           "#mw table.opw th,#mw table.opw td{border-width:0 .25mm .25mm 0!important}" +
+          "#mw table.opt{table-layout:auto!important}" +
+          "#mw table.opa th,#mw table.opa td{width:auto!important}" +
           "#mw table .opn{white-space:normal!important;overflow-wrap:anywhere}" +
           "#mw table.opw .opl{position:sticky;left:0;z-index:1;box-shadow:3px 0 4px -2px rgba(0,0,0,.35)}" +
-          "#mw .tw.opx::after{content:'表は横に動かせる';display:block;position:sticky;left:0;font-size:11px;color:#6b7186;text-align:right;line-height:1.6}" +
+          "#mw .tw.opx::after{content:'表は横に動かせる';display:block;position:sticky;left:0;font-size:.8em;color:#6b7186;text-align:right;line-height:1.6}" +
           "#mw .tw.opx.opf::after{content:'表は横に動かせる（左の列は固定）'}";
         d.head.appendChild(stl);
         d.addEventListener("click", function (e) {
           var im = e.target.closest && e.target.closest("#mw .svgw img"); if (!im) return;
           im.closest(".svgw").classList.toggle("opz");
         });
-        fitTables(d); my.fit = function () { fitTables(d); };
-        d.addEventListener("toggle", function () { fitTables(d); }, true);   // 閉じていた項目を開いたときにも表を整える
-        w.addEventListener("resize", function () { fitTables(d); });
+        var fitT, fit = function () { unpin(d); fitTables(d); }, fitSoon = function () { clearTimeout(fitT); fitT = setTimeout(function () { if (cur === my) fit(); }, 80); };
+        fit(); my.fit = fit;
+        d.addEventListener("toggle", fitSoon, true);
+        d.addEventListener("click", fitSoon);                 // 閉じていた項目を開いたとき
+        w.addEventListener("resize", fitSoon);
+        if (w.MutationObserver && d.getElementById("mw")) new w.MutationObserver(fitSoon).observe(d.getElementById("mw"), { childList: true, subtree: true });   // ページ内の検索は本文を作り直すので、そのたびに整え直す
         var pad = function () { var t = d.querySelector(".wtools"); if (t) d.documentElement.style.scrollPaddingTop = (t.offsetHeight + 8) + "px"; };   // 上に固定された検索欄に見出しが隠れないようにする
         pad(); my.pad = pad;
         var h1 = d.querySelector(".wtop h1"); if (h1) h1.textContent = s.name + (s.sub ? "　" + s.sub : "");
