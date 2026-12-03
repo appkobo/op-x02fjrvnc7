@@ -18,7 +18,7 @@
 5. pdfs/ を作り、plan.json の publish について pdfs/<id>.pdf をそろえる。scope が adm（管理者のみ）で action が keep のものは不要（公開中の暗号化済みファイルを build.py が引き継ぐ）。
    - scope が pub で action が keep：`git fetch --depth 1 origin main` のあと `git show origin/main:pdf/<id>.pdf > pdfs/<id>.pdf`
    - action が add / update（scope によらない）：Drive から driveId のファイルをダウンロードして pdfs/<id>.pdf にコピー
-6. `python3 plan.py --news plan.json` → `bash publish.sh pdfs`。「PUBLISHED」が出れば公開できている。
+6. 公開の直前に `git fetch origin tools` し、origin/tools が進んでいたら `git pull --rebase origin tools` で取り込む（古い道具で組み立てて、新しい版のサイトを巻き戻さないため）。`python3 plan.py --news plan.json` → `bash publish.sh pdfs`。「PUBLISHED」が出れば公開できている。
 7. `python3 plan.py --state plan.json` → news.json と state.json を tools ブランチにコミットして push。
 8. Akaneに日本語（だ・である調）で短く報告：追加・更新・掲載をやめたシート名、基準は満たすがスマホ版PDFが見つからず載せられなかったもの（blocked）、設定になく「その他」に入れたもの（unknown）、公開範囲が変わったもの、鍵が未登録で出せなかった管理者の行（nokey）。
 
