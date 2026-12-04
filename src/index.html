@@ -58,6 +58,17 @@
   </div>
 </section>
 
+<!-- 計算 -->
+<section id="calc" class="view" hidden>
+  <header class="bar">
+    <button id="btnCalcBack" class="ic" aria-label="一覧に戻る"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="ttl"><b>計算</b><span>式と出典つき・圏外でも使える</span></div>
+    <button id="btnFs3" class="ic txt" aria-label="文字サイズ">あ</button>
+  </header>
+  <main id="calcMain"></main>
+  <div class="dock"><div id="calcTabs" class="chips ctabs" role="tablist"></div></div>
+</section>
+
 <!-- 下から出るパネル -->
 <div id="shade" hidden></div>
 <aside id="sheet" hidden>
@@ -70,6 +81,7 @@
 <script src="catalog.js"></script>
 <script src="search.js"></script>
 <script src="adm.js"></script>
+<script src="calc.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
