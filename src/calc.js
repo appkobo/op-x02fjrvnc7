@@ -38,7 +38,7 @@
     { id: "renal", name: "腎機能", sub: "CCr・eGFR", kw: "ccr クレアチニンクリアランス cockcroft gault egfr gfr 推算 クレアチニン シスタチン cys 腎機能 ckd 抗菌薬 用量 理想体重 補正体重 体表面積" },
     { id: "ldl", name: "LDL-C", sub: "Friedewald式", kw: "ldl ldl-c friedewald フリードワルド コレステロール non-hdl 脂質" },
     { id: "na", name: "補正Na", sub: "高血糖時", kw: "na ナトリウム 補正 高血糖 低ナトリウム 血糖 katz hillier" },
-    { id: "obes", name: "二次性肥満", sub: "ホルモン基礎値の評価", kw: "二次性肥満 内分泌性肥満 症候性肥満 肥満 ホルモン 甲状腺 tsh ft4 クッシング コルチゾール acth デキサメタゾン テストステロン 性腺 lh fsh pcos 多嚢胞性卵巣 amh gh igf 成長ホルモン インスリノーマ 低血糖 インスリン 偽性副甲状腺 pth カルシウム" }
+    { id: "obes", name: "肥満", sub: "肥満症の判定・二次性肥満", kw: "bmi 標準体重 肥満度 肥満症 高度肥満 内臓脂肪 腹囲 ウエスト 二次性肥満 内分泌性肥満 症候性肥満 肥満 ホルモン 甲状腺 tsh ft4 クッシング コルチゾール acth デキサメタゾン テストステロン 性腺 lh fsh pcos 多嚢胞性卵巣 amh gh igf 成長ホルモン インスリノーマ 低血糖 インスリン 偽性副甲状腺 pth カルシウム" }
   ];
 
   /* 入力欄 */
@@ -52,7 +52,7 @@
     tt: [0.01, 30, "総テストステロン", "ng/mL"], ftt: [0.1, 200, "遊離テストステロン", "pg/mL"], ttf: [0.001, 30, "総テストステロン", "ng/mL"],
     lh: [0.01, 300, "LH", "mIU/mL"], fsh: [0.01, 300, "FSH", "mIU/mL"], prl: [0.1, 5000, "プロラクチン", "ng/mL"],
     lhf: [0.01, 300, "LH", "mIU/mL"], fshf: [0.01, 300, "FSH", "mIU/mL"], prlf: [0.1, 5000, "プロラクチン", "ng/mL"],   // 女性用（基準値を男性と分けて覚える）
-    lhc: [0.1, 100, "LHのカットオフ", "mIU/mL"], lrc: [0.1, 10, "LH/FSH比のカットオフ", ""], bmi: [10, 90, "BMI", "kg/m²"], amh: [0.01, 50, "AMH", "ng/mL"], agef: [10, 60, "年齢", "歳"],
+    lhc: [0.1, 100, "LHのカットオフ", "mIU/mL"], lrc: [0.1, 10, "LH/FSH比のカットオフ", ""], waist: [40, 250, "ウエスト周囲長", "cm"], vfa: [1, 1000, "内臓脂肪面積", "cm²"], amh: [0.01, 50, "AMH", "ng/mL"], agef: [10, 60, "年齢", "歳"],
     igf: [1, 3000, "IGF-I", "ng/mL"], igfsd: [-10, 10, "IGF-IのSDスコア", "SD"],
     ins: [0.1, 5000, "インスリン", "μU/mL"], cpr: [0.01, 50, "Cペプチド", "ng/mL"], pro: [0.1, 10000, "プロインスリン", "pmol/L"],
     ca: [2, 20, "Ca", "mg/dL"], alb: [0.5, 7, "アルブミン", "g/dL"], pp: [0.3, 20, "リン", "mg/dL"], pth: [0.5, 10000, "intact PTH", "pg/mL"], egfrv: [1, 200, "eGFR", "mL/min/1.73m²"], vd: [1, 300, "25(OH)ビタミンD", "ng/mL"]
@@ -256,24 +256,6 @@
   function noref(keys) { var a = keys.filter(function (k) { return fl(k) === "noref"; }).map(function (k) { return RANGE[k][2]; }); return a.length ? '<div class="cr wait">' + esc(a.join("・")) + "の施設の基準値を入れると判定する</div>" : ""; }
   function badR(keys) { var a = keys.map(optBad).filter(Boolean); return a.length ? '<div class="cr warn">' + a.map(esc).join("<br>") + "</div>" : ""; }
 
-  var OB = [["thy", "甲状腺"], ["cush", "クッシング"], ["mhg", "男性性腺"], ["pcos", "PCOS"], ["gh", "GH"], ["ins", "インスリノーマ"], ["php", "偽性副甲状腺"]];
-  function obesForm() {
-    var d = V.ob || "thy";
-    var h = '<p class="rnote" style="grid-column:1/-1">肥満の原因になる内分泌疾患（内分泌性肥満）を、ホルモンの基礎値から見る。値と施設の基準値を入れると高低を判定する。基準値はこの端末に覚える（入れた値は覚えない）。</p>' +
-      '<div class="obsel" role="tablist" style="grid-column:1/-1">' + OB.map(function (o) { return '<button class="chip' + (d === o[0] ? " on" : "") + '" data-v="ob" data-x="' + o[0] + '">' + o[1] + "</button>"; }).join("") + "</div>";
-    if (d === "thy") h += refRow("tsh") + refRow("ft4");
-    if (d === "cush") h += refRow("cort") + refRow("acth") + field("dst", true) + field("ncort", true);
-    if (d === "mhg") h += refRow("tt") + field("ftt", true) + refRow("lh") + refRow("fsh") + refRow("prl", true);
-    if (d === "pcos") h += chk("mens", "月経周期の異常がある（稀発月経・無月経など）") + chk("pco", "超音波で多嚢胞卵巣がある（両側の卵巣に多数の小卵胞があり、少なくとも一方で2〜9mmの小卵胞が10個以上）") + chk("hir", "男性型多毛がある（modified Ferriman-Gallweyスコア6以上）") +
-      refRow("ttf") + refRow("lhf") + refRow("fshf") + seg("lha", [["ar", "アーキテクト"], ["el", "エクルーシス"], ["ot", "その他"]], "LH・FSHの測定系") +
-      (V.lha === "ot" ? field("lhc") + field("lrc") : "") + field("bmi") + field("amh", true) + field("agef", true) + seg("ama", [["ac", "アクセス・ルミパルス"], ["el", "エクルーシス"]], "AMHの測定系", true) +
-      refRow("prlf", true) + refRow("tsh", true);
-    if (d === "gh") h += refRow("igf") + field("igfsd", true) + chk("pit", "視床下部・下垂体の病気、その手術・放射線治療、頭部外傷のいずれかがある");
-    if (d === "ins") h += field("glu") + field("ins") + field("cpr") + field("pro", true);
-    if (d === "php") h += refRow("ca") + field("alb", true) + refRow("pp") + field("pth") + field("egfrv") + field("vd", true);
-    return h;
-  }
-
   function thyOut() {
     var w = need(["tsh", "ft4"]); if (w) return w;
     var nr = noref(["tsh", "ft4"]); if (nr) return flags(["tsh", "ft4"]) + nr;
@@ -339,7 +321,7 @@
   }
 
   function pcosOut() {
-    var h = badR(["lhc", "lrc", "bmi", "amh", "agef"]) + flags(["ttf", "lhf", "fshf", "prlf", "tsh"]);
+    var h = badR(["lhc", "lrc", "amh", "agef"]) + flags(["ttf", "lhf", "fshf", "prlf"]);
     /* 2. 多嚢胞卵巣 または AMH高値 */
     var amh = optBad("amh") ? null : num("amh"), age = optBad("agef") ? null : num("agef"), amhHi = null, amhTxt = "";
     if (amh !== null) {
@@ -352,12 +334,12 @@
     }
     /* 3. アンドロゲン過剰症 または LH高値 */
     var cut = V.lha === "ar" ? [7.1, 1.21] : V.lha === "el" ? [9.9, 1.51] : V.lha === "ot" ? [optBad("lhc") ? null : num("lhc"), optBad("lrc") ? null : num("lrc")] : [null, null];
-    var lh = num("lhf"), fsh = num("fshf"), bmi = optBad("bmi") ? null : num("bmi"), lhHi = null, lhTxt = "";
+    var lh = num("lhf"), fsh = num("fshf"), bmi = bmiVal(), lhHi = null, lhTxt = "";
     if (lh !== null && fsh !== null && !isNaN(lh) && !isNaN(fsh) && fsh > 0) {
       var r = lh / fsh;
       if (!V.lha) lhTxt = "LH/FSH比 " + r2(r) + "。LH・FSHの測定系を選ぶと判定する";
       else if (cut[0] === null || cut[1] === null) lhTxt = "LH/FSH比 " + r2(r) + "。その他の測定系では、LHとLH/FSH比のカットオフを入れる";
-      else if (bmi === null) lhTxt = "LH/FSH比 " + r2(r) + "。BMIを入れると判定する（肥満では判定のしかたが変わる）";
+      else if (bmi === null) lhTxt = "LH/FSH比 " + r2(r) + "。上の「肥満の判定」に身長・体重を入れると判定する（肥満では判定のしかたが変わる）";
       else {
         var ob = bmi >= 25; lhHi = ob ? r >= cut[1] : (lh >= cut[0] && r >= cut[1]);
         lhTxt = "LH " + n(lh) + "（カットオフ " + cut[0] + "）、LH/FSH比 " + r2(r) + "（カットオフ " + cut[1] + "）" + (ob ? "。BMI 25以上なので比だけで判定" : "") + "：" + (lhHi ? "LH高値" : "LH高値ではない");
@@ -373,7 +355,7 @@
     ];
     var all = c1 && c2 && c3, ex = [];
     if (fl("prlf") === "high") ex.push("プロラクチンが高い：高プロラクチン血症による月経異常を先に考える");
-    if (fl("tsh") === "high" || fl("tsh") === "low") ex.push("TSHが基準外：甲状腺疾患による月経異常を考える");
+    if (fl("tsh") === "high" || fl("tsh") === "low") ex.push("TSH（甲状腺の欄）が基準外：甲状腺疾患による月経異常を考える");
     var v = verdict(all ? "PCOSの診断基準（日産婦2024）の1〜3をすべて満たす" : "PCOSの診断基準の1〜3をすべては満たしていない", ul(items.concat(ex)) + '<p class="rnote">1〜3をすべて満たすものをPCOSとする。診断と治療は婦人科と相談する。</p>', all ? "pos" : "mid");
     return h + v + box("注意", ul(["LH高値は、LH基礎値とLH/FSH比がともに高いことで判定し、BMI 25以上では比だけでもよい。カットオフはアーキテクトでLH 7.1 mIU/mL・比1.21、エクルーシスでLH 9.9 mIU/mL・比1.51",
       "総テストステロンは測定系の基準範囲の上限で判定する", "AMH高値は多嚢胞卵巣の代わりに使えるが、AMH高値だけでPCOSとは診断できない。カットオフ（アクセス・ルミパルス）20〜29歳4.4、30〜39歳3.1 ng/mL、（エクルーシス）20〜29歳4.0、30〜39歳2.8 ng/mL",
@@ -430,8 +412,88 @@
       "アルブミンが4 g/dL未満のときは補正Caで見る"])) +
       src(["厚生労働省．指定難病236 偽性副甲状腺機能低下症（診断基準）．", "Payne RB, et al. Interpretation of serum calcium in patients with abnormal serum proteins. Br Med J. 1973;4:643-646."]);
   }
+  /* ---------- 肥満（1ページ）：肥満の判定 ＋ 二次性肥満（2026-12-04 Akaneの指示で1ページに） ---------- */
+  var HD = ["耐糖能障害（2型糖尿病・耐糖能異常など）", "脂質異常症", "高血圧", "高尿酸血症・痛風", "冠動脈疾患", "脳梗塞・一過性脳虚血発作", "非アルコール性脂肪性肝疾患",
+    "月経異常・女性不妊", "閉塞性睡眠時無呼吸症候群・肥満低換気症候群", "運動器疾患（変形性関節症：膝関節・股関節・手指関節、変形性脊椎症）", "肥満関連腎臓病"];
+  function bmiVal() { var h = optBad("ht") ? null : num("ht"), w = optBad("wt") ? null : num("wt"); return h && w ? w / Math.pow(h / 100, 2) : null; }
+  function bmiCls(b) { return b < 18.5 ? "低体重" : b < 25 ? "普通体重" : b < 30 ? "肥満（1度）" : b < 35 ? "肥満（2度）" : b < 40 ? "肥満（3度）・高度肥満" : "肥満（4度）・高度肥満"; }
+  /* 肥満の判定：{t: 見出し, tone, body} を返す（まとめと本文で共有） */
+  function judgeA() {
+    var b = bmiVal(); if (b === null) return null;
+    var ht = num("ht"), sw = 22 * Math.pow(ht / 100, 2), wc = optBad("waist") ? null : num("waist"), vf = optBad("vfa") ? null : num("vfa");
+    var nh = HD.filter(function (x, i) { return V["hd" + i]; }).length, L = [], t, tone;
+    L.push("BMI：" + n(num("wt")) + " ÷ (" + r2(ht / 100) + ")² = " + r1(b) + "　" + bmiCls(b));
+    L.push("標準体重（BMI 22）：22 × (" + r2(ht / 100) + ")² = " + r1(sw) + " kg（現在の体重との差 " + (num("wt") - sw >= 0 ? "+" : "") + r1(num("wt") - sw) + " kg）");
+    var susp = wc !== null && V.sex && wc >= (V.sex === "m" ? 85 : 90);
+    if (wc !== null) L.push(!V.sex ? "ウエスト周囲長は性別を選ぶと判定する" : susp ? "ウエスト周囲長 " + n(wc) + " cm（" + (V.sex === "m" ? "男性85" : "女性90") + " cm以上）：内臓脂肪蓄積を疑う。CTなどで内臓脂肪面積を測る" : "ウエスト周囲長 " + n(wc) + " cm：基準未満");
+    if (vf !== null) L.push("内臓脂肪面積 " + n(vf) + " cm²" + (vf >= 100 ? "（100以上）：内臓脂肪型肥満" : "（100未満）"));
+    L.push("肥満症の診断に必要な健康障害：" + (nh ? nh + "項目" : "チェックなし"));
+    var visc = vf !== null && vf >= 100, high = b >= 35;
+    if (b < 25) { t = "肥満ではない（BMI 25未満）"; tone = "neg"; L.push("BMI 25未満でも、内臓脂肪蓄積や高血圧・脂質異常・耐糖能異常を伴う病態（メタボリックシンドロームなど）はある"); }
+    else if (nh || visc) { t = (high ? "高度肥満症" : "肥満症") + "に該当"; tone = "pos"; L.push(nh && visc ? "健康障害があり、内臓脂肪型肥満でもある" : nh ? "健康障害を合併している" : "内臓脂肪型肥満は、健康障害がなくても肥満症と診断する"); if (!high) L.push("肥満症（高度肥満症でないもの）の減量目標は、3〜6か月で現体重の3%以上"); }
+    else { t = (high ? "高度肥満" : "肥満") + "（肥満症の基準は満たさない）"; tone = "mid"; L.push(susp && vf === null ? "ウエスト周囲長から内臓脂肪蓄積を疑う。内臓脂肪面積100 cm²以上なら肥満症" : "健康障害のチェックと、内臓脂肪の評価を確かめる"); }
+    if (b >= 25) L.push("二次性肥満（下の内分泌性のほか、薬剤性・遺伝性・視床下部性）を除いてから判定する");
+    return { t: t, tone: tone, body: ul(L.map(esc)) };
+  }
+  function outA() {
+    var w = need(["ht", "wt"]); if (w) return w;
+    var j = judgeA();
+    return verdict(esc(j.t), j.body, j.tone) +
+      box("注意", ul(["肥満：BMI 25以上。BMI 35以上を高度肥満とする", "肥満症：肥満のうち、肥満症の診断に必要な健康障害（11項目）を1つ以上合併するもの、または内臓脂肪型肥満（ウエスト周囲長で疑い、CTなどで内臓脂肪面積100 cm²以上）", "高度肥満症：高度肥満のうち、健康障害を合併するか内臓脂肪蓄積を認めるもの"])) +
+      src(["日本肥満学会編．肥満症診療ガイドライン2022．ライフサイエンス出版；2022．"]);
+  }
+  var OB = [["thy", "甲状腺機能低下症", ["tsh", "ft4"]], ["cush", "クッシング症候群", ["cort", "acth", "dst", "ncort"]], ["mhg", "男性の性腺機能低下症", ["tt", "ftt", "lh", "fsh", "prl"]],
+    ["pcos", "多嚢胞性卵巣症候群（PCOS）", ["mens", "pco", "hir", "ttf", "lhf", "fshf", "amh", "prlf"]], ["gh", "成人成長ホルモン分泌不全症", ["igf", "igfsd"]], ["ins", "インスリノーマ", ["glu", "ins", "cpr", "pro"]],
+    ["php", "偽性副甲状腺機能低下症", ["ca", "pp", "pth", "egfrv", "alb", "vd"]]];
+  var OPEN = {};
+  function shown(o) { return !(o[0] === "mhg" && V.sex === "f") && !(o[0] === "pcos" && V.sex === "m"); }
+  function entered(o) { return o[2].some(function (k) { return V[k] === true || (V[k] != null && V[k] !== "" && V[k] !== false); }); }
+  function secForm(d) {
+    if (d === "thy") return refRow("tsh") + refRow("ft4");
+    if (d === "cush") return refRow("cort") + refRow("acth") + field("dst", true) + field("ncort", true);
+    if (d === "mhg") return refRow("tt") + field("ftt", true) + refRow("lh") + refRow("fsh") + refRow("prl", true);
+    if (d === "pcos") return chk("mens", "月経周期の異常がある（稀発月経・無月経など）") + chk("pco", "超音波で多嚢胞卵巣がある（両側の卵巣に多数の小卵胞があり、少なくとも一方で2〜9mmの小卵胞が10個以上）") + chk("hir", "男性型多毛がある（modified Ferriman-Gallweyスコア6以上）") +
+      refRow("ttf") + refRow("lhf") + refRow("fshf") + seg("lha", [["ar", "アーキテクト"], ["el", "エクルーシス"], ["ot", "その他"]], "LH・FSHの測定系") +
+      (V.lha === "ot" ? field("lhc") + field("lrc") : "") + field("amh", true) + field("agef", true) + seg("ama", [["ac", "アクセス・ルミパルス"], ["el", "エクルーシス"]], "AMHの測定系", true) + refRow("prlf", true) +
+      '<p class="rnote" style="grid-column:1/-1">BMIは上の「肥満の判定」の身長・体重から、TSHは「甲状腺機能低下症」の欄から使う。</p>';
+    if (d === "gh") return refRow("igf") + field("igfsd", true) + chk("pit", "視床下部・下垂体の病気、その手術・放射線治療、頭部外傷のいずれかがある");
+    if (d === "ins") return field("glu") + field("ins") + field("cpr") + field("pro", true);
+    if (d === "php") return refRow("ca") + field("alb", true) + refRow("pp") + field("pth") + field("egfrv") + field("vd", true);
+  }
+  function obesForm() {
+    var h = '<div id="obSum" class="obsum" aria-live="polite"></div>' +
+      '<section class="obsec"><h3 class="csec">肥満の判定<span>肥満症診療ガイドライン2022</span></h3><div class="cgrid">' +
+      sexField() + field("ht") + field("wt") + field("waist", true) + field("vfa", true) + "</div>" +
+      '<details class="hdl"' + (OPEN.hd ? " open" : "") + ' data-sec="hd"><summary>肥満症の診断に必要な健康障害（あるものにチェック）</summary>' + HD.map(function (x, i) { return chk("hd" + i, (i + 1) + "．" + x); }).join("") + "</details>" +
+      '<div id="obA"></div></section>' +
+      '<h3 class="csec">二次性肥満<span>内分泌性肥満をホルモンの基礎値から見る</span></h3>' +
+      '<p class="rnote">値と施設の基準値を入れると高低を判定する。施設の基準値はこの端末に覚える（入れた値は覚えない）。' + (V.sex ? "性別に合わせて、性腺の欄は" + (V.sex === "m" ? "男性" : "女性（PCOS）") + "だけを出している。" : "") + "</p>";
+    OB.filter(shown).forEach(function (o) {
+      h += '<details class="obd" id="sec_' + o[0] + '" data-sec="' + o[0] + '"' + (OPEN[o[0]] ? " open" : "") + '><summary><span>' + o[1] + '</span><span class="obst" id="st_' + o[0] + '"></span></summary><div class="cgrid">' + secForm(o[0]) + '</div><div id="ob_' + o[0] + '"></div></details>';
+    });
+    return h;
+  }
   var OBO = { thy: thyOut, cush: cushOut, mhg: mhgOut, pcos: pcosOut, gh: ghOut, ins: insOut, php: phpOut };
-  function obesOut() { return OBO[V.ob || "thy"](); }
+  function vtitle(html) { var m = /<div class="vd ([a-z]*)"><h4>(.*?)<\/h4>/.exec(html); return m ? { tone: m[1], t: m[2] } : null; }
+  /* 1ページの中身を更新する（まとめ・肥満の判定・各疾患） */
+  function obesRefresh() {
+    var A = root.querySelector("#obA"); if (!A) return;
+    A.innerHTML = outA();
+    var rows = [], j = judgeA();
+    rows.push('<button class="osr ' + (j ? j.tone : "") + '" data-go="hd"><b>肥満の判定</b><span>' + (j ? "BMI " + r1(bmiVal()) + "　" + esc(j.t) : "身長・体重を入れる") + "</span></button>");
+    OB.filter(shown).forEach(function (o) {
+      var box2 = root.querySelector("#ob_" + o[0]), st = root.querySelector("#st_" + o[0]);
+      if (!entered(o)) { box2.innerHTML = '<div class="cr wait">値を入れると判定する</div>'; st.textContent = "未入力"; st.className = "obst"; return; }
+      var html = OBO[o[0]](), v = vtitle(html); box2.innerHTML = html;
+      st.textContent = v ? (v.tone === "pos" ? "要確認" : v.tone === "neg" ? "否定的" : "判定あり") : "入力中"; st.className = "obst " + (v ? v.tone : "");
+      rows.push('<button class="osr ' + (v ? v.tone : "") + '" data-go="' + o[0] + '"><b>' + o[1] + "</b><span>" + (v ? v.t : "入力が足りない") + "</span></button>");
+    });
+    var rest = OB.filter(shown).filter(function (o) { return !entered(o); }).map(function (o) { return o[1]; });
+    root.querySelector("#obSum").innerHTML = '<h4>まとめ</h4>' + rows.join("") + (rest.length ? '<p class="rnote">未入力：' + esc(rest.join("、")) + "</p>" : "");
+  }
+  function obesOut() { return ""; }   // 1ページの中身は obesRefresh が書く
+  /* 検算用：1つの疾患の判定だけを返す */
+  function obesOne(d) { return d === "a" ? outA() : OBO[d](); }
 
   var IMPL = { renal: [renalForm, renalOut], ldl: [ldlForm, ldlOut], na: [naForm, naOut], obes: [obesForm, obesOut] };
   var ALIAS = { ccr: "renal", egfr: "renal" };   // v1.9の確認用で使った #calc/ccr・#calc/egfr も開けるように
@@ -446,10 +508,11 @@
     }).join("");
     root.querySelector("#calcMain").innerHTML =
       '<h2 class="ch">' + esc(t.name) + "<span>" + esc(t.sub) + "</span></h2>" +
-      '<div class="cform">' + IMPL[curId][0]() + "</div>" +
+      '<div class="cform cf-' + curId + '">' + IMPL[curId][0]() + "</div>" +
       '<div id="calcOut" aria-live="polite">' + IMPL[curId][1]() + "</div>" +
       '<button class="big ghost" data-act="clear">入力を消す</button>' +
       '<p class="note">入力した値はこの端末にも保存しない（アプリを閉じると消える）。患者の氏名やIDは入れない。結果は目安であり、投与量などは添付文書・原典で確認する。</p>';
+    if (curId === "obes") obesRefresh();
     root.querySelector("#calcMain").scrollTop = 0;
   }
   /* 入力欄の組み直し（スクロール位置と、入力中の欄を保つ） */
@@ -457,7 +520,7 @@
     var m = root.querySelector("#calcMain"), st = m.scrollTop;
     root.querySelector(".cform").innerHTML = IMPL[curId][0](); refresh(); m.scrollTop = st;
   }
-  function refresh() { var o = root.querySelector("#calcOut"); if (o) o.innerHTML = IMPL[curId][1](); }
+  function refresh() { if (curId === "obes") { obesRefresh(); return; } var o = root.querySelector("#calcOut"); if (o) o.innerHTML = IMPL[curId][1](); }
   function init(el) {
     root = el;
     el.addEventListener("input", function (e) {
@@ -475,13 +538,20 @@
       var v = e.target.closest("[data-v]");
       if (v) {
         V[v.dataset.v] = v.dataset.x;
-        if (v.dataset.v === "ob" || v.dataset.v === "lha") { reform(); return; }   // 入力欄が変わるものは組み直す
+        if (v.dataset.v === "lha" || (v.dataset.v === "sex" && curId === "obes")) { reform(); return; }   // 入力欄が変わるものは組み直す
         Array.prototype.forEach.call(v.parentNode.children, function (b) { b.classList.toggle("on", b === v); });
         refresh(); return;
       }
+      var g = e.target.closest("[data-go]");
+      if (g) {   // まとめから、その欄へ移る（閉じていれば開く）
+        var sec = root.querySelector('[data-sec="' + g.dataset.go + '"]');
+        if (sec) { if (sec.tagName === "DETAILS") { sec.open = true; OPEN[g.dataset.go] = true; } (g.dataset.go === "hd" ? root.querySelector(".obsec") : sec).scrollIntoView({ block: "start", behavior: "smooth" }); }
+        return;
+      }
       var a = e.target.closest("[data-act]");
-      if (a && a.dataset.act === "clear") { V = { ob: V.ob }; render(); }   // 二次性肥満は見ていた疾患のまま
+      if (a && a.dataset.act === "clear") { V = {}; render(); }
     });
+    el.addEventListener("toggle", function (e) { var d = e.target.dataset && e.target.dataset.sec; if (d) OPEN[d] = e.target.open; }, true);   // 折りたたみの開閉を覚える（組み直しても保つ）
     el.addEventListener("keydown", function (e) {     // Enterで次の入力欄へ（片手で続けて入れられるように）
       if (e.key !== "Enter" || !(e.target.dataset.k || e.target.dataset.r)) return;
       var ins = Array.prototype.slice.call(el.querySelectorAll("input[data-k],input[data-r]")), i = ins.indexOf(e.target);
@@ -491,5 +561,5 @@
   }
 
   var CALC = window.CALC = { F: F, gfrCat: gfrCat, TOOLS: TOOLS, init: init, render: render, cur: function () { return curId; }, onTool: null,
-    _set: function (o) { V = o; }, _ref: function (o) { REF = o; }, _out: function (id) { return IMPL[ALIAS[id] || id][1](); } };   // _set/_out は検算用
+    _set: function (o) { V = o; }, _ref: function (o) { REF = o; }, _out: function (id) { return IMPL[ALIAS[id] || id][1](); }, _ob: obesOne };   // _set/_out は検算用
 })();
