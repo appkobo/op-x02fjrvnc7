@@ -114,19 +114,37 @@
     spans.forEach(function (sp) { if (sp[0] < p) return; out += esc(text.slice(p, sp[0])) + "<mark>" + esc(text.slice(sp[0], sp[1])) + "</mark>"; p = sp[1]; });
     return out + esc(text.slice(p));
   }
+  /* ---------- 計算（calc.js） ---------- */
+  var CALC_T = window.CALC ? window.CALC.TOOLS : [];
+  var CALC_I = '<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7h7M8.5 11.5h1M12 11.5h0M15.5 11.5h0M8.5 15h1M12 15h0M15.5 15h0M8.5 18h1M12 18h3.5"/></svg>';
+  function calcCard(t) {
+    return '<div class="card" role="button" tabindex="0" data-calc="' + t.id + '"><span class="t"><span class="n">' + esc(t.name) + '</span><span class="s">' + esc(t.sub) + '</span></span><span class="st">' + CALC_I + "</span></div>";
+  }
+  function openCalc(id, push) {
+    if (!window.CALC) return;
+    closeSheetDoc(); setLoading(null); showView("calc");
+    window.CALC.render(id);
+    if (push) history.pushState({ calc: window.CALC.cur() }, "", "#calc/" + window.CALC.cur());
+  }
+  if (window.CALC) {
+    window.CALC.init($("calc"));
+    window.CALC.onTool = function (id) { try { history.replaceState({ calc: id }, "", "#calc/" + id); } catch (e) {} };
+  }
   function renderHome() {
     var h = "";
     var CATS = cats(), nAdm = SHEETS.filter(function (s) { return s.adm; }).length;
     if (chip !== "all" && chip !== "adm" && !CATS.some(function (c) { return c.id === chip; })) chip = "all";
     if (chip === "adm" && !nAdm) chip = "all";
-    $("chips").innerHTML = [{ id: "all", name: "すべて" }].concat(nAdm ? [{ id: "adm", name: "管理者のみ" }] : [], CATS).map(function (c) {
-      return '<button class="chip' + (chip === c.id ? " on" : "") + '" data-chip="' + c.id + '">' + esc(c.name) + "</button>";
+    $("chips").innerHTML = [{ id: "all", name: "すべて" }].concat(CALC_T.length ? [{ id: "calc", name: "計算" }] : [], nAdm ? [{ id: "adm", name: "管理者のみ" }] : [], CATS).map(function (c) {
+      return '<button class="chip' + (chip === c.id ? " on" : "") + (c.id === "calc" ? " calc" : "") + '" data-chip="' + c.id + '">' + esc(c.name) + "</button>";
     }).join("");
     $("qClear").hidden = !query;
     var terms = norm(query).split(/\s+/).filter(Boolean);
     if (terms.length) {
       var titleHits = SHEETS.filter(function (s) { var n = norm(s.name + " " + s.sub); return terms.every(function (t) { return n.indexOf(t) >= 0; }); });
       h += group("シート", titleHits);
+      var calcHits = CALC_T.filter(function (t) { var n = norm(t.name + " " + t.sub + " " + t.kw); return terms.every(function (x) { return n.indexOf(x) >= 0; }); });
+      if (calcHits.length) h += '<div class="grp">計算</div><div class="cards">' + calcHits.map(calcCard).join("") + "</div>";
       var idx = searchIndex(), hits = [], total = 0;
       SHEETS.forEach(function (s) {
         idx[s.id].forEach(function (pt, pi) {
@@ -150,6 +168,7 @@
       h += group("お気に入り", st.fav.filter(known).map(function (i) { return BY[i]; }));
       h += group("最近見たもの", st.recent.filter(known).filter(function (i) { return st.fav.indexOf(i) < 0; }).slice(0, 4).map(function (i) { return BY[i]; }));
       CATS.forEach(function (c) { h += group(c.name, SHEETS.filter(function (s) { return s.cat === c.id; })); });
+      if (CALC_T.length) h += '<div class="grp">計算</div><div class="cards">' + CALC_T.map(calcCard).join("") + "</div>";
       if (C.links && C.links.length) {
         h += '<div class="grp">関連ツール</div><div class="cards">' + C.links.map(function (l) {
           return '<a class="card" href="' + esc(l.url) + '" target="_blank" rel="noopener"><span class="t"><span class="n">' + esc(l.name) + '</span><span class="s wrap">' + esc(l.sub) + '</span></span><span class="st">' + EXT + "</span></a>";
@@ -175,14 +194,18 @@
     var act = e.target.closest("[data-act]");
     if (act && act.dataset.act === "news") { openPanel("<h2>News</h2><div class=\"news\">" + C.news.map(newsRow).join("") + "</div>"); return; }
     if (act && act.dataset.act === "feedback") { openFeedback(null); return; }
+    var cc = e.target.closest("[data-calc]");
+    if (cc) { openCalc(cc.dataset.calc, true); return; }
     var o = e.target.closest("[data-open]");
     if (o) openSheet(o.dataset.open, o.dataset.page ? +o.dataset.page : null, true, o.dataset.page ? query.split(/\s+/)[0] : "");
   });
   $("list").addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && e.target.dataset.calc) { openCalc(e.target.dataset.calc, true); return; }
     if (e.key === "Enter" && e.target.classList.contains("card")) openSheet(e.target.dataset.open, null, true);
   });
   $("chips").addEventListener("click", function (e) {
     var b = e.target.closest("[data-chip]"); if (!b) return;
+    if (b.dataset.chip === "calc") { openCalc(window.CALC.cur(), true); return; }   // 「計算」は絞り込みではなく、計算の画面を開く
     chip = b.dataset.chip; query = ""; $("q").value = ""; renderHome(); $("homeMain").scrollTop = 0;
   });
   var qT;
@@ -219,6 +242,7 @@
   function showView(name) {
     $("home").hidden = name !== "home";
     $("viewer").hidden = name !== "viewer";
+    $("calc").hidden = name !== "calc";
   }
   function setLoading(msg, err) {
     var l = $("loading");
@@ -671,6 +695,8 @@
     openPanel("<h2>文字サイズ</h2>" + fsHtml() + "<p>一覧や説明の文字と、シートの文字の大きさが変わる。HTML版があるシートは画面の幅で折り返す。PDFのシートは拡大して開くので、幅に収まらないときは横にも動かして読む。</p>");
   });
   $("btnFs2").addEventListener("click", function () { $("btnFs").click(); });
+  $("btnFs3").addEventListener("click", function () { $("btnFs").click(); });
+  $("btnCalcBack").addEventListener("click", function () { if (history.state && history.state.calc) history.back(); else goHome(); });
   $("sheetBody").addEventListener("click", function (e) {
     var fsb = e.target.closest("[data-fs]");
     if (fsb) { setFs(+fsb.dataset.fs); return; }
@@ -858,11 +884,12 @@
     var s = e.state || {};
     if (!s.panel) hidePanel();
     if (s.s) { if (!cur || cur.s.id !== s.s) openSheet(s.s, null, false); }
-    else if (cur || !$("viewer").hidden) goHome();
+    else if (s.calc) { if ($("calc").hidden) openCalc(s.calc, false); }
+    else if (cur || !$("viewer").hidden || !$("calc").hidden) goHome();
   });
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") { if (!$("sheet").hidden) closePanel(); else if (cur) $("btnBack").click(); }
-    if (e.key === "/" && !cur && document.activeElement !== $("q")) { e.preventDefault(); $("q").focus(); }
+    if (e.key === "Escape") { if (!$("sheet").hidden) closePanel(); else if (cur) $("btnBack").click(); else if (!$("calc").hidden) $("btnCalcBack").click(); }
+    if (e.key === "/" && !cur && $("calc").hidden && document.activeElement !== $("q")) { e.preventDefault(); $("q").focus(); }
   });
 
   /* ---------- 起動 ---------- */
@@ -872,7 +899,7 @@
   }
   /* 新しい版が出ていたら、一覧を見ているときに1回だけ自動で読み込み直す */
   function checkFresh() {
-    if (cur || !$("sheet").hidden || !navigator.onLine) return;
+    if (cur || !$("sheet").hidden || !$("calc").hidden || !navigator.onLine) return;   // 計算の入力中は読み込み直さない
     fetch("catalog.js?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {
       var u = (t.match(/"updated":"([^"]*)"/) || [])[1], done = null;
       if (!u || u === C.updated || cur) return;
@@ -886,11 +913,12 @@
   setTimeout(checkFresh, 1200);
   document.addEventListener("visibilitychange", function () { if (!document.hidden) checkFresh(); });
   applyFs();
-  var m = location.hash.match(/^#([a-z0-9-]+)(?:\/(\d+))?$/);
+  var m = location.hash.match(/^#([a-z0-9-]+)(?:\/(\d+))?$/), mc = location.hash.match(/^#calc(?:\/([a-z]+))?$/);
   history.replaceState({}, "", location.pathname + location.search);
   renderHome();
   refreshSaved().then(function () { if (!cur) renderHome(); });
-  if (m && BY[m[1]]) openSheet(m[1], m[2] ? +m[2] : null, true);
+  if (mc) openCalc(mc[1] || "ccr", true);
+  else if (m && BY[m[1]]) openSheet(m[1], m[2] ? +m[2] : null, true);
   if (C.admin && ADM && ADM.ok && typeof indexedDB !== "undefined") {
     idb("readonly", function (st) { return st.get("priv"); }).then(function (rec) {
       if (!rec || !rec.key) return;

@@ -7,7 +7,7 @@ PDFのフォルダには <id>.pdf を置く。載せるシートは plan.json �
 import sys, os, re, json, shutil, hashlib, subprocess, unicodedata
 from PIL import Image, ImageDraw
 
-VERSION = "1.8.1"
+VERSION = "1.9"
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "src")
 PDFJS = os.path.join(HERE, "node_modules", "pdfjs-dist", "build")
@@ -160,12 +160,12 @@ def main():
         f.write("window.SEARCH=" + json.dumps(index, ensure_ascii=False, separators=(",", ":")) + ";\n")
     for fn in ["pdf.min.js", "pdf.worker.min.js"]:
         shutil.copy(os.path.join(PDFJS, fn), os.path.join(out, "lib", fn))
-    for fn in ["index.html", "app.js", "adm.js", "style.css", "manifest.webmanifest", "robots.txt"]:
+    for fn in ["index.html", "app.js", "adm.js", "calc.js", "style.css", "manifest.webmanifest", "robots.txt"]:
         shutil.copy(os.path.join(SRC, fn), os.path.join(out, fn))
     icon(192, os.path.join(out, "icon-192.png"))
     icon(512, os.path.join(out, "icon-512.png"))
     icon(512, os.path.join(out, "icon-maskable.png"), maskable=True)
-    shell = ["./", "index.html", "app.js", "adm.js", "style.css", "catalog.js", "search.js", "lib/pdf.min.js",
+    shell = ["./", "index.html", "app.js", "adm.js", "calc.js", "style.css", "catalog.js", "search.js", "lib/pdf.min.js",
              "lib/pdf.worker.min.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"]
     if keys:
         shell += ["a/key.json", "a/index.json"]
