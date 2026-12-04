@@ -35,8 +35,7 @@
   function n(x) { return String(+x); }     // 入力した数字をそのまま式に出す
 
   var TOOLS = [
-    { id: "ccr", name: "CCr", sub: "Cockcroft-Gault", kw: "ccr クレアチニンクリアランス cockcroft gault 腎機能 抗菌薬 用量 理想体重 補正体重" },
-    { id: "egfr", name: "eGFR", sub: "日本人の推算式", kw: "egfr gfr 推算 クレアチニン シスタチン cys 腎機能 ckd 体表面積" },
+    { id: "renal", name: "腎機能", sub: "CCr・eGFR", kw: "ccr クレアチニンクリアランス cockcroft gault egfr gfr 推算 クレアチニン シスタチン cys 腎機能 ckd 抗菌薬 用量 理想体重 補正体重 体表面積" },
     { id: "ldl", name: "LDL-C", sub: "Friedewald式", kw: "ldl ldl-c friedewald フリードワルド コレステロール non-hdl 脂質" },
     { id: "na", name: "補正Na", sub: "高血糖時", kw: "na ナトリウム 補正 高血糖 低ナトリウム 血糖 katz hillier" }
   ];
@@ -78,78 +77,77 @@
   function src(list) { return box("出典", "<ol>" + list.map(function (s) { return "<li>" + s + "</li>"; }).join("") + "</ol>"); }
 
   /* ---------- 各計算 ---------- */
-  function ccrForm() {
-    return sexField() + field("age") + field("wt") + field("scr") + field("ht", true) +
-      '<label class="ctg"><input type="checkbox" data-c="plus"' + (V.plus ? " checked" : "") + '><span>血清Crに0.2を足して計算する（下の注意を参照）</span></label>';
+  /* 腎機能：CCrとeGFRを同じ入力から同じ画面に出す（2026-12-04 Akaneの指示） */
+  function renalForm() {
+    return sexField() + field("age") + field("scr") + field("wt") + field("ht", true) + field("cys", true) +
+      '<label class="ctg"><input type="checkbox" data-c="plus"' + (V.plus ? " checked" : "") + '><span>CCrは血清Crに0.2を足して計算する（eGFRには使わない。下の注意を参照）</span></label>';
   }
-  function ccrOut() {
-    var w = need(["sex", "age", "wt", "scr"]); if (w) return w;
-    var fem = V.sex === "f", age = num("age"), wt = num("wt"), cr0 = num("scr"), cr = V.plus ? cr0 + 0.2 : cr0, ht = num("ht"), ob = optBad("ht");
+  function lines(a) { return a.map(function (c) { return "<p>" + esc(c) + "</p>"; }).join(""); }
+  function renalOut() {
+    var w = need(["sex", "age", "scr"]); if (w) return w + '<p class="rnote">体重を入れるとCCr、身長も入れると理想体重・補正体重でのCCrと体表面積で補正しないeGFR、シスタチンCを入れるとeGFRcysも出す。</p>';
+    var fem = V.sex === "f", age = num("age"), cr0 = num("scr"), cr = V.plus ? cr0 + 0.2 : cr0;
+    var wt = optBad("wt") ? null : num("wt"), ht = optBad("ht") ? null : num("ht"), cys = optBad("cys") ? null : num("cys");
+    var bad = [optBad("wt"), optBad("ht"), optBad("cys")].filter(Boolean);
     var sx = fem ? " × 0.85" : "", crs = V.plus ? "(" + n(cr0) + " + 0.2)" : n(cr0);
-    var h = "", calc = [];
-    var main = F.ccr(age, wt, cr, fem);
-    h += res("実体重で", r1(main), "mL/min", "", true);
-    calc.push("実体重：(140 − " + n(age) + ") × " + n(wt) + " ÷ (72 × " + crs + ")" + sx + " = " + r1(main));
-    if (ob) h += '<div class="cr warn">' + esc(ob) + "</div>";
-    else if (ht !== null) {
-      var ibw = F.ibw(ht, fem), ci = F.ccr(age, ibw, cr, fem), pct = wt / ibw * 100;
-      calc.push("理想体重：" + (fem ? "45.5" : "50") + " + 2.3 × (" + n(ht) + " − 152.4) ÷ 2.54 = " + r1(ibw) + " kg（実体重はその" + r0(pct) + "%）");
-      calc.push("理想体重で：(140 − " + n(age) + ") × " + r1(ibw) + " ÷ (72 × " + crs + ")" + sx + " = " + r1(ci));
-      if (ibw > 0) {
-        h += res("理想体重で", r1(ci), "mL/min", "理想体重 " + r1(ibw) + " kg");
-        if (wt > ibw) {
-          var ab = F.abw(wt, ibw), ca = F.ccr(age, ab, cr, fem);
-          h += res("補正体重で", r1(ca), "mL/min", "補正体重 " + r1(ab) + " kg");
-          calc.push("補正体重：" + r1(ibw) + " + 0.4 × (" + n(wt) + " − " + r1(ibw) + ") = " + r1(ab) + " kg");
-          calc.push("補正体重で：(140 − " + n(age) + ") × " + r1(ab) + " ÷ (72 × " + crs + ")" + sx + " = " + r1(ca));
+    var A = "", B = "", c1 = [], c2 = [];
+    /* CCr */
+    if (wt === null) A += '<div class="cr wait">体重を入れるとCCrを計算する</div>';
+    else {
+      var main = F.ccr(age, wt, cr, fem);
+      A += res("実体重で", r1(main), "mL/min", V.plus ? "血清Cr＋0.2で計算" : "", true);
+      c1.push("実体重：(140 − " + n(age) + ") × " + n(wt) + " ÷ (72 × " + crs + ")" + sx + " = " + r1(main));
+      if (ht !== null) {
+        var ibw = F.ibw(ht, fem), pct = wt / ibw * 100;
+        if (ibw > 0) {
+          var ci = F.ccr(age, ibw, cr, fem);
+          A += res("理想体重で", r1(ci), "mL/min", "理想体重 " + r1(ibw) + " kg");
+          c1.push("理想体重：" + (fem ? "45.5" : "50") + " + 2.3 × (" + n(ht) + " − 152.4) ÷ 2.54 = " + r1(ibw) + " kg（実体重はその" + r0(pct) + "%）");
+          c1.push("理想体重で：(140 − " + n(age) + ") × " + r1(ibw) + " ÷ (72 × " + crs + ")" + sx + " = " + r1(ci));
+          if (wt > ibw) {
+            var ab = F.abw(wt, ibw), ca = F.ccr(age, ab, cr, fem);
+            A += res("補正体重で", r1(ca), "mL/min", "補正体重 " + r1(ab) + " kg");
+            c1.push("補正体重：" + r1(ibw) + " + 0.4 × (" + n(wt) + " − " + r1(ibw) + ") = " + r1(ab) + " kg");
+            c1.push("補正体重で：(140 − " + n(age) + ") × " + r1(ab) + " ÷ (72 × " + crs + ")" + sx + " = " + r1(ca));
+          }
+          A += '<p class="rnote">実体重は理想体重の' + r0(pct) + "%" + (pct >= 120 ? "。肥満では実体重を使うと高めに出やすい" : pct < 100 ? "。実体重が理想体重より少ないので、理想体重で計算すると高めに出る" : "") + "。</p>";
         }
-        h += '<p class="rnote">実体重は理想体重の' + r0(pct) + "%" + (pct >= 120 ? "。肥満では実体重を使うと高めに出やすい" : pct < 100 ? "。実体重が理想体重より少ないので、理想体重で計算すると高めに出る" : "") + "。</p>";
       }
-    } else h += '<p class="rnote">身長を入れると、理想体重・補正体重での値も出す。</p>';
-    return h + box("計算（代入した数字）", calc.map(function (c) { return "<p>" + esc(c) + "</p>"; }).join("")) +
-      box("式", "<p>CCr（mL/min）＝（140 − 年齢）× 体重 ÷（72 × 血清Cr）　女性は × 0.85</p><p>理想体重（Devine）：男性 50、女性 45.5 kg ＋ 2.3 kg ×（身長 − 152.4 cm）÷ 2.54</p><p>補正体重：理想体重 ＋ 0.4 ×（実体重 − 理想体重）</p>") +
-      box("注意", "<ul><li>この式はJaffe法の血清Crで作られた。日本の酵素法の値はJaffe法より約0.2 mg/dL低いため、薬の投与設計では酵素法の値に0.2を足して計算することがある。足すかどうかは添付文書・施設の取り決めに従う。</li>" +
-        "<li>どの体重を使うかは薬剤・施設で異なる。肥満では補正体重または理想体重を使うことがある。</li>" +
-        "<li>高齢・長期臥床など筋肉量の少ない人では、血清Crが低く出て腎機能を高く見積もりやすい。シスタチンCでの評価も考える。</li>" +
-        "<li>腎機能が急に変わっているとき（AKIなど）は、推算式の値は当てにならない。</li>" +
-        "<li>投与量は添付文書と各シートの用量表で確認する。</li></ul>") +
-      src(["Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976;16:31-41.", "Devine BJ. Gentamicin therapy. Drug Intell Clin Pharm. 1974;8:650-655.（理想体重）"]);
-  }
-
-  function egfrForm() { return sexField() + field("age") + field("scr") + field("cys", true) + field("ht", true) + field("wt", true); }
-  function egfrOut() {
-    var w = need(["sex", "age", "scr"]); if (w) return w;
-    var fem = V.sex === "f", age = num("age"), cr = num("scr"), cys = num("cys"), ht = num("ht"), wt = num("wt");
-    var h = "", calc = [], ob = [optBad("cys"), optBad("ht"), optBad("wt")].filter(Boolean);
-    var e1 = F.egfrCr(age, cr, fem);
-    h += res("eGFRcreat", r1(e1), "mL/min/1.73m²", "GFR区分 " + gfrCat(e1), true);
-    calc.push("eGFRcreat：194 × " + n(cr) + "^−1.094 × " + n(age) + "^−0.287" + (fem ? " × 0.739" : "") + " = " + r1(e1));
-    var e2 = null;
-    if (cys !== null && !optBad("cys")) {
-      e2 = F.egfrCys(age, cys, fem);
-      h += res("eGFRcys", r1(e2), "mL/min/1.73m²", "GFR区分 " + gfrCat(e2));
-      calc.push("eGFRcys：104 × " + n(cys) + "^−1.019 × 0.996^" + n(age) + (fem ? " × 0.929" : "") + " − 8 = " + r1(e2));
     }
-    if (ht !== null && wt !== null && !optBad("ht") && !optBad("wt")) {
+    /* eGFR（血清Crは入力値のまま。0.2は足さない） */
+    var e1 = F.egfrCr(age, cr0, fem), e2 = cys !== null ? F.egfrCys(age, cys, fem) : null;
+    B += res("eGFRcreat", r1(e1), "mL/min/1.73m²", "GFR区分 " + gfrCat(e1), true);
+    c2.push("eGFRcreat：194 × " + n(cr0) + "^−1.094 × " + n(age) + "^−0.287" + (fem ? " × 0.739" : "") + " = " + r1(e1));
+    if (e2 !== null) {
+      B += res("eGFRcys", r1(e2), "mL/min/1.73m²", "GFR区分 " + gfrCat(e2));
+      c2.push("eGFRcys：104 × " + n(cys) + "^−1.019 × 0.996^" + n(age) + (fem ? " × 0.929" : "") + " − 8 = " + r1(e2));
+    }
+    if (ht !== null && wt !== null) {
       var b = F.bsa(ht, wt);
-      calc.push("体表面積（DuBois）：0.007184 × " + n(wt) + "^0.425 × " + n(ht) + "^0.725 = " + r2(b) + " m²");
-      h += res("体表面積で補正しない値（creat）", r1(e1 * b / 1.73), "mL/min", "体表面積 " + r2(b) + " m²");
-      calc.push("補正しない値（creat）：" + r1(e1) + " × " + r2(b) + " ÷ 1.73 = " + r1(e1 * b / 1.73));
+      B += res("体表面積で補正しない値（creat）", r1(e1 * b / 1.73), "mL/min", "体表面積 " + r2(b) + " m²");
+      c2.push("体表面積（DuBois）：0.007184 × " + n(wt) + "^0.425 × " + n(ht) + "^0.725 = " + r2(b) + " m²");
+      c2.push("補正しない値（creat）：" + r1(e1) + " × " + r2(b) + " ÷ 1.73 = " + r1(e1 * b / 1.73));
       if (e2 !== null) {
-        h += res("体表面積で補正しない値（cys）", r1(e2 * b / 1.73), "mL/min", "");
-        calc.push("補正しない値（cys）：" + r1(e2) + " × " + r2(b) + " ÷ 1.73 = " + r1(e2 * b / 1.73));
+        B += res("体表面積で補正しない値（cys）", r1(e2 * b / 1.73), "mL/min", "");
+        c2.push("補正しない値（cys）：" + r1(e2) + " × " + r2(b) + " ÷ 1.73 = " + r1(e2 * b / 1.73));
       }
-    } else if (!ob.length) h += '<p class="rnote">身長と体重を入れると、体表面積で補正しない値（mL/min）も出す。薬の用量の目安にはこちらを使うことが多い。</p>';
-    if (ob.length) h += '<div class="cr warn">' + ob.map(esc).join("<br>") + "</div>";
-    return h + box("計算（代入した数字）", calc.map(function (c) { return "<p>" + esc(c) + "</p>"; }).join("")) +
-      box("式", "<p>eGFRcreat（mL/min/1.73m²）＝ 194 × 血清Cr^−1.094 × 年齢^−0.287　女性は × 0.739</p><p>eGFRcys（mL/min/1.73m²）＝ 104 × シスタチンC^−1.019 × 0.996^年齢 − 8　女性は − 8 の前に × 0.929</p>" +
+    }
+    return (bad.length ? '<div class="cr warn">' + bad.map(esc).join("<br>") + "</div>" : "") +
+      '<h3 class="csec">CCr<span>Cockcroft-Gault</span></h3>' + A +
+      '<h3 class="csec">eGFR<span>日本人の推算式</span></h3>' + B +
+      box("計算（代入した数字）", (c1.length ? "<p class=\"csub\">CCr</p>" + lines(c1) : "") + "<p class=\"csub\">eGFR</p>" + lines(c2)) +
+      box("式", "<p>CCr（mL/min）＝（140 − 年齢）× 体重 ÷（72 × 血清Cr）　女性は × 0.85</p><p>理想体重（Devine）：男性 50、女性 45.5 kg ＋ 2.3 kg ×（身長 − 152.4 cm）÷ 2.54</p><p>補正体重：理想体重 ＋ 0.4 ×（実体重 − 理想体重）</p>" +
+        "<p>eGFRcreat（mL/min/1.73m²）＝ 194 × 血清Cr^−1.094 × 年齢^−0.287　女性は × 0.739</p><p>eGFRcys（mL/min/1.73m²）＝ 104 × シスタチンC^−1.019 × 0.996^年齢 − 8　女性は − 8 の前に × 0.929</p>" +
         "<p>体表面積（DuBois）＝ 0.007184 × 体重^0.425 × 身長^0.725</p><p>補正しない値（mL/min）＝ eGFR × 体表面積 ÷ 1.73</p>") +
-      box("注意", "<ul><li>18歳以上が対象。血清Crは酵素法の値をそのまま入れる。</li>" +
+      box("注意", "<ul><li>CCrの式はJaffe法の血清Crで作られた。日本の酵素法の値はJaffe法より約0.2 mg/dL低いため、薬の投与設計では酵素法の値に0.2を足して計算することがある。足すかどうかは添付文書・施設の取り決めに従う。eGFRの式は酵素法の値で作られているので、eGFRには足さない。</li>" +
+        "<li>CCrにどの体重を使うかは薬剤・施設で異なる。肥満では補正体重または理想体重を使うことがある。</li>" +
+        "<li>薬の用量には、CCrか、体表面積で補正しないeGFR（mL/min）を使うことが多い。体の大きさで補正した値（/1.73m²）は腎機能の評価用。添付文書がどの指標で書かれているかを確認する。</li>" +
         "<li>GFR区分はeGFRだけから出したもの。CKDの重症度は原疾患・蛋白尿（アルブミン尿）と合わせて判断する。</li>" +
-        "<li>筋肉量が少ない・多い人ではeGFRcreatがずれやすい。シスタチンCは筋肉量の影響を受けにくいが、甲状腺機能異常や副腎皮質ステロイドなどの影響を受ける。</li>" +
-        "<li>体の大きさで補正した値（/1.73m²）は腎機能の評価用。薬の用量には、体表面積で補正しない値やCCrを使うことが多い。添付文書がどちらの指標で書かれているかを確認する。</li>" +
-        "<li>腎機能が急に変わっているとき（AKIなど）は、推算式の値は当てにならない。</li></ul>") +
-      src(["Matsuo S, et al. Revised equations for estimated GFR from serum creatinine in Japan. Am J Kidney Dis. 2009;53:982-992.", "Horio M, et al. GFR estimation using standardized serum cystatin C in Japan. Am J Kidney Dis. 2013;61:197-203.", "Du Bois D, Du Bois EF. A formula to estimate the approximate surface area if height and weight be known. Arch Intern Med. 1916;17:863-871."]);
+        "<li>高齢・長期臥床など筋肉量の少ない人では、血清Crが低く出て腎機能を高く見積もりやすい。シスタチンCは筋肉量の影響を受けにくいが、甲状腺機能異常や副腎皮質ステロイドなどの影響を受ける。</li>" +
+        "<li>18歳以上が対象。腎機能が急に変わっているとき（AKIなど）は、推算式の値は当てにならない。</li>" +
+        "<li>投与量は添付文書と各シートの用量表で確認する。</li></ul>") +
+      src(["Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976;16:31-41.", "Devine BJ. Gentamicin therapy. Drug Intell Clin Pharm. 1974;8:650-655.（理想体重）",
+        "Matsuo S, et al. Revised equations for estimated GFR from serum creatinine in Japan. Am J Kidney Dis. 2009;53:982-992.", "Horio M, et al. GFR estimation using standardized serum cystatin C in Japan. Am J Kidney Dis. 2013;61:197-203.",
+        "Du Bois D, Du Bois EF. A formula to estimate the approximate surface area if height and weight be known. Arch Intern Med. 1916;17:863-871."]);
   }
 
   function ldlForm() {
@@ -203,12 +201,13 @@
       src(["Katz MA. Hyperglycemia-induced hyponatremia—calculation of expected serum sodium depression. N Engl J Med. 1973;289:843-844.", "Hillier TA, Abbott RD, Barrett EJ. Hyponatremia: evaluating the correction factor for hyperglycemia. Am J Med. 1999;106:399-403."]);
   }
 
-  var IMPL = { ccr: [ccrForm, ccrOut], egfr: [egfrForm, egfrOut], ldl: [ldlForm, ldlOut], na: [naForm, naOut] };
+  var IMPL = { renal: [renalForm, renalOut], ldl: [ldlForm, ldlOut], na: [naForm, naOut] };
+  var ALIAS = { ccr: "renal", egfr: "renal" };   // v1.9の確認用で使った #calc/ccr・#calc/egfr も開けるように
 
   /* ---------- 画面 ---------- */
-  var root = null, curId = "ccr";
+  var root = null, curId = "renal";
   function render(id) {
-    if (id) curId = IMPL[id] ? id : "ccr";
+    if (id) { id = ALIAS[id] || id; curId = IMPL[id] ? id : "renal"; }
     var t = TOOLS.filter(function (x) { return x.id === curId; })[0];
     root.querySelector("#calcTabs").innerHTML = TOOLS.map(function (x) {
       return '<button class="chip' + (x.id === curId ? " on" : "") + '" data-tool="' + x.id + '">' + esc(x.name) + "</button>";
@@ -253,5 +252,5 @@
   }
 
   var CALC = window.CALC = { F: F, gfrCat: gfrCat, TOOLS: TOOLS, init: init, render: render, cur: function () { return curId; }, onTool: null,
-    _set: function (o) { V = o; }, _out: function (id) { return IMPL[id][1](); } };   // _set/_out は検算用
+    _set: function (o) { V = o; }, _out: function (id) { return IMPL[ALIAS[id] || id][1](); } };   // _set/_out は検算用
 })();

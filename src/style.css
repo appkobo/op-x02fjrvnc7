@@ -166,3 +166,7 @@ a.card{color:inherit;text-decoration:none}
 .cbox ul,.cbox ol{margin:0;padding-left:1.3em}
 #calcMain .note{margin-top:16px}
 .chip.calc{border-color:var(--acc);color:#f3c49c}
+.csec{margin:18px 2px 4px;font-size:17px;display:flex;align-items:baseline;gap:8px;border-top:1px solid var(--line);padding-top:12px}
+#calcOut>.csec:first-child,#calcOut>.cr+.csec{border-top:0;padding-top:0}
+.csec span{font-size:12.5px;font-weight:400;color:var(--mut)}
+.cbox p.csub{margin:8px 0 2px;font-weight:700;font-size:12.5px;color:var(--mut)}
