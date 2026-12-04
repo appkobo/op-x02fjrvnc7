@@ -917,7 +917,7 @@
   history.replaceState({}, "", location.pathname + location.search);
   renderHome();
   refreshSaved().then(function () { if (!cur) renderHome(); });
-  if (mc) openCalc(mc[1] || "ccr", true);
+  if (mc) openCalc(mc[1] || "renal", true);
   else if (m && BY[m[1]]) openSheet(m[1], m[2] ? +m[2] : null, true);
   if (C.admin && ADM && ADM.ok && typeof indexedDB !== "undefined") {
     idb("readonly", function (st) { return st.get("priv"); }).then(function (rec) {
