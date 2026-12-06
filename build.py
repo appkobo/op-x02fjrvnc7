@@ -7,7 +7,7 @@ PDFのフォルダには <id>.pdf を置く。載せるシートは plan.json �
 import sys, os, re, json, shutil, hashlib, subprocess, unicodedata
 from PIL import Image, ImageDraw
 
-VERSION = "1.8"
+VERSION = "1.9"
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "src")
 PDFJS = os.path.join(HERE, "node_modules", "pdfjs-dist", "build")
@@ -129,7 +129,7 @@ def main():
                 hs = None
         meta = {"id": sid, "cat": cat, "name": name, "sub": sub, "n": len(pages),
                 "w": w, "h": hgt, "v": h, "kb": round(len(data) / 1024), "toc": toc, "html": hv}
-        text = [clean(t) for t in pages]
+        text = [clean(t).replace("チェックシート", "") for t in pages]   # 検索結果の抜粋に「チェックシート」の語を出さない（2026-12-07 Akaneの指示）
         if is_adm:
             # 管理者のみ：題名・検索用の本文・PDF・HTMLをすべて暗号化して置く。公開側の一覧（catalog.js / search.js）には載せない
             fid = e["fid"]
