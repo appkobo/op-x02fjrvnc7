@@ -101,6 +101,15 @@
    "modified": "2026-11-29T13:02:48.773Z",
    "name": "薬剤耐性菌",
    "scope": "pub"
+  },
+  "ward": {
+   "driveId": null,
+   "modified": null,
+   "name": "総合診療科 病棟業務",
+   "scope": "pub",
+   "src": "html",
+   "hsrc": "8a7949553c23",
+   "link": "JzuN9KyqpVro5U6Wc6kVKf"
   }
  }
 }
