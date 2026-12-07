@@ -44,6 +44,10 @@
    "name": "症候"
   },
   {
+   "id": "wd",
+   "name": "病棟業務"
+  },
+  {
    "id": "etc",
    "name": "その他"
   }
@@ -365,6 +369,28 @@
    "theme": "持参薬",
    "match": [
     "持参薬"
+   ],
+   "exclude": []
+  },
+  {
+   "id": "fever",
+   "cat": "sx",
+   "name": "発熱",
+   "sub": "",
+   "theme": "発熱",
+   "match": [
+    "発熱"
+   ],
+   "exclude": []
+  },
+  {
+   "id": "ward",
+   "cat": "wd",
+   "name": "総合診療科 病棟業務",
+   "sub": "",
+   "theme": "総合診療科 病棟業務",
+   "match": [
+    "病棟業務"
    ],
    "exclude": []
   }

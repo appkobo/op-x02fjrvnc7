@@ -40,7 +40,7 @@
       });
       saved = {};
       SHEETS.forEach(function (s) {
-        if (s.adm ? (ap[s.adm] && (!s.html || ah[s.adm])) : (sp[s.id] && (!s.html || sh[s.id]))) saved[s.id] = true;
+        if (s.adm ? (ap[s.adm] && (!s.html || ah[s.adm])) : s.np ? sh[s.id] : (sp[s.id] && (!s.html || sh[s.id]))) saved[s.id] = true;   // np＝PDFがなくHTML版だけのシート
       });
     }).catch(function () {});
   }
@@ -98,7 +98,7 @@
   function cardHtml(s) {
     var on = st.fav.indexOf(s.id) >= 0;
     return '<div class="card" role="button" tabindex="0" data-open="' + s.id + '"><span class="t"><span class="n">' + esc(s.name) +
-      '</span><span class="s">' + (s.sub ? esc(s.sub) + "・" : "") + s.n + "ページ" + (s.adm ? '<i class="off adm">管理者のみ</i>' : "") + (saved[s.id] ? '<i class="off">保存済</i>' : "") +
+      '</span><span class="s">' + (s.np ? esc(s.sub) : (s.sub ? esc(s.sub) + "・" : "") + s.n + "ページ") + (s.adm ? '<i class="off adm">管理者のみ</i>' : "") + (saved[s.id] ? '<i class="off">保存済</i>' : "") +
       '</span></span><button class="st' + (on ? " on" : "") + '" data-star="' + s.id + '" aria-label="お気に入り' + (on ? "から外す" : "に入れる") + '">' + STAR + "</button></div>";
   }
   var EXT = '<svg viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M11 7H6v11h11v-5"/></svg>';
@@ -153,11 +153,11 @@
           if (hits.length >= 60) return;
           var src = window.SEARCH[s.id][pi], at = pt.indexOf(terms[0]);
           var a = Math.max(0, at - 22), b = Math.min(src.length, at + terms[0].length + 44);
-          hits.push('<button class="hit" data-open="' + s.id + '" data-page="' + (pi + 1) + '"><b>' + esc(s.name) + "<i>" + (pi + 1) + " / " + s.n + "ページ</i></b><span>" +
+          hits.push('<button class="hit" data-open="' + s.id + '" data-page="' + (pi + 1) + '"><b>' + esc(s.name) + (s.np ? "" : "<i>" + (pi + 1) + " / " + s.n + "ページ</i>") + "</b><span>" +
             (a > 0 ? "…" : "") + mark(src.slice(a, b), terms) + (b < src.length ? "…" : "") + "</span></button>");
         });
       });
-      if (hits.length) h += '<div class="grp">本文（' + total + "ページ" + (total > 60 ? "、うち60件を表示" : "") + "）</div>" + hits.join("");
+      if (hits.length) h += '<div class="grp">本文（' + total + "か所" + (total > 60 ? "、うち60件を表示" : "") + "）</div>" + hits.join("");
       if (!h) h = '<div class="empty">「' + esc(query) + "」は見つからなかった。<br>ひらがなでもカタカナでも探せる。</div>";
     } else if (chip === "all") {
       h += '<p class="upd">最終更新：' + esc(C.updated) + (admKey ? "　／　管理者として表示中" : "") + "</p>";
@@ -256,11 +256,11 @@
 
   /* HTML版（文字の大きさに合わせて折り返す）。そのシートにHTML版があり、PDF表示を選んでいないときに使う */
   var hframe = $("hframe");
-  function useHtml(s) { return !!s.html && !st.usePdf[s.id]; }
+  function useHtml(s) { return !!s.html && (!!s.np || !st.usePdf[s.id]); }
   function fsHtmlZoom() { return [1, 1.2, 1.4][st.fs] || 1; }
   function setMode(s) {
     var b = $("btnMode"), h = useHtml(s);
-    b.hidden = !s.html; b.textContent = h ? "PDF" : "HTML";
+    b.hidden = !s.html || !!s.np; b.textContent = h ? "PDF" : "HTML";
     b.setAttribute("aria-label", h ? "PDFで表示する" : "HTML版で表示する");
     $("viewer").classList.toggle("hm", h); hframe.hidden = !h;
   }
@@ -773,7 +773,7 @@
       btn.textContent = "保存中 " + (i + 1) + " / " + todo.length;
       var s = todo[i++];
       caches.open(PDF_CACHE).then(function (c) {
-        return fetch(pdfUrl(s)).then(function (res) { if (!res.ok) throw new Error("HTTP"); return c.put(pdfUrl(s), res); }).then(function () {
+        return (s.np ? Promise.resolve() : fetch(pdfUrl(s)).then(function (res) { if (!res.ok) throw new Error("HTTP"); return c.put(pdfUrl(s), res); })).then(function () {
           if (!s.html) return;
           return fetch(htmlUrl(s)).then(function (res) { if (!res.ok) throw new Error("HTTP"); return c.put(htmlUrl(s), res); });
         });

@@ -4,14 +4,15 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"; PDFS="$1"; OUT="$(mktemp -d)/site"
 REPO="https://github.com/appkobo/op-x02fjrvnc7"
-# 元のPDFが要るのは、公開するシートと、新しく暗号化する管理者のみのシート（変更のない管理者のみのシートは公開中の暗号化済みファイルを使う）
-for id in $(python3 -c "import json;print(' '.join(e['id'] for e in json.load(open('$HERE/plan.json'))['publish'] if e.get('scope','pub')=='pub' or e['action']!='keep'))"); do
+# 元のPDFが要るのは、PDFで載せる公開のシートと、新しく暗号化する管理者のみのシート（変更のない管理者のみのシートは公開中の暗号化済みファイルを使う）
+for id in $(python3 -c "import json;print(' '.join(e['id'] for e in json.load(open('$HERE/plan.json'))['publish'] if e.get('src')!='html' and (e.get('scope','pub')=='pub' or e['action']!='keep')))"); do
   f="$PDFS/$id.pdf"; [ -s "$f" ] && [ "$(head -c 4 "$f")" = "%PDF" ] || { echo "PDFがない・壊れている: $id"; exit 1; }
 done
 python3 "$HERE/build.py" "$PDFS" "$OUT" "$HERE/plan.json"
-n=$(ls "$OUT/pdf" | wc -l); want=$(python3 -c "import json;print(sum(e.get('scope','pub')=='pub' for e in json.load(open('$HERE/plan.json'))['publish']))")
+n=$(ls "$OUT/pdf" | wc -l); want=$(python3 -c "import json;print(sum(e.get('scope','pub')=='pub' and e.get('src')!='html' for e in json.load(open('$HERE/plan.json'))['publish']))")
+nh=$(python3 -c "import json,os;print(sum(e.get('src')=='html' and not os.path.exists('$OUT/html/'+e['id']+'.html') for e in json.load(open('$HERE/plan.json'))['publish']))")
 na=$(ls "$OUT/a" 2>/dev/null | grep -c '\.m$' || true); wanta=$(python3 -c "import json;print(sum(e.get('scope')=='adm' for e in json.load(open('$HERE/plan.json'))['publish']))")
-[ "$n" = "$want" ] && [ "$na" = "$wanta" ] && [ -s "$OUT/index.html" ] && [ -s "$OUT/catalog.js" ] || { echo "組み立て結果がおかしい"; exit 1; }
+[ "$n" = "$want" ] && [ "$nh" = "0" ] && [ "$na" = "$wanta" ] && [ -s "$OUT/index.html" ] && [ -s "$OUT/catalog.js" ] || { echo "組み立て結果がおかしい"; exit 1; }
 # 管理者のみのシートの題名や本文が、暗号化されていない場所に出ていないことを確かめる
 python3 - "$OUT" "$HERE/plan.json" <<'PY' || { echo "管理者のみのシートが公開側に漏れている"; exit 1; }
 import sys, os, json
