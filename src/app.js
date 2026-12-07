@@ -161,7 +161,7 @@
       if (hits.length) h += '<div class="grp">本文（' + total + "か所" + (total > 60 ? "、うち60件を表示" : "") + "）</div>" + hits.join("");
       if (!h) h = '<div class="empty">「' + esc(query) + "」は見つからなかった。<br>ひらがなでもカタカナでも探せる。</div>";
     } else if (chip === "all") {
-      h += '<p class="upd">最終更新：' + esc(C.updated) + (admKey ? "　／　管理者として表示中" : "") + "</p>";
+      h += '<p class="upd"><span>最終更新：' + esc(C.updated) + (admKey ? "　／　管理者として表示中" : "") + '</span><button class="hlp" data-act="help">使い方</button></p>';
       if (C.news && C.news.length) {
         h += '<div class="grp">News</div><div class="news">' + C.news.slice(0, 2).map(newsRow).join("") +
           (C.news.length > 2 ? '<button class="more" data-act="news">これまでのNewsを見る</button>' : "") + "</div>";
@@ -194,6 +194,7 @@
     if (star) { toggleFav(star.dataset.star); renderHome(); return; }
     var act = e.target.closest("[data-act]");
     if (act && act.dataset.act === "news") { openPanel("<h2>News</h2><div class=\"news\">" + C.news.map(newsRow).join("") + "</div>"); return; }
+    if (act && act.dataset.act === "help") { openPanel(helpHtml()); return; }
     if (act && act.dataset.act === "feedback") { openFeedback(null); return; }
     var cc = e.target.closest("[data-calc]");
     if (cc) { openCalc(cc.dataset.calc, true); return; }
@@ -710,6 +711,7 @@
     if (e.target.id === "admMake") { admMake(e.target); return; }
     if (e.target.id === "admCopy") { admCopy(); return; }
     if (e.target.id === "admLock") { admLock(); closePanel(); toast("ロックした"); return; }
+    if (e.target.id === "helpOpen") { $("sheetBody").innerHTML = helpHtml(); $("sheetBody").scrollTop = 0; return; }
     if (e.target.id === "saveAll") saveAll(e.target);
     if (e.target.id === "fbSend") sendFeedback(e.target);
     if (e.target.id === "fbOpen") { hidePanel(); openFeedback(cur ? cur.s.id : null); }
@@ -718,11 +720,45 @@
       else location.reload();
     }
   });
+  /* ---------- 使い方 ---------- */
+  function helpHtml() {
+    var H = function (t) { return "<h3>" + t + "</h3>"; }, L = function (a) { return '<ul class="hl">' + a.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>"; };
+    return '<h2>使い方</h2><p>one-pager（病態ごとのまとめ）を、スマホで読むためのページ。はじめての人は「1」と「4」だけ先にやっておくとよい。</p>' +
+      H("1　はじめて開くとき") + L([
+        (C.lock ? "合言葉を入れる。一度入れると、その端末では次から聞かれない。大文字・小文字、全角・半角はどちらでもよい。" : "合言葉はいらない。そのまま使える。"),
+        "ブラウザのメニュー（︙）から「ホーム画面に追加」を選ぶと、アプリのように1タップで開ける。"]) +
+      H("2　シートをさがす") + L([
+        "下の欄に病名・薬剤名を入れる。題名だけでなく本文も探す。ひらがな・カタカナのどちらでもよい。",
+        "本文の検索結果をタップすると、その語が出てくる場所を開く。",
+        "検索欄の上に並ぶボタン（すべて、腎臓 など）で、分類ごとに絞り込める。",
+        "よく使うシートは、右の ☆ を押すと一覧のいちばん上に並ぶ。最近見たものも上に出る。"]) +
+      H("3　シートを読む") + L([
+        "上から下へ読む。右上の「あ」で文字の大きさを3段階に変えられる（標準・大・特大）。",
+        "横に長い表は、表の上を指で左右に動かす。左端の列は動かずに残る。",
+        "右上に「PDF」「HTML」と出るシートは、押すと表示を切り替えられる。ふだんはHTMLが読みやすい。",
+        "PDF表示では、下の「目次」から項目へ移動できる。拡大はピンチ、ダブルタップ、右下の＋−。倍率の数字を押すと元に戻る。",
+        "閉じても、次に開くと前に読んでいた場所から始まる。",
+        "左上の ‹ か、端末の「戻る」で一覧に戻る。"]) +
+      H("4　圏外で使う（病棟・当直の前に）") + L([
+        "一度開いたシートは端末に残り、次からは通信なしで開ける。",
+        "右上の ⓘ →「すべて端末に保存」で、全部をまとめて入れておける。Wi-Fiのある場所で1回やっておく。",
+        "新しいシートが増えたときは、もう一度「すべて端末に保存」を押す。"]) +
+      (CALC_T.length ? H("5　計算") + L([
+        "「計算」を押すと、" + CALC_T.map(function (t) { return esc(t.name); }).join("・") + " の計算が使える。式と出典が画面に出るので、検算できる。",
+        "入れた数字は保存されず、端末の外にも送られない。患者さんの氏名やIDは入れない。"]) : "") +
+      H((CALC_T.length ? "6" : "5") + "　こまったとき") + L([
+        "新しいシートが出てこない：ⓘ →「最新版を確認して読み込み直す」。",
+        (C.lock ? "また合言葉を聞かれた：ブラウザの履歴やデータを消すと、入れ直しになる。合言葉が分からないときは、教えてくれた人に聞く。" : "表示がおかしい：ⓘ →「最新版を確認して読み込み直す」を試す。"),
+        (C.lock ? "共用の端末で使ったあと：ⓘ →「この端末をロックする」。" : "文字が小さい：右上の「あ」で大きくできる。"),
+        (C.feedback ? "内容の誤りや使いにくい点：一覧のいちばん下の「ご意見・お問い合わせ」から送れる。患者さんの情報は書かない。" : "内容の誤りや使いにくい点は、このページを教えてくれた人に伝える。")]) +
+      H("お願い") + "<p>個人で作成した学習用のまとめで、内容の正確さを保証するものではない。診療に使うときは、各シートに記載の原典・最新のガイドライン・添付文書を確認すること。" + (C.lock ? "合言葉とこのページの場所は、関係者以外に伝えない。" : "") + "</p>";
+  }
   function infoHtml() {
     var n = SHEETS.filter(function (s) { return saved[s.id]; }).length;
     var mb = Math.round(SHEETS.reduce(function (a, s) { return a + s.kb; }, 0) / 1024);
     return "<h2>このアプリについて</h2>" +
       "<p>作成したone-pager" + SHEETS.length + "枚を、スマホで読みやすい大きさで開く。検索は病名・薬剤名のほか本文も探せる。</p>" +
+      '<button class="big ghost" id="helpOpen">使い方を見る</button>' +
       "<h3>圏外で使う</h3><p>一度開いたシートは端末に保存され、次からは通信なしで開ける。先に全部保存しておくこともできる。<br>端末に保存済み：<b id=\"savedN\">" + n + " / " + SHEETS.length + "</b></p>" +
       (hasCaches() ? '<button class="big" id="saveAll"' + (n === SHEETS.length ? " disabled" : "") + ">" + (n === SHEETS.length ? "すべて保存済み" : "すべて端末に保存（約" + mb + "MB）") + "</button>" : "<p>このブラウザでは端末への保存が使えない。</p>") +
       "<h3>ホーム画面に置く</h3><p>ブラウザのメニューから「ホーム画面に追加」を選ぶと、アプリのように起動できる。</p>" +
@@ -856,7 +892,8 @@
       el = document.createElement("div"); el.id = "lock";
       el.innerHTML = '<form class="lk" autocomplete="off"><h1>one-pager</h1><p>合言葉を入れてください。<br>一度入れると、この端末では次から聞かれない。</p>' +
         '<input id="lkPass" type="password" inputmode="text" autocapitalize="characters" autocomplete="current-password" spellcheck="false" aria-label="合言葉">' +
-        '<button class="big" id="lkGo" type="submit">開く</button><p id="lkMsg" role="alert"></p></form>';
+        '<button class="big" id="lkGo" type="submit">開く</button><p id="lkMsg" role="alert"></p>' +
+        '<details class="lkh"><summary>はじめての方へ</summary><ul><li>合言葉は、このページを教えてくれた人に聞く。</li><li>大文字・小文字、全角・半角はどちらでもよい。</li><li>開いたあと、一覧の「使い方」に操作の説明がある。</li></ul></details></form>';
       document.body.appendChild(el);
       el.querySelector("form").addEventListener("submit", function (e) { e.preventDefault(); siteUnlock(); });
     }

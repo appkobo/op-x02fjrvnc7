@@ -220,3 +220,12 @@ details.hdl .ctg{padding:6px 2px}
 #lock p{color:var(--mut);font-size:14px;margin:0 0 16px}
 #lock input{width:100%;min-height:52px;font:inherit;font-size:20px;text-align:center;letter-spacing:.12em;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--tx);margin-bottom:12px}
 #lock #lkMsg{color:var(--acc);min-height:1.4em;margin-top:12px}
+
+/* 使い方 */
+.upd{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.hlp{flex:none;min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:18px;font-size:13px;color:var(--tx);background:var(--panel)}
+#sheetBody .hl{margin:4px 2px 0;padding-left:1.2em;font-size:14px;line-height:1.7}
+#sheetBody .hl li{margin:4px 0}
+#lock .lkh{margin-top:18px;text-align:left;color:var(--mut);font-size:13px}
+#lock .lkh summary{text-align:center;min-height:40px;line-height:40px;cursor:pointer}
+#lock .lkh ul{margin:4px 0 0;padding-left:1.2em;line-height:1.7}
