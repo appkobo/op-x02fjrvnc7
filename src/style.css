@@ -229,3 +229,4 @@ details.hdl .ctg{padding:6px 2px}
 #lock .lkh{margin-top:18px;text-align:left;color:var(--mut);font-size:13px}
 #lock .lkh summary{text-align:center;min-height:40px;line-height:40px;cursor:pointer}
 #lock .lkh ul{margin:4px 0 0;padding-left:1.2em;line-height:1.7}
+#sheetBody .hsub{margin:10px 2px 0;font-size:13px;font-weight:700}
