@@ -211,3 +211,12 @@ details.obd>summary>span:first-child{flex:1}
 .obst.neg,.obst.mid{color:var(--tx)}
 .obsec .csec:first-child{border-top:0;padding-top:0}
 details.hdl .ctg{padding:6px 2px}
+
+/* サイト全体の合言葉の画面 */
+#lock{position:fixed;inset:0;z-index:1000;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:24px}
+#lock[hidden]{display:none}
+#lock .lk{width:100%;max-width:340px;text-align:center}
+#lock h1{font-size:26px;margin:0 0 10px}
+#lock p{color:var(--mut);font-size:14px;margin:0 0 16px}
+#lock input{width:100%;min-height:52px;font:inherit;font-size:20px;text-align:center;letter-spacing:.12em;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--tx);margin-bottom:12px}
+#lock #lkMsg{color:var(--acc);min-height:1.4em;margin-top:12px}

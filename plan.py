@@ -7,14 +7,16 @@ rows.json : 確認リストの行の配列（A列からO列まで、列の順の
             見出し行を必ず含める。「公開範囲」の列は見出しの名前で探す（今はM列。途中の空欄は null で埋めて列の位置を保つこと）
 drive.json: Driveの検索結果の files の配列（id, title, parentId, modifiedTime を使う）
 掲載の基準: エビデンス確認＝済、ハルシネーション確認＝済、HTML版は最新か＝最新 の3つがそろっていること。
-            DriveにスマホPDFがあればPDF（＋取り込み済みのHTML版）で載せる。PDFがなく、「HTML版のリンク」の列にアーティファクトのリンクがあれば、HTML版だけで載せる（2026-12-07 Akaneの指示）。
+            HTML版の元は「HTML版のリンク」の列のアーティファクト。Driveにスマホ版PDFがあれば、PDFも付けて載せる（アプリで切り替えられる）。PDFがなければHTML版だけで載せる（2026-12-07 Akaneの指示）。
+            sitekey.json（サイト全体の合言葉の鍵）があるときは、公開のシートもすべて暗号化して s/ に置く（2026-12-07 Akaneの指示）。
             設定（config.json）のシートに "skipEvidence": true があるものは、エビデンス確認を見ない（Akaneがシートごとに指示したものだけ）。
-HTML版だけ: 1回目の実行で「changed: FETCH」と取り込むページの一覧が出る。htmlsrc/<id>.html に保存してから `--fetched` を付けてもう一度実行する。
+HTML版    : 1回目の実行で「changed: FETCH」と取り込むページの一覧が出る。htmlsrc/<id>.html に保存してから `--fetched` を付けてもう一度実行する。
 公開範囲  : 「公開範囲」の列が「管理者」の行は、公開側には出さず、暗号化して管理者のみに出す（済・最新でなくても出す。下書きを自分で見るため）。
             鍵（keys.json）が未登録のあいだは、管理者の行はどこにも出さない。
 """
 import sys, os, re, json, hashlib, datetime, zoneinfo, secrets
-ADM_FMT = 1   # 管理者のみのシートの保存形式。変えたら全部を暗号化し直す
+KEEP = ["driveId", "modified", "name", "scope", "fid", "fmt", "kid", "src", "hsrc", "link", "enc"]   # state.json に残す項目
+ADM_FMT = 2   # 管理者のみのシートの保存形式。変えたら全部を暗号化し直す
 HERE = os.path.dirname(os.path.abspath(__file__))
 J = lambda n: os.path.join(HERE, n)
 load = lambda p: json.load(open(p, encoding="utf-8"))
@@ -50,11 +52,11 @@ def make(rows_p, drive_p, fetched=False):
     rows = [r for r in allrows if r and r[0] and r[0] != "テーマ"]
     files = load(drive_p)
     kid = load(J("keys.json"))["kid"] if os.path.exists(J("keys.json")) else None
-    hmap = load(J("html.json")) if os.path.exists(J("html.json")) else {}
     if len(rows) < 10 or len(files) < 5:   # 読み取りに失敗したまま進むと全部消してしまうので止める
         print("changed: STOP（確認リストかDriveの読み取りが少なすぎる。rows=%d files=%d）" % (len(rows), len(files))); sys.exit(2)
     by_theme = {s["theme"]: (i, s) for i, s in enumerate(conf["sheets"])}
-    pub, blocked, unknown, nokey, fetch, hbad = [], [], [], [], [], []
+    pub, blocked, unknown, nokey, fetch, hbad, todo = [], [], [], [], [], [], []
+    skid = load(J("sitekey.json"))["kid"] if os.path.exists(J("sitekey.json")) else None   # サイト全体の合言葉の鍵。あれば公開のシートも暗号化して置く
     for r in rows:
         r = list(r) + [None] * (max(SC, LC, HC or 0) + 8)
         sc = "adm" if str(r[SC] or "").strip().startswith("管理者") else "pub"
@@ -75,41 +77,49 @@ def make(rows_p, drive_p, fetched=False):
             unknown.append(theme)
         f = pick(s, files, conf["driveSmartphoneFolder"])
         old = state["published"].get(s["id"])
-        if not f:
-            # PDFがない：HTML版のリンクがあれば、HTML版だけで載せる（公開のシートだけ。管理者のみは未対応）
-            m = re.search(r"claude\.ai/(?:code/)?artifact/([A-Za-z0-9-]+)", json.dumps(r[HC], ensure_ascii=False)) if HC is not None and r[HC] else None
-            if not m or sc != "pub":
-                blocked.append(theme); continue
-            src = J(os.path.join("htmlsrc", s["id"] + ".html"))
+        m = re.search(r"claude\.ai/(?:code/)?artifact/([A-Za-z0-9-]+)", json.dumps(r[HC], ensure_ascii=False)) if HC is not None and r[HC] else None
+        if not f and not m:
+            blocked.append(theme); continue
+        # 暗号化して置くか：管理者のみは a/（管理者の鍵）、公開のシートはサイト全体の合言葉があれば s/（サイトの鍵）
+        enc = "a" if sc == "adm" else ("s" if skid else None)
+        k = kid if sc == "adm" else skid
+        e = {"id": s["id"], "cat": s["cat"], "name": s["name"], "sub": s["sub"], "order": i, "title": f["title"] if f else "",
+             "driveId": f["id"] if f else None, "modified": f.get("modifiedTime") if f else None, "scope": sc, "was": old.get("scope", "pub") if old else None}
+        if not f: e["src"] = "html"          # PDFがなく、HTML版だけで載せるシート
+        src = J(os.path.join("htmlsrc", s["id"] + ".html"))
+        if m:
+            # HTML版の元はアーティファクト。毎回取り込み、中身（ハッシュ）が変わっていたら更新する
+            e["link"] = m.group(1)
             fetch.append({"id": s["id"], "name": s["name"], "slug": m.group(1), "to": "htmlsrc/" + s["id"] + ".html"})
-            e = {"id": s["id"], "cat": s["cat"], "name": s["name"], "sub": s["sub"], "order": i, "title": "", "driveId": None, "modified": None,
-                 "scope": sc, "was": old.get("scope", "pub") if old else None, "src": "html", "link": m.group(1)}
-            if os.path.exists(src):
-                why = html_check(src)
-                if why:
-                    hbad.append("%s（%s）" % (theme, why))
-                    if not (old and old.get("src") == "html"): continue
-                    e["hsrc"], e["action"] = old.get("hsrc"), "keep"     # 取り込んだものがおかしいときは、公開中のものを残す
-                else:
-                    e["hsrc"] = hashlib.sha1(open(src, "rb").read()).hexdigest()[:12]
-                    e["action"] = "add" if not old else ("keep" if old.get("src") == "html" and old.get("hsrc") == e["hsrc"] else "update")
-            elif old and old.get("src") == "html":
-                e["hsrc"], e["action"] = old.get("hsrc"), "keep"         # 取り込めなかったときは、公開中のものを残す（掲載を止めない）
-                if fetched: hbad.append("%s（取り込めなかった。公開中の版のまま）" % theme)
+            why = html_check(src) if os.path.exists(src) else ("取り込めなかった" if fetched else None)
+            if os.path.exists(src) and not why:
+                e["hsrc"] = hashlib.sha1(open(src, "rb").read()).hexdigest()[:12]
             else:
-                if fetched: hbad.append("%s（取り込めなかった）" % theme)
-                continue
-            pub.append(e); continue
-        same = bool(old) and old.get("driveId") == f["id"] and old.get("modified") == f.get("modifiedTime") and old.get("scope", "pub") == sc
-        e = {"id": s["id"], "cat": s["cat"], "name": s["name"], "sub": s["sub"], "order": i, "title": f["title"],
-             "driveId": f["id"], "modified": f.get("modifiedTime"), "scope": sc, "was": old.get("scope", "pub") if old else None}
-        if sc == "adm":
-            hm, hp = hmap.get(s["id"]), J(os.path.join("html", s["id"] + ".html"))
-            e["hsig"] = hashlib.sha1(open(hp, "rb").read()).hexdigest()[:8] if hm and os.path.exists(hp) and hm.get("driveId") == f["id"] and hm.get("modified") == f.get("modifiedTime") else None
-            same = same and old.get("hsig") == e["hsig"] and old.get("fmt") == ADM_FMT and old.get("kid") == kid and bool(old.get("fid"))
+                e["hsrc"] = old.get("hsrc") if old else None     # 取り込めない・形がおかしいときは、公開中のHTML版を前の版のまま使う
+                if why: hbad.append("%s（%s）" % (theme, why))
+        okfile = os.path.exists(src) and e.get("hsrc") and not html_check(src)
+        same = bool(old) and old.get("driveId") == e["driveId"] and old.get("modified") == e["modified"] and old.get("scope", "pub") == sc \
+            and old.get("hsrc") == e.get("hsrc") and old.get("src") == e.get("src")
+        if enc:
+            same = same and old.get("enc") == enc and old.get("fmt") == ADM_FMT and old.get("kid") == k and bool(old.get("fid"))
+            e["enc"], e["fmt"], e["kid"] = enc, ADM_FMT, k
             e["fid"] = old["fid"] if same else secrets.token_hex(8)   # 置き場所の名前。中身が変わるたびに新しくする
-            e["fmt"], e["kid"] = ADM_FMT, kid
+        else:
+            same = same and not old.get("enc")
         e["action"] = "add" if not old else ("keep" if same else "update")
+        if e["action"] != "keep" and not okfile:
+            if not f:      # HTML版だけのシートを作り直す必要があるのに、HTML版が手元にない
+                if old and old.get("scope", "pub") == sc and old.get("enc") == enc and (not enc or old.get("kid") == k):
+                    e = dict(e, **{x: old[x] for x in KEEP if x in old}); e["action"] = "keep"   # 公開中のものをそのまま残す
+                else:
+                    continue
+            else:
+                e["hsrc"] = None     # PDFだけで載せる。HTML版は次に取り込めたときに付く
+        if e["action"] != "keep" and f:   # PDFの元が要る。公開中のサイトに同じものが平文であればそこから、なければDriveから
+            onmain = bool(old) and not old.get("enc") and old.get("driveId") == e["driveId"] and old.get("modified") == e["modified"] and old.get("src") != "html"
+            todo.append({"id": s["id"], "name": s["name"], "how": "main" if onmain else "drive", "driveId": e["driveId"]})
+        elif e["action"] == "keep" and f and not enc:
+            todo.append({"id": s["id"], "name": s["name"], "how": "main", "driveId": e["driveId"]})
         pub.append(e)
     ids = {e["id"] for e in pub}
     names = {s["id"]: s["name"] for s in conf["sheets"]}
@@ -120,7 +130,7 @@ def make(rows_p, drive_p, fetched=False):
         print("  次のHTML版を取り込み、`python3 plan.py rows.json drive.json --fetched` をもう一度実行する:")
         for x in fetch: print("   ", x["name"], "slug=" + x["slug"], "→", x["to"])
         return
-    plan = {"publish": pub, "remove": remove, "blocked": blocked, "unknown": unknown, "nokey": nokey, "hbad": hbad,
+    plan = {"publish": pub, "remove": remove, "blocked": blocked, "unknown": unknown, "nokey": nokey, "hbad": hbad, "todo": todo, "lock": bool(skid),
             "changed": bool(remove) or any(e["action"] != "keep" for e in pub)}
     if len(remove) > 3 or (state["published"] and not pub):   # 一度に大きく減るのは読み違いの疑い。人に確認する
         dump(plan, J("plan.json"))
@@ -134,11 +144,15 @@ def make(rows_p, drive_p, fetched=False):
     for e in remove: print("  remove", e["id"], e["name"], "[" + lab[e["scope"]] + "]")
     print("  公開 %d 枚／管理者のみ %d 枚" % (sum(e["scope"] == "pub" for e in pub), sum(e["scope"] == "adm" for e in pub)))
     if nokey: print("  公開範囲が「管理者」だが、鍵が未登録のためどこにも出していない:", "、".join(nokey))
+    if plan["changed"] and todo:
+        print("  pdfs/<id>.pdf にそろえるPDF:")
+        for t in todo: print("    %s.pdf ← %s （%s）" % (t["id"], "公開中のサイト: git show origin/main:pdf/%s.pdf" % t["id"] if t["how"] == "main" else "Drive: " + t["driveId"], t["name"]))
+    if skid: print("  サイト全体に合言葉あり（公開のシートも暗号化して置く）")
     honly = [e["name"] for e in pub if e.get("src") == "html"]
     if honly: print("  HTML版だけで載せているもの:", "、".join(honly))
     if hbad: print("  HTML版を載せられなかった・更新できなかったもの:", "、".join(hbad))
-    stale = [e["name"] for e in pub if e.get("src") != "html" and e["id"] in hmap and (hmap[e["id"]].get("driveId") != e["driveId"] or hmap[e["id"]].get("modified") != e["modified"])]
-    if stale: print("  PDFが新しくなったためHTML版を外しPDF表示に戻した（HTML版の作り直しが必要）:", "、".join(stale))
+    nohtml = [e["name"] for e in pub if e.get("src") != "html" and not e.get("hsrc")]
+    if nohtml: print("  HTML版がなくPDFだけで載せているもの:", "、".join(nohtml))
     if blocked: print("  基準は満たすが、スマホ版PDFもHTML版のリンクもなく載せられない:", "、".join(blocked))
     if unknown: print("  設定にないテーマ（その他に入れた）:", "、".join(unknown))
 
@@ -161,8 +175,7 @@ def news(plan_p):
 
 def state(plan_p):
     plan = load(plan_p)
-    keep = ["driveId", "modified", "name", "scope", "fid", "hsig", "fmt", "kid", "src", "hsrc", "link"]
-    dump({"published": {e["id"]: {k: e[k] for k in keep if k in e} for e in plan["publish"]}}, J("state.json"))
+    dump({"published": {e["id"]: {k: e[k] for k in KEEP if k in e} for e in plan["publish"]}}, J("state.json"))
     print("state:", len(plan["publish"]), "枚")
 
 if __name__ == "__main__":

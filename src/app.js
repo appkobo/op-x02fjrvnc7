@@ -22,8 +22,9 @@
 
   /* ---------- PDFの取得と端末への保存 ---------- */
   var saved = {};
-  function pdfUrl(s) { return s.adm ? "a/" + s.adm + ".p" : "pdf/" + s.id + ".pdf?v=" + s.v; }
-  function htmlUrl(s) { return s.adm ? "a/" + s.adm + ".h" : "html/" + s.id + ".html?v=" + s.html; }
+  // s.enc＝暗号化して置いてあるシートの置き場所（"s/…"＝合言葉つきのサイトの全シート、"a/…"＝管理者のみ）。s.ek＝開く鍵
+  function pdfUrl(s) { return s.enc ? s.enc + ".p" : "pdf/" + s.id + ".pdf?v=" + s.v; }
+  function htmlUrl(s) { return s.enc ? s.enc + ".h" : "html/" + s.id + ".html?v=" + s.html; }
   function hasCaches() { return typeof caches !== "undefined"; }
   function refreshSaved() {
     if (!hasCaches()) return Promise.resolve();
@@ -31,22 +32,22 @@
       var sp = {}, sh = {}, ap = {}, ah = {};
       keys.forEach(function (r) {
         var u = new URL(r.url), m = u.pathname.match(/\/pdf\/([^/]+)\.pdf$/), h = u.pathname.match(/\/html\/([^/]+)\.html$/);
-        var a = u.pathname.match(/\/a\/([0-9a-f]+)\.([pmh])$/);
+        var a = u.pathname.match(/\/([as]\/[0-9a-f]+)\.([pmh])$/);
         if (a) { if (a[2] === "p") ap[a[1]] = true; if (a[2] === "h") ah[a[1]] = true; return; }   // 管理者のみ（暗号化されたまま保存）
-        if (m && BY[m[1]] && u.searchParams.get("v") === BY[m[1]].v) sp[m[1]] = true;
-        else if (m && !BY[m[1]]) caches.open(PDF_CACHE).then(function (c) { c.delete(r); });   // 収録から外したシートは端末からも消す
-        if (h && BY[h[1]] && BY[h[1]].html && u.searchParams.get("v") === BY[h[1]].html) sh[h[1]] = true;
+        if (m && BY[m[1]] && !BY[m[1]].enc && u.searchParams.get("v") === BY[m[1]].v) sp[m[1]] = true;
+        else if (m && (!BY[m[1]] || BY[m[1]].enc)) caches.open(PDF_CACHE).then(function (c) { c.delete(r); });   // 暗号化に切り替わる前の保存分も消す   // 収録から外したシートは端末からも消す
+        if (h && BY[h[1]] && !BY[h[1]].enc && BY[h[1]].html && u.searchParams.get("v") === BY[h[1]].html) sh[h[1]] = true;
         else if (h) caches.open(PDF_CACHE).then(function (c) { c.delete(r); });                 // 古いHTML版も消す
       });
       saved = {};
       SHEETS.forEach(function (s) {
-        if (s.adm ? (ap[s.adm] && (!s.html || ah[s.adm])) : s.np ? sh[s.id] : (sp[s.id] && (!s.html || sh[s.id]))) saved[s.id] = true;   // np＝PDFがなくHTML版だけのシート
+        if (s.enc ? (s.np ? ah[s.enc] : ap[s.enc] && (!s.html || ah[s.enc])) : s.np ? sh[s.id] : (sp[s.id] && (!s.html || sh[s.id]))) saved[s.id] = true;   // np＝PDFがなくHTML版だけのシート
       });
     }).catch(function () {});
   }
   function fetchPdf(s) {
     var p = fetchRaw(s);
-    return s.adm ? p.then(function (buf) { return ADM.open(admKey, buf); }) : p;   // 管理者のみのシートは端末の中で復号する
+    return s.enc ? p.then(function (buf) { return ADM.open(s.ek, buf); }) : p;   // 管理者のみのシートは端末の中で復号する
   }
   function cacheGet(url) {   // 端末に保存してあればそれを、なければ取りに行って保存する
     var net = function (c) {
@@ -348,8 +349,8 @@
     if (push) history.pushState({ s: id }, "", "#" + id);
     st.recent = [id].concat(st.recent.filter(function (i) { return i !== id; })).slice(0, 8); save();
     setLoading("読み込み中");
-    var load = s.adm
-      ? cacheGet(htmlUrl(s)).then(function (b) { return ADM.open(admKey, b); }).then(function (pt) {   // 復号した本文は保存せず、開いている間だけ持つ
+    var load = s.enc
+      ? cacheGet(htmlUrl(s)).then(function (b) { return ADM.open(s.ek, b); }).then(function (pt) {   // 復号した本文は保存せず、開いている間だけ持つ
           if (cur !== my) return "";
           my.blob = URL.createObjectURL(new Blob([pt], { type: "text/html;charset=utf-8" })); return my.blob;
         })
@@ -702,6 +703,7 @@
     if (fsb) { setFs(+fsb.dataset.fs); return; }
     var g = e.target.closest("[data-go]");
     if (g) { var pg = +g.dataset.go, fr = +g.dataset.f || 0; closePanel(); setTimeout(function () { scrollToPage(pg - 1, fr, false); flash(pg - 1); }, 60); return; }
+    if (e.target.id === "siteLockBtn") { siteForget().then(function () { location.reload(); }); return; }
     if (e.target.id === "admOpen") { openAdm(false); return; }
     if (e.target.id === "admRe") { openAdm(true); return; }
     if (e.target.id === "admGo") { admUnlock(e.target); return; }
@@ -727,6 +729,7 @@
       "<h3>文字サイズ</h3>" + fsHtml() +
       "<h3>操作</h3><p>拡大はピンチ、ダブルタップ、右下の＋−。倍率の数字を押すと元に戻る。文字サイズは右上の「あ」からも変えられる。HTML版があるシートは、文字を大きくしても画面の幅で折り返す。右上の「PDF」「HTML」で表示を切り替えられる。目次の行をタップするとその項目へ移動する。前回読んでいたページから再開する。</p>" +
       "<h3>注意</h3><p>個人で作成した学習用のまとめで、内容の正確さを保証するものではない。診療に使うときは、各シートに記載の原典・最新のガイドライン・添付文書を確認すること。患者情報は入力・保存しない。</p>" +
+      (C.lock ? "<h3>合言葉</h3><p>この端末は合言葉を入れた状態になっている。共用の端末では、使い終わったらロックする。</p><button class=\"big ghost\" id=\"siteLockBtn\">この端末をロックする</button>" : "") +
       "<h3>管理者</h3>" + (admKey
         ? "<p>管理者として表示中。管理者のみのシートは " + SHEETS.filter(function (s) { return s.adm; }).length + "枚。ロックすると、この端末では合言葉を入れ直すまで開けなくなる。</p><button class=\"big ghost\" id=\"admLock\">ロックする</button>"
         : "<p>管理者のみのシートは、合言葉を入れた端末でだけ開ける。</p><button class=\"big ghost\" id=\"admOpen\">管理者ページを開く</button>") +
@@ -807,30 +810,92 @@
     idb("readwrite", function (st) { return st.delete("priv"); }).catch(function () {});
     if (cur && cur.s.adm) goHome(); else renderHome();
   }
-  function admLoad() {
-    var key = admKey;
-    return fetch("a/index.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (ix) {
+  /* 暗号化して置いてあるシートを読み込む。dir は "s"（合言葉つきのサイトの全シート）か "a"（管理者のみ） */
+  function encLoad(dir, key, isAdm) {
+    return fetch(dir + "/index.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (ix) {
       return Promise.all(ix.items.map(function (fid) {
-        return cacheGet("a/" + fid + ".m").then(function (b) {
+        return cacheGet(dir + "/" + fid + ".m").then(function (b) {
           return ADM.open(key, b).then(function (pt) { return { fid: fid, m: JSON.parse(new TextDecoder().decode(pt)) }; }, function () { return { fid: fid, bad: true }; });
         }, function () { return { fid: fid, miss: true }; });   // 圏外で未保存のものは出さない
       })).then(function (rs) {
-        if (admKey !== key) return;
-        if (rs.length && rs.every(function (r) { return r.bad; })) { admLock(); toast("鍵が変わった。合言葉を入れ直してください"); return; }
-        admClear();
+        if ((isAdm ? admKey : siteKey) !== key) return false;
+        if (rs.length && rs.every(function (r) { return r.bad; })) return "bad";
+        SHEETS.forEach(function (s) { if (s.enc && s.enc.indexOf(dir + "/") === 0) { delete BY[s.id]; delete window.SEARCH[s.id]; } });
+        SHEETS = SHEETS.filter(function (s) { return !(s.enc && s.enc.indexOf(dir + "/") === 0); });
         rs.filter(function (r) { return r.m; }).sort(function (a, b) { return a.m.order - b.m.order; }).forEach(function (r) {
           var m = r.m; if (BY[m.id]) return;
-          var s = { id: m.id, cat: m.cat, name: m.name, sub: m.sub, n: m.n, w: m.w, h: m.h, v: m.v, kb: m.kb, toc: m.toc, html: m.html, adm: r.fid };
+          var s = { id: m.id, cat: m.cat, name: m.name, sub: m.sub, n: m.n, w: m.w, h: m.h, v: m.v, kb: m.kb, toc: m.toc, html: m.html, np: m.np, enc: dir + "/" + r.fid, ek: key, ord: m.order };
+          if (isAdm) s.adm = r.fid;
           SHEETS.push(s); BY[s.id] = s; window.SEARCH[s.id] = m.text;
         });
+        var co = {}; (C.allCats || C.cats).forEach(function (c, i) { co[c.id] = i; });
+        SHEETS.sort(function (a, b) { return (co[a.cat] - co[b.cat]) || ((a.ord || 0) - (b.ord || 0)); });
         NS = null;
         if (hasCaches()) {   // 置き場所から消えた古い暗号化ファイルを端末からも消す
           var live = {}; ix.items.forEach(function (f) { live[f] = 1; });
-          caches.open(PDF_CACHE).then(function (c) { return c.keys().then(function (ks) { ks.forEach(function (r) { var a = new URL(r.url).pathname.match(/\/a\/([0-9a-f]+)\.[pmh]$/); if (a && !live[a[1]]) c.delete(r); }); }); }).catch(function () {});
+          caches.open(PDF_CACHE).then(function (c) { return c.keys().then(function (ks) { ks.forEach(function (r) { var a = new URL(r.url).pathname.match(/\/([as])\/([0-9a-f]+)\.[pmh]$/); if (a && a[1] === dir && !live[a[2]]) c.delete(r); }); }); }).catch(function () {});
         }
-        return refreshSaved();
+        return refreshSaved().then(function () { return true; });
       });
-    }).then(function () { if (!cur) renderHome(); }, function (e) { console.warn(e); });
+    });
+  }
+  function admLoad() {
+    return encLoad("a", admKey, true).then(function (r) {
+      if (r === "bad") { admLock(); toast("鍵が変わった。合言葉を入れ直してください"); return; }
+      if (!cur) renderHome();
+    }, function (e) { console.warn(e); });
+  }
+
+  /* ---------- サイト全体の合言葉 ----------
+     C.lock があるサイトは、シートがすべて暗号化して置いてある。合言葉を一度入れると、開く鍵（書き出せない形）を
+     この端末に覚え、次からは聞かない。合言葉そのものは保存しない */
+  var siteKey = null;
+  function showLock(msg) {
+    var el = $("lock");
+    if (!el) {
+      el = document.createElement("div"); el.id = "lock";
+      el.innerHTML = '<form class="lk" autocomplete="off"><h1>one-pager</h1><p>合言葉を入れてください。<br>一度入れると、この端末では次から聞かれない。</p>' +
+        '<input id="lkPass" type="password" inputmode="text" autocapitalize="characters" autocomplete="current-password" spellcheck="false" aria-label="合言葉">' +
+        '<button class="big" id="lkGo" type="submit">開く</button><p id="lkMsg" role="alert"></p></form>';
+      document.body.appendChild(el);
+      el.querySelector("form").addEventListener("submit", function (e) { e.preventDefault(); siteUnlock(); });
+    }
+    el.hidden = false; $("lkMsg").textContent = msg || "";
+    if (!ADM || !ADM.ok || typeof indexedDB === "undefined") { $("lkMsg").textContent = "このブラウザでは開けない。Chrome などの新しいブラウザで開いてください。"; $("lkGo").disabled = true; }
+  }
+  function siteUnlock() {
+    var pass = $("lkPass").value.normalize("NFKC").trim().toUpperCase(), btn = $("lkGo");   // 大文字・小文字、全角・半角は区別しない
+    if (!pass) { $("lkMsg").textContent = "合言葉を入れてください。"; return; }
+    btn.disabled = true; btn.textContent = "確認中"; $("lkMsg").textContent = "";
+    var back = function (msg) { btn.disabled = false; btn.textContent = "開く"; $("lkMsg").textContent = msg; };
+    fetch("s/key.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("net"); return r.json(); }).then(function (kj) {
+      return ADM.unlock(pass, kj).then(function (key) {
+        siteKey = key;
+        idb("readwrite", function (st) { return st.put({ key: key, kid: kj.kid }, "site"); }).catch(function () {});
+        if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
+        return siteLoad().then(function (ok) { if (ok) { $("lkPass").value = ""; btn.disabled = false; btn.textContent = "開く"; openFirst(); startAdm(); } else back("読み込めなかった。通信できる場所でもう一度。"); });
+      }, function () { back("合言葉が違う。"); });
+    }, function () { back("通信できる場所でもう一度。"); });
+  }
+  function siteLoad() {
+    var key = siteKey;
+    return Promise.all([
+      encLoad("s", key, false),
+      cacheNet("s/site.m").then(function (b) { return ADM.open(key, b); }).then(function (pt) { C.news = JSON.parse(new TextDecoder().decode(pt)).news || []; }, function () {})
+    ]).then(function (r) {
+      if (r[0] === "bad") { siteForget(); showLock("合言葉が変わった。新しい合言葉を入れてください。"); return false; }
+      if (r[0] !== true) return false;
+      if ($("lock")) $("lock").hidden = true;
+      if (!cur) renderHome();
+      return true;
+    }, function () { return false; });
+  }
+  function cacheNet(url) {   // 通信できれば新しいもの、だめなら保存分（Newsなど、毎回変わりうるもの）
+    return fetch(url, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP"); return r.arrayBuffer(); });
+  }
+  function siteForget() {
+    siteKey = null;
+    return idb("readwrite", function (st) { return st.delete("site"); }).catch(function () {});
   }
   function admInput(id, ph, ac) { return '<label class="fl">' + ph + '<input id="' + id + '" type="password" autocomplete="' + ac + '" autocapitalize="off" spellcheck="false"></label>'; }
   function openAdm(remake) {
@@ -917,14 +982,28 @@
   history.replaceState({}, "", location.pathname + location.search);
   renderHome();
   refreshSaved().then(function () { if (!cur) renderHome(); });
-  if (mc) openCalc(mc[1] || "renal", true);
-  else if (m && BY[m[1]]) openSheet(m[1], m[2] ? +m[2] : null, true);
-  if (C.admin && ADM && ADM.ok && typeof indexedDB !== "undefined") {
+  var openFirst = function () {     // アドレスで指定されたシート・計算を開く
+    if (cur) return;
+    if (mc) { openCalc(mc[1] || "renal", true); mc = null; }
+    else if (m && BY[m[1]]) { openSheet(m[1], m[2] ? +m[2] : null, true); m = null; }
+  };
+  var startAdm = function () {
+    if (!(C.admin && ADM && ADM.ok && typeof indexedDB !== "undefined")) return;
     idb("readonly", function (st) { return st.get("priv"); }).then(function (rec) {
       if (!rec || !rec.key) return;
       if (rec.kid !== C.admin) { idb("readwrite", function (st) { return st.delete("priv"); }).catch(function () {}); return; }   // 合言葉が作り直された
       admKey = rec.key;
-      return admLoad().then(function () { if (m && !cur && BY[m[1]] && BY[m[1]].adm) openSheet(m[1], m[2] ? +m[2] : null, true); });
+      return admLoad().then(openFirst);
     }).catch(function () {});
-  }
+  };
+  if (C.lock) {
+    // 合言葉つきのサイト：この端末に鍵があればそのまま開き、なければ合言葉を聞く
+    var ask = function () { showLock(); };
+    if (!ADM || !ADM.ok || typeof indexedDB === "undefined") ask();
+    else idb("readonly", function (st) { return st.get("site"); }).then(function (rec) {
+      if (!rec || !rec.key || rec.kid !== C.lock) { ask(); return; }
+      siteKey = rec.key;
+      return siteLoad().then(function (ok) { if (ok) { openFirst(); startAdm(); } else if (!SHEETS.length) showLock("読み込めなかった。通信できる場所でもう一度。"); });
+    }).catch(ask);
+  } else { openFirst(); startAdm(); }
 })();

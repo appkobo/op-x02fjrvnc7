@@ -4,112 +4,218 @@
    "driveId": "1orScihonVdefc152CCBPMAWNz_f7UyZN",
    "modified": "2026-11-23T22:44:25.799Z",
    "name": "糖尿病",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "ecd1ce9874e8948d",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "c54d8d455490",
+   "link": "78UM9fDbXskRY95EqhmVUM",
+   "enc": "s"
   },
   "aki": {
    "driveId": "1eQTREh-z5MqSPP4Rokpb3Bn4d3P55Jgv",
    "modified": "2026-11-23T22:44:12.500Z",
    "name": "AKI・薬剤性腎障害",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "8ae50369251c79f1",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "e8326eae8f4f",
+   "link": "2AHrWZ3RXUP1dk5FCM1CJN",
+   "enc": "s"
   },
   "pna": {
    "driveId": "1a5AiOMqDTz123R6kh-oc7pyHaNGFWQ50",
    "modified": "2026-11-23T22:44:49.539Z",
    "name": "肺炎",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "75b4ba21ee2c1ef3",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "745f174dc12d",
+   "link": "KLMpjtZhx3y3qFTf6TZeHm",
+   "enc": "s"
   },
   "uti": {
    "driveId": "1PGdAHPuRANAfLxtip8yYrCSp9jzXI6yR",
    "modified": "2026-11-23T22:44:51.765Z",
    "name": "尿路感染症",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "318ddf431d0ff012",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "8ce58b53b87f",
+   "link": "SGDkKRUuwL77ScPVNkKhzd",
+   "enc": "s"
   },
   "hu": {
    "driveId": "1d0w-n2xJjI_x4o5Z2RSnGZnEqo5JvNx1",
    "modified": "2026-11-23T22:44:29.917Z",
    "name": "血尿・腎生検・頻尿",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "b18f6971906cbfd7",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "5fc0b80e5738",
+   "link": "VnfDjDdhWruAFt4LKDNaz9",
+   "enc": "s"
   },
   "ha": {
    "driveId": "1vzdOjAXAk6itoGkQ5ShYnVQe0CDKWMZ-",
    "modified": "2026-11-23T22:44:27.882Z",
    "name": "頭痛",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "6f7d15614fc7d5a2",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "e3d92876fdc6",
+   "link": "36svKmSyt5cMTU1G67Piiy",
+   "enc": "s"
   },
   "an": {
    "driveId": "1RP6aBBXAp4Iamyfm1HddvrVASXfaltGj",
    "modified": "2026-11-27T01:23:30.799Z",
    "name": "神経性やせ症",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "a277f8f5048d0db7",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "cd5edbdd3917",
+   "link": "J8RBq5hxWG6oGB8T6W5oHa",
+   "enc": "s"
   },
   "flow": {
    "driveId": "1XdPF39aWdTjAWvuRz2UWEOobgXsP_BUL",
    "modified": "2026-11-23T22:44:42.724Z",
    "name": "腎臓診療フロー",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "a63dc65119050368",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "e2bf40a747b8",
+   "link": "JQYtdK2sAge9VrS4e1f97i",
+   "enc": "s"
   },
   "ckd": {
    "driveId": "1nZeZuqQKUfRsYzFarpflKhXLAC06PUrJ",
    "modified": "2026-11-23T22:44:21.294Z",
    "name": "CKD",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "cadf597120a35763",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "d934dd8a46b0",
+   "link": "QBL5waikP36wpTyzEadPY1",
+   "enc": "s"
   },
   "kca": {
    "driveId": "1JMNHP0bL_F8WiIYU-aQwVvjvmjY0Mkiu",
    "modified": "2026-11-23T22:44:40.687Z",
    "name": "K・Ca異常",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "9b79f2b02893de8d",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "b2d40f2ad107",
+   "link": "LnCmeCvUXJGFCz1H1C6hau",
+   "enc": "s"
   },
   "na": {
    "driveId": "1hMhBZ75RZ-0rkGSY_t9elO38gfGh6O9M",
    "modified": "2026-11-23T22:44:44.999Z",
    "name": "Na異常",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "b5a5694a0edbbdf2",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "44556b6a075b",
+   "link": "DcDwJ8oiaNNj2uRbUGro4A",
+   "enc": "s"
   },
   "vol": {
    "driveId": "1O9MxEfgbYwrjtyTSlWzk-pdLmT8biV4W",
    "modified": "2026-11-23T22:44:53.569Z",
    "name": "体液量・浮腫・利尿薬",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "5d5bbb725cf3a1b3",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "ef78aa68dd11",
+   "link": "AG42W7uQmpMctgJM2TnSSQ",
+   "enc": "s"
   },
   "ie": {
    "driveId": "1Z7mQ4OBtGFxjEVm3SZ1pHPSwLwL48D69",
    "modified": "2026-11-23T22:44:38.894Z",
    "name": "感染性心内膜炎",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "267cf11e37f3c9cd",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "515bad226be5",
+   "link": "2WzC7HKXfzuk2Ethow6u2m",
+   "enc": "s"
   },
   "pleura": {
    "driveId": "1mHZ0S_icET8PXz6XKj9kYedsgpD1FjWw",
    "modified": "2026-11-23T22:44:47.105Z",
    "name": "胸膜・肺の感染症",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "63413094a664abd7",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "7be857567650",
+   "link": "EDLmQRnZ1dtLW6idpB2JPd",
+   "enc": "s"
   },
   "dem": {
    "driveId": "1NooINvPR_Jy0sIZKsNRIMq7RR6WrxBFD",
    "modified": "2026-11-23T22:44:23.371Z",
    "name": "認知症",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "7644b896a7bbacba",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "e3f180554fd2",
+   "link": "1teKW5Aeskisnor2oxaVRf",
+   "enc": "s"
   },
   "crbsi": {
    "driveId": "14-6ehAIdCQzdONiG4wels3bKReAkUSa6",
    "modified": "2026-11-25T12:46:19.335Z",
    "name": "カテーテル関連血流感染症",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "b6d27ce7338db62b",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "5a57d4a179d8",
+   "link": "QgSzwA4mMZDus13EsAEEg1",
+   "enc": "s"
   },
   "x154842": {
    "driveId": "17htgz8EPXRBVtEW1ksPsvgEMB-B1Vrr2",
    "modified": "2026-11-29T13:02:48.773Z",
    "name": "薬剤耐性菌",
-   "scope": "pub"
+   "scope": "pub",
+   "fid": "ebc13a61d25c229e",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "ba70658910d0",
+   "link": "2Q9QW1hjpQUd7bhY5iUczM",
+   "enc": "s"
   },
   "ward": {
    "driveId": null,
    "modified": null,
    "name": "総合診療科 病棟業務",
    "scope": "pub",
+   "fid": "a082bd7eba13ca9f",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
    "src": "html",
    "hsrc": "8a7949553c23",
-   "link": "JzuN9KyqpVro5U6Wc6kVKf"
+   "link": "JzuN9KyqpVro5U6Wc6kVKf",
+   "enc": "s"
   }
  }
 }
