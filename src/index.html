@@ -41,6 +41,7 @@
   <header class="bar">
     <button id="btnBack" class="ic" aria-label="一覧に戻る"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
     <div class="ttl"><b id="vName"></b><span id="vSub"></span></div>
+    <button id="btnQuiz" class="ic mode" hidden aria-label="確認テスト">テスト</button>
     <button id="btnMode" class="ic mode" hidden></button>
     <button id="btnFs2" class="ic txt" aria-label="文字サイズ">あ</button>
     <button id="btnStar" class="ic" aria-label="お気に入り"><svg viewBox="0 0 24 24"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/></svg></button>
@@ -67,6 +68,16 @@
   </header>
   <main id="calcMain"></main>
   <div class="dock"><div id="calcTabs" class="chips ctabs" role="tablist"></div></div>
+</section>
+
+<!-- 確認テスト -->
+<section id="quiz" class="view" hidden>
+  <header class="bar">
+    <button id="btnQuizBack" class="ic" aria-label="戻る"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="ttl"><b>確認テスト</b><span id="qzSub"></span></div>
+    <button id="btnFs4" class="ic txt" aria-label="文字サイズ">あ</button>
+  </header>
+  <main id="quizMain"></main>
 </section>
 
 <!-- 下から出るパネル -->

@@ -7,7 +7,7 @@ PDFのフォルダには <id>.pdf を置く。載せるシートは plan.json �
 import sys, os, re, json, shutil, hashlib, subprocess, unicodedata
 from PIL import Image, ImageDraw
 
-VERSION = "1.13"
+VERSION = "1.14"
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "src")
 PDFJS = os.path.join(HERE, "node_modules", "pdfjs-dist", "build")
@@ -94,6 +94,33 @@ def clean_html(hs):
     if re.search(r'(?:src|href)\s*=\s*["\'](?!#|data:)', hs) or 'id="mw"' not in hs:   # 外部ファイルを参照するものは使わない
         return None
     return hs
+
+
+def load_quiz():
+    """quiz/<シートのid>.json を読み、形を確かめる。おかしければ止める（誤った問題を黙って載せない）"""
+    qd, res = os.path.join(HERE, "quiz"), {}
+    names = {x["id"]: x["name"] for x in CONF["sheets"]}
+    for fn in sorted(os.listdir(qd)) if os.path.isdir(qd) else []:
+        if not fn.endswith(".json"):
+            continue
+        raw = open(os.path.join(qd, fn), encoding="utf-8").read()
+        d, sid = json.loads(raw), fn[:-5]
+        if d.get("sheet") != sid or sid not in names:
+            sys.exit("確認テスト %s：シートのidが設定にない" % fn)
+        for i, q in enumerate(d["q"]):
+            ok = q.get("lv") in ("b", "a") and all(isinstance(q.get(k), str) and q[k].strip() for k in ("q", "ex", "sec", "k"))
+            if q.get("t") == "mc":
+                ok = ok and isinstance(q.get("c"), list) and len(q["c"]) >= 3 and len(set(q["c"])) == len(q["c"])
+            elif q.get("t") == "tf":
+                ok = ok and isinstance(q.get("a"), bool)
+            elif q.get("t") == "fill":
+                ok = ok and isinstance(q.get("a"), list) and q["a"] and all(isinstance(x, str) and x for x in q["a"])
+            else:
+                ok = False
+            if not ok:
+                sys.exit("確認テスト %s：%d問目の形がおかしい" % (fn, i + 1))
+        res[sid] = {"name": names[sid], "trial": bool(d.get("trial")), "h": hashlib.sha1(raw.encode("utf-8")).hexdigest()[:8], "q": d["q"]}
+    return res
 
 
 def main():
@@ -183,6 +210,13 @@ def main():
             os.makedirs(os.path.join(out, d), exist_ok=True)
             json.dump({k: kk[k] for k in ("kid", "salt", "iter", "iv", "priv")}, open(os.path.join(out, d, "key.json"), "w"))
             json.dump({"items": lists[d]}, open(os.path.join(out, d, "index.json"), "w"))
+    # 確認テスト：quiz/<id>.json を1つにまとめる。合言葉つきのサイトでは暗号化して置く
+    quiz = load_quiz()
+    if skeys:
+        encrypt(json.dumps({"quiz": quiz}, ensure_ascii=False).encode("utf-8"), os.path.join(out, "s", "quiz.m"), "sitekey.json")
+    else:
+        json.dump({"quiz": quiz}, open(os.path.join(out, "quiz.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    print("確認テスト", ", ".join("%s %d問%s" % (k, len(v["q"]), "（試作）" if v.get("trial") else "") for k, v in quiz.items()) or "なし")
     if skeys:   # Newsにはシートの題名が入るので、これも暗号化して置く
         encrypt(json.dumps({"news": NEWS}, ensure_ascii=False).encode("utf-8"), os.path.join(out, "s", "site.m"), "sitekey.json")
     import datetime, zoneinfo
@@ -205,7 +239,9 @@ def main():
     if keys:
         shell += ["a/key.json", "a/index.json"]
     if skeys:
-        shell += ["s/key.json", "s/index.json", "s/site.m"]
+        shell += ["s/key.json", "s/index.json", "s/site.m", "s/quiz.m"]
+    else:
+        shell += ["quiz.json"]
     stamp = hashlib.sha1()
     for fn in shell[1:]:
         stamp.update(open(os.path.join(out, fn), "rb").read())

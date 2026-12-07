@@ -10,7 +10,7 @@
 
   /* ---------- 端末内の記録（お気に入り・最近・読んでいた位置） ---------- */
   var st = { fav: [], recent: [], pos: {}, fs: 0, usePdf: {}, posH: {} };
-  try { var raw = JSON.parse(localStorage.getItem("op1") || "{}"); st.fav = raw.fav || []; st.recent = raw.recent || []; st.pos = raw.pos || {}; st.fs = [0, 1, 2].indexOf(raw.fs) >= 0 ? raw.fs : 0; st.usePdf = raw.usePdf || {}; st.posH = raw.posH || {}; } catch (e) {}
+  try { var raw = JSON.parse(localStorage.getItem("op1") || "{}"); st.fav = raw.fav || []; st.recent = raw.recent || []; st.pos = raw.pos || {}; st.fs = [0, 1, 2].indexOf(raw.fs) >= 0 ? raw.fs : 0; st.usePdf = raw.usePdf || {}; st.posH = raw.posH || {}; st.qz = raw.qz || {}; st.trial = !!raw.trial; } catch (e) {}
   function known(i) { return !!BY[i]; }   // 管理者のみのシートは解錠するまで一覧にない。記録は消さず、出すときに絞る
   function save() { try { localStorage.setItem("op1", JSON.stringify(st)); } catch (e) {} }
 
@@ -169,6 +169,8 @@
       h += group("お気に入り", st.fav.filter(known).map(function (i) { return BY[i]; }));
       h += group("最近見たもの", st.recent.filter(known).filter(function (i) { return st.fav.indexOf(i) < 0; }).slice(0, 4).map(function (i) { return BY[i]; }));
       CATS.forEach(function (c) { h += group(c.name, SHEETS.filter(function (s) { return s.cat === c.id; })); });
+      var qs = Object.keys(QZ).filter(qzOk);
+      if (qs.length) h += '<div class="grp">確認テスト' + (qs.some(function (i) { return QZ[i].trial; }) ? "（試作）" : "") + '</div><div class="cards">' + qs.map(quizCard).join("") + "</div>";
       if (CALC_T.length) h += '<div class="grp">計算</div><div class="cards">' + CALC_T.map(calcCard).join("") + "</div>";
       if (C.links && C.links.length) {
         h += '<div class="grp">関連ツール</div><div class="cards">' + C.links.map(function (l) {
@@ -196,6 +198,8 @@
     if (act && act.dataset.act === "news") { openPanel("<h2>News</h2><div class=\"news\">" + C.news.map(newsRow).join("") + "</div>"); return; }
     if (act && act.dataset.act === "help") { openPanel(helpHtml()); return; }
     if (act && act.dataset.act === "feedback") { openFeedback(null); return; }
+    var qq = e.target.closest("[data-quiz]");
+    if (qq) { openQuiz(qq.dataset.quiz, true); return; }
     var cc = e.target.closest("[data-calc]");
     if (cc) { openCalc(cc.dataset.calc, true); return; }
     var o = e.target.closest("[data-open]");
@@ -203,6 +207,7 @@
   });
   $("list").addEventListener("keydown", function (e) {
     if (e.key === "Enter" && e.target.dataset.calc) { openCalc(e.target.dataset.calc, true); return; }
+    if (e.key === "Enter" && e.target.dataset.quiz) { openQuiz(e.target.dataset.quiz, true); return; }
     if (e.key === "Enter" && e.target.classList.contains("card")) openSheet(e.target.dataset.open, null, true);
   });
   $("chips").addEventListener("click", function (e) {
@@ -245,6 +250,7 @@
     $("home").hidden = name !== "home";
     $("viewer").hidden = name !== "viewer";
     $("calc").hidden = name !== "calc";
+    $("quiz").hidden = name !== "quiz";
   }
   function setLoading(msg, err) {
     var l = $("loading");
@@ -265,6 +271,7 @@
     b.hidden = !s.html || !!s.np; b.textContent = h ? "PDF" : "HTML";
     b.setAttribute("aria-label", h ? "PDFで表示する" : "HTML版で表示する");
     $("viewer").classList.toggle("hm", h); hframe.hidden = !h;
+    $("btnQuiz").hidden = !qzOk(s.id);
   }
   /* 表を読みやすくする（HTML版）。元のHTMLはA4の紙面用に列の幅を決めてあるので、スマホの幅では
      短い見出しの列が1〜2文字幅につぶれたり、文字が欄からはみ出して重なったりする。そこで表示のときだけ、
@@ -698,6 +705,7 @@
   });
   $("btnFs2").addEventListener("click", function () { $("btnFs").click(); });
   $("btnFs3").addEventListener("click", function () { $("btnFs").click(); });
+  $("btnFs4").addEventListener("click", function () { $("btnFs").click(); });
   $("btnCalcBack").addEventListener("click", function () { if (history.state && history.state.calc) history.back(); else goHome(); });
   $("sheetBody").addEventListener("click", function (e) {
     var fsb = e.target.closest("[data-fs]");
@@ -720,6 +728,153 @@
       else location.reload();
     }
   });
+  /* ---------- 確認テスト ----------
+     問題はシートの本文に書いてあることだけから作り、各問に根拠の項目を付けてある（quiz/<id>.json → 組み立てで1つにまとめる）。
+     成績はこの端末の中だけに残す（送らない）。trial の印がある問題は、試作の表示をオンにした端末でだけ出る（アドレスの末尾に #trial） */
+  var QZ = {}, qz = null;
+  var LV = { b: "基本", a: "応用" }, LVS = { b: "初期研修医向け", a: "専攻医向け" };
+  function qzOk(id) { return !!QZ[id] && (!QZ[id].trial || st.trial); }
+  function qzList(id, lv) { var r = []; QZ[id].q.forEach(function (q, i) { if (q.lv === lv) r.push(i); }); return r; }
+  function qzRec(id, lv) { var r = st.qz[id] && st.qz[id][lv]; return r && r.h === QZ[id].h ? r : null; }
+  function quizLoad() {
+    var p = C.lock ? (siteKey ? fetch("s/quiz.m", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP"); return r.arrayBuffer(); }).then(function (b) { return ADM.open(siteKey, b); }).then(function (pt) { return JSON.parse(new TextDecoder().decode(pt)); }) : Promise.reject())
+      : fetch("quiz.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP"); return r.json(); });
+    return p.then(function (d) {
+      QZ = d.quiz || {};
+      if (cur) $("btnQuiz").hidden = !qzOk(cur.s.id); else if ($("quiz").hidden && $("calc").hidden) renderHome();
+      if (mq && qzOk(mq[1]) && !cur && $("quiz").hidden) { openQuiz(mq[1], true); mq = null; }
+    }, function () {});
+  }
+  function quizCard(id) {
+    var z = QZ[id], rb = qzRec(id, "b"), ra = qzRec(id, "a");
+    var sub = ["b", "a"].filter(function (l) { return qzList(id, l).length; }).map(function (l) { var r = qzRec(id, l); return LV[l] + " " + qzList(id, l).length + "問" + (r ? "（前回 " + r.s + "/" + r.n + "）" : ""); }).join("・");
+    return '<div class="card" role="button" tabindex="0" data-quiz="' + id + '"><span class="t"><span class="n">' + esc(z.name) + '</span><span class="s wrap">' + sub + "</span></span></div>";
+  }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function openQuiz(id, push) {
+    if (!qzOk(id)) return;
+    closeSheetDoc(); setLoading(null); $("viewer").classList.remove("hm"); hframe.hidden = true; showView("quiz");
+    if (!qz || qz.id !== id) qz = { id: id, lv: (qz && qz.lv) || "b", ph: "start" };
+    else if (push && qz.ph !== "q") qz.ph = "start";
+    if (push) history.pushState({ quiz: id }, "", "#quiz/" + id);
+    quizRender();
+  }
+  function quizStart(only) {
+    var id = qz.id, list = only || qzList(id, qz.lv);
+    qz.run = shuffle(list.slice()).map(function (qi) {
+      var q = QZ[id].q[qi], o = { qi: qi };
+      if (q.t === "mc") o.ord = shuffle(q.c.map(function (_, i) { return i; }));   // 選択肢は毎回並べ替える（正解は元の1番目）
+      return o;
+    });
+    qz.i = 0; qz.ph = "q"; qz.part = !!only; quizRender();
+  }
+  function fillOk(q, v) {
+    var n = function (x) { return String(x).normalize("NFKC").replace(/[\s,，、]/g, "").toLowerCase(); };
+    var a = n(v); if (!a) return false;
+    return q.a.some(function (x) { var b = n(x); return a === b || (/^[\d.]+$/.test(a) && /^[\d.]+$/.test(b) && parseFloat(a) === parseFloat(b)); });
+  }
+  function quizAnswer(v) {
+    var r = qz.run[qz.i], q = QZ[qz.id].q[r.qi];
+    if (r.done) return;
+    r.v = v; r.ok = q.t === "mc" ? r.ord[v] === 0 : q.t === "tf" ? v === q.a : fillOk(q, v);
+    r.done = true; quizRender();
+  }
+  function quizFinish() {
+    var id = qz.id, ok = qz.run.filter(function (r) { return r.ok; }).length;
+    if (!qz.part) {      // 全問を解いたときだけ成績を残す
+      st.qz[id] = st.qz[id] || {};
+      st.qz[id][qz.lv] = { s: ok, n: qz.run.length, h: QZ[id].h, w: qz.run.filter(function (r) { return !r.ok; }).map(function (r) { return r.qi; }) };
+    } else {
+      var rec = qzRec(id, qz.lv);
+      if (rec) rec.w = rec.w.filter(function (qi) { return !qz.run.some(function (r) { return r.qi === qi && r.ok; }); });
+    }
+    save(); qz.ph = "end"; quizRender();
+  }
+  function ansText(q) { return q.t === "mc" ? q.c[0] : q.t === "tf" ? (q.a ? "○（正しい）" : "×（誤り）") : q.a[0] + (q.u || ""); }
+  function qKind(q) { return q.t === "mc" ? "選択" : q.t === "tf" ? "○×" : "穴埋め"; }
+  function fbHtml(q, r) {
+    return '<div class="qfb ' + (r.ok ? "ok" : "ng") + '"><b>' + (r.ok ? "正解" : "不正解") + "</b>" + (r.ok ? "" : "<span>正しい答え：" + esc(ansText(q)) + "</span>") + "</div>" +
+      '<p class="qex">' + esc(q.ex) + "</p>" +
+      '<p class="qsec">根拠：シートの「' + esc(q.sec) + "」</p>" +
+      (BY[qz.id] ? '<button class="big ghost" data-qa="see">シートのこの項目を開く</button>' : "");
+  }
+  function quizRender() {
+    var id = qz.id, z = QZ[id], h = "", M = $("quizMain");
+    $("qzSub").textContent = z.name + (qz.ph === "q" ? "　" + LV[qz.lv] + (qz.part ? "（まちがえた問題）" : "") : "");
+    if (qz.ph === "start") {
+      var n = qzList(id, qz.lv).length, rec = qzRec(id, qz.lv), w = rec ? rec.w.filter(function (i) { return z.q[i]; }) : [];
+      h = '<div class="qbox"><h2>' + esc(z.name) + "</h2>" +
+        (z.trial ? '<p class="qtrial">試作中の問題。内容の確認が済んでいないので、ほかの人にはまだ見えない。</p>' : "") +
+        "<p>シートに書いてあることから出題する。選択・○×・穴埋めが混ざる。答えるたびに、解説と根拠の項目が出る。</p>" +
+        '<div class="seg" role="group" aria-label="レベル">' + ["b", "a"].map(function (l) {
+          return '<button data-qlv="' + l + '"' + (qz.lv === l ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + "><b>" + LV[l] + "</b>" + LVS[l] + "・" + qzList(id, l).length + "問</button>";
+        }).join("") + "</div>" +
+        (rec ? '<p class="qrec">前回：' + rec.s + " / " + rec.n + " 問正解</p>" : "") +
+        '<button class="big" data-qa="go"' + (n ? "" : " disabled") + ">はじめる（" + n + "問）</button>" +
+        (w.length ? '<button class="big ghost" data-qa="wrong">前回まちがえた問題だけ（' + w.length + "問）</button>" : "") +
+        (st.trial ? '<button class="big ghost" data-qa="list">問題と答えの一覧（確認用）</button>' : "") +
+        (BY[id] ? '<button class="big ghost" data-qa="sheet">シートを読む</button>' : '<p class="qsec">このシートは、まだサイトに載っていない。</p>') +
+        '<p class="qnote">成績はこの端末の中だけに残り、どこにも送られない。問題はシートの内容の確認用で、診療の判断は原典・最新のガイドラインで確かめること。</p></div>';
+    } else if (qz.ph === "q") {
+      var r = qz.run[qz.i], q = z.q[r.qi];
+      h = '<div class="qbox"><p class="qprog"><span>' + (qz.i + 1) + " / " + qz.run.length + '</span><span class="qk">' + qKind(q) + '</span></p><div class="qbar"><i style="width:' + Math.round(qz.i / qz.run.length * 100) + '%"></i></div>' +
+        '<p class="qq">' + esc(q.q) + "</p>";
+      if (q.t === "mc") h += '<div class="qcs">' + r.ord.map(function (ci, k) {
+        var cls = r.done ? (ci === 0 ? " ok" : k === r.v ? " ng" : "") : "";
+        return '<button class="qc' + cls + '" data-qv="' + k + '"' + (r.done ? " disabled" : "") + ">" + esc(q.c[ci]) + "</button>";
+      }).join("") + "</div>";
+      else if (q.t === "tf") h += '<div class="qtf">' + [[true, "○", "正しい"], [false, "×", "誤り"]].map(function (o) {
+        var cls = r.done ? (o[0] === q.a ? " ok" : o[0] === r.v ? " ng" : "") : "";
+        return '<button class="qc' + cls + '" data-qtf="' + (o[0] ? 1 : 0) + '"' + (r.done ? " disabled" : "") + "><b>" + o[1] + "</b>" + o[2] + "</button>";
+      }).join("") + "</div>";
+      else h += '<form class="qfill" id="qfForm"><input id="qfIn" type="text" inputmode="' + (q.a.every(function (x) { return /^[\d.,]+$/.test(x); }) ? "decimal" : "text") + '" autocomplete="off" enterkeyhint="done" aria-label="答え"' + (r.done ? ' disabled value="' + esc(r.v) + '"' : "") + "><span>" + esc(q.u || "") + "</span>" +
+        (r.done ? "" : '<button class="big" type="submit">答える</button>') + "</form>";
+      if (r.done) h += fbHtml(q, r) + '<button class="big" data-qa="next">' + (qz.i + 1 < qz.run.length ? "次の問題へ" : "結果を見る") + "</button>";
+      h += "</div>";
+    } else if (qz.ph === "end") {
+      var ok = qz.run.filter(function (x) { return x.ok; }).length, ng = qz.run.filter(function (x) { return !x.ok; });
+      h = '<div class="qbox"><h2>結果</h2><p class="qscore"><b>' + ok + "</b> / " + qz.run.length + " 問正解</p>" +
+        (ng.length ? '<div class="grp">まちがえた問題</div>' + ng.map(function (x) { var q = z.q[x.qi]; return '<div class="qrev"><p class="qq">' + esc(q.q) + '</p><p class="qans">答え：' + esc(ansText(q)) + '</p><p class="qex">' + esc(q.ex) + '</p><p class="qsec">根拠：シートの「' + esc(q.sec) + "」</p></div>"; }).join("") : "<p>全問正解。</p>") +
+        (ng.length ? '<button class="big" data-qa="again">まちがえた問題をもう一度（' + ng.length + "問）</button>" : "") +
+        '<button class="big ghost" data-qa="top">テストの最初に戻る</button>' +
+        (BY[id] ? '<button class="big ghost" data-qa="sheet">シートを読む</button>' : "") + "</div>";
+    } else if (qz.ph === "list") {
+      h = '<div class="qbox"><h2>問題と答えの一覧</h2><p>確認用。直したい問題は、番号と直し方を伝えれば反映する。</p>' + ["b", "a"].map(function (l) {
+        return '<div class="grp">' + LV[l] + "（" + LVS[l] + "）</div>" + qzList(id, l).map(function (qi, k) {
+          var q = z.q[qi];
+          return '<div class="qrev"><p class="qq"><span class="qno">' + LV[l] + (k + 1) + "・" + qKind(q) + "</span>" + esc(q.q) + "</p>" +
+            (q.t === "mc" ? '<ul class="qcl">' + q.c.map(function (c, i) { return "<li" + (i === 0 ? ' class="ok"' : "") + ">" + esc(c) + "</li>"; }).join("") + "</ul>" : '<p class="qans">答え：' + esc(ansText(q)) + (q.t === "fill" && q.a.length > 1 ? "（" + q.a.slice(1).map(esc).join("、") + " も正解）" : "") + "</p>") +
+            '<p class="qex">' + esc(q.ex) + '</p><p class="qsec">根拠：シートの「' + esc(q.sec) + "」</p></div>";
+        }).join("");
+      }).join("") + '<button class="big ghost" data-qa="top">テストの最初に戻る</button></div>';
+    }
+    M.innerHTML = h; M.scrollTop = 0;
+    if (qz.ph === "q" && !qz.run[qz.i].done && $("qfIn")) { try { $("qfIn").focus(); } catch (e) {} }
+    if (qz.ph === "q" && qz.run[qz.i].done) { var f = M.querySelector(".qfb"); if (f && f.scrollIntoView) f.scrollIntoView({ block: "nearest" }); }
+  }
+  $("quizMain").addEventListener("submit", function (e) { e.preventDefault(); var v = $("qfIn").value; if (!v.trim()) { toast("答えを入れてください"); return; } quizAnswer(v); });
+  $("quizMain").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b || !qz) return;
+    if (b.dataset.qlv) { qz.lv = b.dataset.qlv; quizRender(); return; }
+    if (b.dataset.qv) { quizAnswer(+b.dataset.qv); return; }
+    if (b.dataset.qtf) { quizAnswer(b.dataset.qtf === "1"); return; }
+    var a = b.dataset.qa; if (!a) return;
+    if (a === "go") quizStart();
+    else if (a === "wrong") { var rec = qzRec(qz.id, qz.lv); quizStart(rec.w.filter(function (i) { return QZ[qz.id].q[i]; })); }
+    else if (a === "again") quizStart(qz.run.filter(function (r) { return !r.ok; }).map(function (r) { return r.qi; }));
+    else if (a === "next") { if (qz.i + 1 < qz.run.length) { qz.i++; quizRender(); } else quizFinish(); }
+    else if (a === "top") { qz.ph = "start"; quizRender(); }
+    else if (a === "list") { qz.ph = "list"; quizRender(); }
+    else if (a === "sheet") openSheet(qz.id, null, true);
+    else if (a === "see") openSheet(qz.id, null, true, QZ[qz.id].q[qz.run[qz.i].qi].k);
+  });
+  $("btnQuiz").addEventListener("click", function () { if (cur) openQuiz(cur.s.id, true); });
+  $("btnQuizBack").addEventListener("click", function () {
+    if (qz && (qz.ph === "list" || qz.ph === "end")) { qz.ph = "start"; quizRender(); return; }
+    if (qz && qz.ph === "q") { qz.ph = "start"; quizRender(); toast("テストを中断した"); return; }
+    if (history.state && history.state.quiz) history.back(); else goHome();
+  });
+
   /* ---------- 使い方 ---------- */
   function helpHtml() {
     var H = function (t) { return "<h3>" + t + "</h3>"; }, L = function (a) { return '<ul class="hl">' + a.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>"; };
@@ -932,6 +1087,7 @@
       if (r[0] !== true) return false;
       if ($("lock")) $("lock").hidden = true;
       if (!cur) renderHome();
+      quizLoad();
       return true;
     }, function () { return false; });
   }
@@ -995,7 +1151,8 @@
     if (!s.panel) hidePanel();
     if (s.s) { if (!cur || cur.s.id !== s.s) openSheet(s.s, null, false); }
     else if (s.calc) { if ($("calc").hidden) openCalc(s.calc, false); }
-    else if (cur || !$("viewer").hidden || !$("calc").hidden) goHome();
+    else if (s.quiz) { if ($("quiz").hidden) openQuiz(s.quiz, false); }
+    else if (cur || !$("viewer").hidden || !$("calc").hidden || !$("quiz").hidden) goHome();
   });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") { if (!$("sheet").hidden) closePanel(); else if (cur) $("btnBack").click(); else if (!$("calc").hidden) $("btnCalcBack").click(); }
@@ -1009,7 +1166,7 @@
   }
   /* 新しい版が出ていたら、一覧を見ているときに1回だけ自動で読み込み直す */
   function checkFresh() {
-    if (cur || !$("sheet").hidden || !$("calc").hidden || !navigator.onLine) return;   // 計算の入力中は読み込み直さない
+    if (cur || !$("sheet").hidden || !$("calc").hidden || !$("quiz").hidden || !navigator.onLine) return;   // 計算の入力中は読み込み直さない
     fetch("catalog.js?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {
       var u = (t.match(/"updated":"([^"]*)"/) || [])[1], done = null;
       if (!u || u === C.updated || cur) return;
@@ -1023,7 +1180,8 @@
   setTimeout(checkFresh, 1200);
   document.addEventListener("visibilitychange", function () { if (!document.hidden) checkFresh(); });
   applyFs();
-  var m = location.hash.match(/^#([a-z0-9-]+)(?:\/(\d+))?$/), mc = location.hash.match(/^#calc(?:\/([a-z]+))?$/);
+  if (location.hash === "#trial" || location.hash === "#trial-off") { st.trial = location.hash === "#trial"; save(); setTimeout(function () { toast(st.trial ? "試作の表示をオンにした" : "試作の表示をオフにした"); }, 600); location.hash = ""; }
+  var m = location.hash.match(/^#([a-z0-9-]+)(?:\/(\d+))?$/), mc = location.hash.match(/^#calc(?:\/([a-z]+))?$/), mq = location.hash.match(/^#quiz\/([a-z0-9-]+)$/);
   history.replaceState({}, "", location.pathname + location.search);
   renderHome();
   refreshSaved().then(function () { if (!cur) renderHome(); });
@@ -1050,5 +1208,5 @@
       siteKey = rec.key;
       return siteLoad().then(function (ok) { if (ok) { openFirst(); startAdm(); } else if (!SHEETS.length) showLock("読み込めなかった。通信できる場所でもう一度。"); });
     }).catch(ask);
-  } else { openFirst(); startAdm(); }
+  } else { quizLoad(); openFirst(); startAdm(); }
 })();

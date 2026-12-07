@@ -230,3 +230,43 @@ details.hdl .ctg{padding:6px 2px}
 #lock .lkh summary{text-align:center;min-height:40px;line-height:40px;cursor:pointer}
 #lock .lkh ul{margin:4px 0 0;padding-left:1.2em;line-height:1.7}
 #sheetBody .hsub{margin:10px 2px 0;font-size:13px;font-weight:700}
+
+/* 確認テスト */
+#quizMain{flex:1;overflow-y:auto;padding:12px 14px calc(24px + var(--safe-b,0px));zoom:var(--fz,1)}
+.qbox{max-width:640px;margin:0 auto}
+.qbox h2{margin:6px 2px 8px;font-size:18px}
+.qbox p{margin:8px 2px;font-size:14.5px;line-height:1.7}
+.qbox .seg button b{font-size:15px}
+.qtrial{padding:8px 12px;border:1px solid var(--acc);border-radius:10px;color:var(--acc);font-size:13px!important}
+.qrec,.qsec,.qnote{color:var(--mut);font-size:13px!important}
+.qnote{margin-top:16px!important}
+.qprog{display:flex;justify-content:space-between;color:var(--mut);font-size:13px!important;font-variant-numeric:tabular-nums;margin-bottom:4px!important}
+.qk{padding:0 8px;border:1px solid var(--line);border-radius:10px}
+.qbar{height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.qbar i{display:block;height:100%;background:var(--acc)}
+.qq{font-size:16.5px!important;font-weight:700;line-height:1.65!important;margin:14px 2px 12px!important}
+.qcs{display:grid;gap:8px}
+.qc{display:block;width:100%;min-height:54px;padding:12px 14px;text-align:left;font-size:15.5px;line-height:1.5;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:14px}
+.qc:active{border-color:var(--acc)}
+.qc.ok{border-color:#2f9e63;background:rgba(47,158,99,.16);color:var(--tx);opacity:1}
+.qc.ng{border-color:#d9534f;background:rgba(217,83,79,.14);opacity:1}
+.qc[disabled]:not(.ok):not(.ng){opacity:.55}
+.qtf{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qtf .qc{text-align:center;min-height:84px;font-size:13px}
+.qtf .qc b{display:block;font-size:30px;line-height:1.2}
+.qfill{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.qfill input{flex:1;min-width:0;min-height:54px;padding:8px 14px;font:inherit;font-size:20px;color:var(--tx);background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.qfill span{font-size:15px;color:var(--mut)}
+.qfill .big{flex-basis:100%}
+.qfb{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-top:14px;padding:10px 14px;border-radius:12px;font-size:14.5px}
+.qfb b{font-size:16px}
+.qfb.ok{background:rgba(47,158,99,.16);border:1px solid #2f9e63}
+.qfb.ng{background:rgba(217,83,79,.14);border:1px solid #d9534f}
+.qscore{font-size:16px!important}.qscore b{font-size:34px;color:var(--acc)}
+.qrev{padding:4px 12px 8px;margin:8px 0;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.qrev .qq{font-size:15px!important;margin:10px 0 6px!important}
+.qno{display:block;font-size:12px;font-weight:400;color:var(--mut)}
+.qans{font-weight:700}
+.qcl{margin:4px 0;padding-left:1.3em;font-size:14px;line-height:1.7}
+.qcl li.ok{font-weight:700;color:#2f9e63}
+#quiz{display:flex;flex-direction:column}#quiz[hidden]{display:none}
