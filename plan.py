@@ -3,7 +3,7 @@
   python3 plan.py rows.json drive.json            → plan.json を書き、変更の有無を表示
   python3 plan.py --news plan.json                → 組み立ての前に news.json へ1行足す
   python3 plan.py --state plan.json               → 公開が成功したあと state.json を更新
-rows.json : 確認リストの行の配列（A列からO列まで、列の順のまま）。A〜C は [テーマ, エビデンス確認, ハルシネーション確認]。「HTML版は最新か」の列は見出しの名前で探す。
+rows.json : 確認リストの行の配列（A列からQ列まで、列の順のまま）。A〜C は [テーマ, エビデンス確認, ハルシネーション確認]。「HTML版は最新か」の列は見出しの名前で探す。
             見出し行を必ず含める。「公開範囲」の列は見出しの名前で探す（今はM列。途中の空欄は null で埋めて列の位置を保つこと）
 drive.json: Driveの検索結果の files の配列（id, title, parentId, modifiedTime を使う）
 掲載の基準: エビデンス確認＝済、ハルシネーション確認＝済、HTML版は最新か＝最新 の3つがそろっていること。
@@ -15,7 +15,7 @@ HTML版    : 1回目の実行で「changed: FETCH」と取り込むページの�
             鍵（keys.json）が未登録のあいだは、管理者の行はどこにも出さない。
 """
 import sys, os, re, json, hashlib, datetime, zoneinfo, secrets
-KEEP = ["driveId", "modified", "name", "scope", "fid", "fmt", "kid", "src", "hsrc", "link", "enc"]   # state.json に残す項目
+KEEP = ["driveId", "modified", "name", "scope", "fid", "fmt", "kid", "src", "hsrc", "link", "enc", "qok"]   # state.json に残す項目
 ADM_FMT = 2   # 管理者のみのシートの保存形式。変えたら全部を暗号化し直す
 HERE = os.path.dirname(os.path.abspath(__file__))
 J = lambda n: os.path.join(HERE, n)
@@ -49,6 +49,7 @@ def make(rows_p, drive_p, fetched=False):
         print("changed: STOP（確認リストの列の並びが変わっている。見出し: %s）" % "、".join(head[0][:8])); sys.exit(2)
     HC = head[0].index("HTML版のリンク") if "HTML版のリンク" in head[0] else None   # HTML版だけで載せるときの取り込み元
     LC = head[0].index("HTML版は最新か")   # 掲載の基準の3つ目。2026-12-03 Akaneの指示で「PDFは最新か」から変更。見出しの名前で探す
+    TC = head[0].index("テスト確認") if "テスト確認" in head[0] else None   # 確認テストを全員に出す基準（2026-12-09 Akaneの指示）。「済」のシートだけ。列がなければ全部が試作のまま
     rows = [r for r in allrows if r and r[0] and r[0] != "テーマ"]
     files = load(drive_p)
     kid = load(J("keys.json"))["kid"] if os.path.exists(J("keys.json")) else None
@@ -58,7 +59,7 @@ def make(rows_p, drive_p, fetched=False):
     pub, blocked, unknown, nokey, fetch, hbad, todo = [], [], [], [], [], [], []
     skid = load(J("sitekey.json"))["kid"] if os.path.exists(J("sitekey.json")) else None   # サイト全体の合言葉の鍵。あれば公開のシートも暗号化して置く
     for r in rows:
-        r = list(r) + [None] * (max(SC, LC, HC or 0) + 8)
+        r = list(r) + [None] * (max(SC, LC, HC or 0, TC or 0) + 8)
         sc = "adm" if str(r[SC] or "").strip().startswith("管理者") else "pub"
         theme = r[0].strip()
         short = re.sub(r"（[^（）]*）$", "", theme)   # 末尾のかっこ書き（出典名など）を外した名前でも探す
@@ -120,6 +121,9 @@ def make(rows_p, drive_p, fetched=False):
             todo.append({"id": s["id"], "name": s["name"], "how": "main" if onmain else "drive", "driveId": e["driveId"]})
         elif e["action"] == "keep" and f and not enc:
             todo.append({"id": s["id"], "name": s["name"], "how": "main", "driveId": e["driveId"]})
+        # 確認テスト：「テスト確認＝済」で、問題のファイルがあるものだけ全員に出す。管理者のみのシートのテストは出さない
+        e["qok"] = bool(TC is not None and str(r[TC] or "").strip() == "済" and sc == "pub" and os.path.exists(J(os.path.join("quiz", s["id"] + ".json"))))
+        e["qwas"] = bool(old and old.get("qok"))
         pub.append(e)
     ids = {e["id"] for e in pub}
     names = {s["id"]: s["name"] for s in conf["sheets"]}
@@ -131,7 +135,7 @@ def make(rows_p, drive_p, fetched=False):
         for x in fetch: print("   ", x["name"], "slug=" + x["slug"], "→", x["to"])
         return
     plan = {"publish": pub, "remove": remove, "blocked": blocked, "unknown": unknown, "nokey": nokey, "hbad": hbad, "todo": todo, "lock": bool(skid),
-            "changed": bool(remove) or any(e["action"] != "keep" for e in pub)}
+            "changed": bool(remove) or any(e["action"] != "keep" for e in pub) or any(e["qok"] != e["qwas"] for e in pub)}
     if len(remove) > 3 or (state["published"] and not pub):   # 一度に大きく減るのは読み違いの疑い。人に確認する
         dump(plan, J("plan.json"))
         print("changed: STOP（一度に %d 枚の掲載をやめる計画になった。自動では進めない）" % len(remove)); sys.exit(2)
@@ -155,6 +159,10 @@ def make(rows_p, drive_p, fetched=False):
     if nohtml: print("  HTML版がなくPDFだけで載せているもの:", "、".join(nohtml))
     if blocked: print("  基準は満たすが、スマホ版PDFもHTML版のリンクもなく載せられない:", "、".join(blocked))
     if unknown: print("  設定にないテーマ（その他に入れた）:", "、".join(unknown))
+    qon, qoff = [e["name"] for e in pub if e["qok"] and not e["qwas"]], [e["name"] for e in pub if e["qwas"] and not e["qok"]]
+    if qon: print("  確認テストを全員に出す（テスト確認＝済）:", "、".join(qon))
+    if qoff: print("  確認テストを試作に戻す（テスト確認が済でなくなった）:", "、".join(qoff))
+    print("  確認テスト：全員に出しているもの %d、試作のままのもの %d" % (sum(e["qok"] for e in pub), sum(os.path.exists(J(os.path.join("quiz", e["id"] + ".json"))) and not e["qok"] for e in pub)))
 
 def news(plan_p):
     plan, news = load(plan_p), load(J("news.json"))
@@ -170,6 +178,8 @@ def news(plan_p):
     if upd: new.append({"d": d, "t": "「" + "」「".join(upd) + "」を更新しました"})
     if rem: new.append({"d": d, "t": "「" + "」「".join(rem) + "」は内容を確認中のため、掲載を一時止めています"})
     if hid: new.append({"d": d, "t": "「" + "」「".join(hid) + "」の掲載を止めています"})
+    qon = [e["name"] for e in P if e.get("qok") and not e.get("qwas")]
+    if qon: new.append({"d": d, "t": "「" + "」「".join(qon) + "」に確認テストを追加しました"})
     dump(new + news, J("news.json"))
     print("news +", len(new))
 

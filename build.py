@@ -96,7 +96,7 @@ def clean_html(hs):
     return hs
 
 
-def load_quiz():
+def load_quiz(okids):
     """quiz/<シートのid>.json を読み、形を確かめる。おかしければ止める（誤った問題を黙って載せない）"""
     qd, res = os.path.join(HERE, "quiz"), {}
     names = {x["id"]: x["name"] for x in CONF["sheets"]}
@@ -119,7 +119,7 @@ def load_quiz():
                 ok = False
             if not ok:
                 sys.exit("確認テスト %s：%d問目の形がおかしい" % (fn, i + 1))
-        res[sid] = {"name": names[sid], "trial": bool(d.get("trial")), "h": hashlib.sha1(raw.encode("utf-8")).hexdigest()[:8], "q": d["q"]}
+        res[sid] = {"name": names[sid], "trial": sid not in okids, "h": hashlib.sha1(raw.encode("utf-8")).hexdigest()[:8], "q": d["q"]}
     return res
 
 
@@ -211,7 +211,7 @@ def main():
             json.dump({k: kk[k] for k in ("kid", "salt", "iter", "iv", "priv")}, open(os.path.join(out, d, "key.json"), "w"))
             json.dump({"items": lists[d]}, open(os.path.join(out, d, "index.json"), "w"))
     # 確認テスト：quiz/<id>.json を1つにまとめる。合言葉つきのサイトでは暗号化して置く
-    quiz = load_quiz()
+    quiz = load_quiz({e["id"] for e in entries if e.get("qok")})
     if skeys:
         encrypt(json.dumps({"quiz": quiz}, ensure_ascii=False).encode("utf-8"), os.path.join(out, "s", "quiz.m"), "sitekey.json")
     else:
