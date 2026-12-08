@@ -43,7 +43,7 @@ def make(rows_p, drive_p, fetched=False):
     allrows = load(rows_p)
     head = [[str(c or "").strip() for c in r] for r in allrows if r and r[0] == "テーマ"]
     if not head or "公開範囲" not in head[0]:   # この列を読み落とすと、管理者のみのシートを公開してしまう。必ず止める
-        print("changed: STOP（確認リストの見出しに「公開範囲」の列が見当たらない。A1:O200 を見出し行ごと読むこと）"); sys.exit(2)
+        print("changed: STOP（確認リストの見出しに「公開範囲」の列が見当たらない。A1:Q200 を見出し行ごと読むこと）"); sys.exit(2)
     SC = head[0].index("公開範囲")
     if head[0][:3] != ["テーマ", "エビデンス確認", "ハルシネーション確認"] or "HTML版は最新か" not in head[0]:
         print("changed: STOP（確認リストの列の並びが変わっている。見出し: %s）" % "、".join(head[0][:8])); sys.exit(2)

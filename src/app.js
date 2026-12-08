@@ -170,7 +170,8 @@
       h += group("最近見たもの", st.recent.filter(known).filter(function (i) { return st.fav.indexOf(i) < 0; }).slice(0, 4).map(function (i) { return BY[i]; }));
       CATS.forEach(function (c) { h += group(c.name, SHEETS.filter(function (s) { return s.cat === c.id; })); });
       var qs = Object.keys(QZ).filter(qzOk);
-      if (qs.length) h += '<div class="grp">確認テスト' + (qs.some(function (i) { return QZ[i].trial; }) ? "（試作）" : "") + '</div><div class="cards">' + qs.map(quizCard).join("") + "</div>";
+      qs.sort(function (a, b) { var ia = SHEETS.indexOf(BY[a]), ib = SHEETS.indexOf(BY[b]); return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib); });   // シートの並びに合わせる
+      if (qs.length) h += '<div class="grp">確認テスト' + (qs.some(function (i) { return QZ[i].trial; }) ? "（試作）" : "") + '</div><div class="qzl">' + qs.map(quizCard).join("") + "</div>";
       if (CALC_T.length) h += '<div class="grp">計算</div><div class="cards">' + CALC_T.map(calcCard).join("") + "</div>";
       if (C.links && C.links.length) {
         h += '<div class="grp">関連ツール</div><div class="cards">' + C.links.map(function (l) {
@@ -748,7 +749,8 @@
   function quizCard(id) {
     var z = QZ[id], rb = qzRec(id, "b"), ra = qzRec(id, "a");
     var sub = ["b", "a"].filter(function (l) { return qzList(id, l).length; }).map(function (l) { var r = qzRec(id, l); return LV[l] + " " + qzList(id, l).length + "問" + (r ? "（前回 " + r.s + "/" + r.n + "）" : ""); }).join("・");
-    return '<div class="card" role="button" tabindex="0" data-quiz="' + id + '"><span class="t"><span class="n">' + esc(z.name) + '</span><span class="s wrap">' + sub + "</span></span></div>";
+    var done = ["b", "a"].filter(function (l) { return qzRec(id, l); }).map(function (l) { var r = qzRec(id, l); return LV[l] + " " + r.s + "/" + r.n; }).join("・");
+    return '<button class="qzb" data-quiz="' + id + '" aria-label="' + esc(z.name) + "の確認テスト。" + sub + '">' + esc(z.name) + (z.trial ? '<i>試作</i>' : "") + (done ? "<span>" + done + "</span>" : "") + "</button>";
   }
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function openQuiz(id, push) {
@@ -901,7 +903,7 @@
         "右上に「PDF」「HTML」と出るシートは、押すと表示を切り替えられる。ふだんはHTMLが読みやすい。",
         "PDF表示では、下の「目次」から項目へ移動できる。拡大はピンチ、ダブルタップ、右下の＋−。倍率の数字を押すと元に戻る。",
         "閉じても、次に開くと前に読んでいた場所から始まる。",
-        "左上の ‹ か、端末の「戻る」で一覧に戻る。"]) +
+        "左上の ‹ か、端末の「戻る」で一覧に戻る。"].concat(Object.keys(QZ).some(qzOk) ? ["右上に「テスト」と出るシートには確認テストがある。基本（初期研修医向け）と応用（専攻医向け）を選べ、答えるたびに解説と根拠の項目が出る。成績は端末の中だけに残る。"] : [])) +
       H("4　圏外で使う（病棟・当直の前に）") + L([
         "一度開いたシートは端末に残り、次からは通信なしで開ける。",
         "右上の ⓘ →「すべて端末に保存」で、全部をまとめて入れておける。Wi-Fiのある場所で1回やっておく。",

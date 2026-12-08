@@ -9,7 +9,7 @@
 ブランチ：main＝公開サイト（毎回1コミットで置き換える）、tools＝この手順と組み立て道具・記録（state.json＝公開中のもの、news.json＝News）。
 
 1. リポジトリ appkobo/op-x02fjrvnc7 を push 権限で使えるようにし、tools ブランチを取得する（git clone --branch tools）。`npm i` を実行。
-2. 確認リスト（Claudeのシート、config.json の list）を Claude Docs コネクタで読む。シート「確認リスト」の A1:O200 を、見出し行（1行目）ごと readCells で読む。返ってきた rows を行番号の順に並べ、各行をA列からの配列のまま（途中の空欄は null のまま、列をずらさない）rows.json に保存する。見出し行も入れる。行の末尾の空欄は切れていてよい。plan.py は見出しの名前で「公開範囲」の列を探す。この列を読み落とすと管理者のみのシートを公開してしまうので、範囲を狭めない・列を間引かない。読むだけで、シートには書かない。
+2. 確認リスト（Claudeのシート、config.json の list）を Claude Docs コネクタで読む。シート「確認リスト」の A1:Q200 を、見出し行（1行目）ごと readCells で読む。返ってきた rows を行番号の順に並べ、各行をA列からの配列のまま（途中の空欄は null のまま、列をずらさない）rows.json に保存する。見出し行も入れる。行の末尾の空欄は切れていてよい。plan.py は見出しの名前で「公開範囲」の列を探す。この列を読み落とすと管理者のみのシートを公開してしまうので、範囲を狭めない・列を間引かない。読むだけで、シートには書かない。
 3. Google Drive で `title contains 'スマホ版' and mimeType = 'application/pdf' and trashed = false` を検索（続きがあれば全ページ）。files の配列を drive.json に保存（id, title, parentId, modifiedTime）。
 4. `python3 plan.py rows.json drive.json`
    - 「changed: False」→ 何もせず終了。報告も通知も不要。
@@ -43,5 +43,7 @@
 
 ## 確認テスト（v1.14、2026-12-08）
 - 問題は `quiz/<シートのid>.json`。build.py が1つにまとめ、合言葉つきのサイトでは `s/quiz.m` として暗号化して置く。定期作業はこのフォルダをさわらない（問題の追加・修正はAkaneの指示でチャットから行う）。
-- `"trial": true` の問題は試作で、アドレスの末尾に `#trial` を付けて開いた端末でだけ出る（`#trial-off` で戻す）。Akaneが確認したら `trial` を外して公開し直す。
+- 全員に出す基準（2026-12-09 Akaneの指示）：確認リストの「テスト確認」の列が「済」のシートだけ。plan.py が見出しの名前でこの列を探し、掲載中のシートごとに qok を決める。済でないもの・列がないときは試作のままで、アドレスの末尾に `#trial` を付けて開いた端末でだけ出る（`#trial-off` で戻す）。
+- 「テスト確認」が済に変わると plan.py は changed: True を出し、Newsに「…に確認テストを追加しました」が入る。PDFの用意は要らない（一覧に出なければ何もそろえない）。
+- 確認リストは A1:Q200 を読む（「テスト確認」は今はO列）。
 - 形がおかしい問題があると build.py が止まる（公開されない）。

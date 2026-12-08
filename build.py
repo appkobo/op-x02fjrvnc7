@@ -7,7 +7,7 @@ PDFのフォルダには <id>.pdf を置く。載せるシートは plan.json �
 import sys, os, re, json, shutil, hashlib, subprocess, unicodedata
 from PIL import Image, ImageDraw
 
-VERSION = "1.14"
+VERSION = "1.15"
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "src")
 PDFJS = os.path.join(HERE, "node_modules", "pdfjs-dist", "build")
@@ -96,17 +96,20 @@ def clean_html(hs):
     return hs
 
 
-def load_quiz(okids):
+def load_quiz(okids, pubnames):
     """quiz/<シートのid>.json を読み、形を確かめる。おかしければ止める（誤った問題を黙って載せない）"""
     qd, res = os.path.join(HERE, "quiz"), {}
-    names = {x["id"]: x["name"] for x in CONF["sheets"]}
+    names = dict({x["id"]: x["name"] for x in CONF["sheets"]}, **pubnames)   # 設定にないシート（その他）は、掲載中の名前を使う
     for fn in sorted(os.listdir(qd)) if os.path.isdir(qd) else []:
         if not fn.endswith(".json"):
             continue
         raw = open(os.path.join(qd, fn), encoding="utf-8").read()
         d, sid = json.loads(raw), fn[:-5]
-        if d.get("sheet") != sid or sid not in names:
-            sys.exit("確認テスト %s：シートのidが設定にない" % fn)
+        if d.get("sheet") != sid:
+            sys.exit("確認テスト %s：ファイル名と中のidが合わない" % fn)
+        if sid not in names:      # 設定にも掲載中にもないシートのテストは載せない（止めはしない）
+            print("確認テスト %s：シートが設定にも掲載中にもないので載せない" % fn)
+            continue
         for i, q in enumerate(d["q"]):
             ok = q.get("lv") in ("b", "a") and all(isinstance(q.get(k), str) and q[k].strip() for k in ("q", "ex", "sec", "k"))
             if q.get("t") == "mc":
@@ -211,7 +214,7 @@ def main():
             json.dump({k: kk[k] for k in ("kid", "salt", "iter", "iv", "priv")}, open(os.path.join(out, d, "key.json"), "w"))
             json.dump({"items": lists[d]}, open(os.path.join(out, d, "index.json"), "w"))
     # 確認テスト：quiz/<id>.json を1つにまとめる。合言葉つきのサイトでは暗号化して置く
-    quiz = load_quiz({e["id"] for e in entries if e.get("qok")})
+    quiz = load_quiz({e["id"] for e in entries if e.get("qok")}, {e["id"]: e["name"] for e in entries})
     if skeys:
         encrypt(json.dumps({"quiz": quiz}, ensure_ascii=False).encode("utf-8"), os.path.join(out, "s", "quiz.m"), "sitekey.json")
     else:
