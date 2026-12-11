@@ -154,7 +154,7 @@
           if (hits.length >= 60) return;
           var src = window.SEARCH[s.id][pi], at = pt.indexOf(terms[0]);
           var a = Math.max(0, at - 22), b = Math.min(src.length, at + terms[0].length + 44);
-          hits.push('<button class="hit" data-open="' + s.id + '" data-page="' + (pi + 1) + '"><b>' + esc(s.name) + (s.np ? "" : "<i>" + (pi + 1) + " / " + s.n + "ページ</i>") + "</b><span>" +
+          hits.push('<button class="hit" data-open="' + s.id + '" data-page="' + (pi + 1) + '" data-ctx="' + esc(src.slice(at, at + terms[0].length + 10)) + '"><b>' + esc(s.name) + (s.np ? "" : "<i>" + (pi + 1) + " / " + s.n + "ページ</i>") + "</b><span>" +
             (a > 0 ? "…" : "") + mark(src.slice(a, b), terms) + (b < src.length ? "…" : "") + "</span></button>");
         });
       });
@@ -204,7 +204,7 @@
     var cc = e.target.closest("[data-calc]");
     if (cc) { openCalc(cc.dataset.calc, true); return; }
     var o = e.target.closest("[data-open]");
-    if (o) openSheet(o.dataset.open, o.dataset.page ? +o.dataset.page : null, true, o.dataset.page ? query.split(/\s+/)[0] : "");
+    if (o) openSheet(o.dataset.open, o.dataset.page ? +o.dataset.page : null, true, o.dataset.page ? query.split(/\s+/)[0] : "", o.dataset.ctx || "");
   });
   $("list").addEventListener("keydown", function (e) {
     if (e.key === "Enter" && e.target.dataset.calc) { openCalc(e.target.dataset.calc, true); return; }
@@ -351,7 +351,7 @@
       }
     });
   }
-  function openHtml(s, page, push, term) {
+  function openHtml(s, page, push, term, ctx) {
     var id = s.id, my = cur = { s: s, html: true, pdf: null, pgs: [], vis: {}, gen: 0, page: 1, busy: false, links: {} };
     showView("viewer"); setMode(s);
     $("vName").textContent = s.name; $("vSub").textContent = s.sub; updateStar();
@@ -386,7 +386,12 @@
           "#mw table .opn{white-space:normal!important;overflow-wrap:anywhere}" +
           "#mw table.opw .opl{position:sticky;left:0;z-index:1;box-shadow:3px 0 4px -2px rgba(0,0,0,.35)}" +
           "#mw .tw.opx::after{content:'表は横に動かせる';display:block;position:sticky;left:0;font-size:.8em;color:#6b7186;text-align:right;line-height:1.6}" +
-          "#mw .tw.opx.opf::after{content:'表は横に動かせる（左の列は固定）'}";
+          "#mw .tw.opx.opf::after{content:'表は横に動かせる（左の列は固定）'}" +
+          // キーワード検索：いま見ている場所の印と、前後へ移るボタン
+          "#mw mark.opcur{background:#ff9632!important;color:#000!important;outline:2px solid #d9480f;outline-offset:1px;border-radius:2px}" +
+          ".opnv{display:inline-flex;align-items:center;gap:4px}.opnv[hidden]{display:none}" +
+          ".opnv b{min-width:3.2em;text-align:center;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}" +
+          ".wtools .opnv button{min-width:44px;padding:0;font-size:15px;line-height:1}";
         d.head.appendChild(stl);
         d.addEventListener("click", function (e) {
           var im = e.target.closest && e.target.closest("#mw .svgw img"); if (!im) return;
@@ -408,6 +413,45 @@
           var t = d.getElementById(a.getAttribute("href").slice(1)); if (t) t.scrollIntoView();
         });
         var q = d.getElementById("q");
+        // キーワード検索のヒットを順に移れるようにする（シート側の検索は絞り込みと色づけだけなので、ここで足す）
+        var hitsEl = d.getElementById("hits");
+        if (q && hitsEl) {
+          var nv = d.createElement("span"), fi = -1, ft = 0, want = ctx ? norm(ctx).replace(/\s+/g, "") : "";
+          nv.className = "opnv"; nv.hidden = true;
+          nv.innerHTML = '<button type="button" data-d="-1" aria-label="前のキーワードへ">▲</button><b aria-live="polite"></b><button type="button" data-d="1" aria-label="次のキーワードへ">▼</button>';
+          hitsEl.parentNode.insertBefore(nv, hitsEl.nextSibling);
+          var marks = function () { return Array.prototype.filter.call(d.querySelectorAll("#mw mark"), function (m) { return m.getClientRects().length; }); };
+          var go = function (i) {
+            var m = marks(); nv.hidden = !m.length; pad();
+            if (!m.length) { fi = -1; return; }
+            fi = ((i % m.length) + m.length) % m.length;
+            Array.prototype.forEach.call(d.querySelectorAll("#mw mark.opcur"), function (x) { x.classList.remove("opcur"); });
+            m[fi].classList.add("opcur");
+            nv.querySelector("b").textContent = (fi + 1) + " / " + m.length;
+            m[fi].scrollIntoView({ block: "center", inline: "center" });
+            // 横に動かせる表の中のヒットは、表の中も動かして見える位置へ（文字を大きくしていると自動では動かないことがある）
+            for (var e = m[fi].parentElement; e && e !== d.body; e = e.parentElement) {
+              if (e.scrollWidth <= e.clientWidth + 1 || !/auto|scroll/.test(w.getComputedStyle(e).overflowX)) continue;
+              var mr = m[fi].getBoundingClientRect(), er = e.getBoundingClientRect(), k = e.clientWidth ? er.width / e.clientWidth : 1;
+              e.scrollLeft += ((mr.left + mr.width / 2) - (er.left + er.width / 2)) / (k || 1);
+            }
+          };
+          var first = function () {       // 打ち終わってから最初のヒットへ。検索結果から開いたときは、選んだ場所に近いヒットへ
+            var m = marks(), k = 0;
+            if (want) {
+              for (var j = 0; j < m.length; j++) {
+                var bl = m[j].closest("td,th,li,p,dd,dt,h2,h3,h4,summary,div") || m[j].parentNode;
+                if (norm(bl.textContent).replace(/\s+/g, "").indexOf(want) >= 0) { k = j; break; }
+              }
+              want = "";
+            }
+            go(k);
+          };
+          q.addEventListener("input", function () { fi = -1; nv.hidden = true; clearTimeout(ft); if (q.value.trim()) ft = setTimeout(function () { if (cur === my) first(); }, 450); });
+          q.addEventListener("keydown", function (e) { if (e.key !== "Enter") return; e.preventDefault(); clearTimeout(ft); if (fi < 0) first(); else go(fi + (e.shiftKey ? -1 : 1)); });
+          nv.addEventListener("click", function (e) { e.stopPropagation();    // 表の整え直し（横の位置が先頭に戻る）を起こさない
+            var b = e.target.closest("button"); if (!b) return; clearTimeout(ft); if (fi < 0) first(); else go(fi + (+b.dataset.d)); });
+        }
         if (term && q) { q.value = term; q.dispatchEvent(new Event("input", { bubbles: true })); }
         else if (st.posH[id]) w.scrollTo(0, st.posH[id]);
       };
@@ -425,10 +469,10 @@
     if (useHtml(s)) st.usePdf[s.id] = 1; else delete st.usePdf[s.id];
     save(); openSheet(s.id, null, false);
   });
-  function openSheet(id, page, push, term) {
+  function openSheet(id, page, push, term, ctx) {
     var s = BY[id]; if (!s) return;
     closeSheetDoc();
-    if (useHtml(s)) { openHtml(s, page, push, term); return; }
+    if (useHtml(s)) { openHtml(s, page, push, term, ctx); return; }
     setMode(s);
     var my = cur = { s: s, pdf: null, pgs: [], vis: {}, gen: 0, page: 1, busy: false, links: {} };
     showView("viewer");
@@ -900,6 +944,7 @@
       H("3　シートを読む") + L([
         "上から下へ読む。右上の「あ」で文字の大きさを3段階に変えられる（標準・大・特大）。",
         "横に長い表は、表の上を指で左右に動かす。左端の列は動かずに残る。",
+        "シートの上の「キーワードで探す」に語を入れると、その語のある項目だけになり、最初の場所へ移る。▼で次の場所、▲で前の場所へ移る（キーボードの確定キーでも次へ進む）。",
         "右上に「PDF」「HTML」と出るシートは、押すと表示を切り替えられる。ふだんはHTMLが読みやすい。",
         "PDF表示では、下の「目次」から項目へ移動できる。拡大はピンチ、ダブルタップ、右下の＋−。倍率の数字を押すと元に戻る。",
         "閉じても、次に開くと前に読んでいた場所から始まる。",
