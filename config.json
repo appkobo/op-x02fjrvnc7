@@ -410,7 +410,7 @@
   "text": "entry.1192003380"
  },
  "papers": {
-  "trial": true,
-  "note": "論文ピックアップ。trial が true のあいだは試作（#trial の端末だけ）。Akaneが全員に出すと決めたら false にする"
+  "trial": false,
+  "note": "論文ピックアップ。trial が true のあいだは試作（#trial の端末だけ）。2026-12-12 Akaneの判断で全員に公開（false）"
  }
 }
