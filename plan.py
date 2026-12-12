@@ -136,6 +136,15 @@ def make(rows_p, drive_p, fetched=False):
         return
     plan = {"publish": pub, "remove": remove, "blocked": blocked, "unknown": unknown, "nokey": nokey, "hbad": hbad, "todo": todo, "lock": bool(skid),
             "changed": bool(remove) or any(e["action"] != "keep" for e in pub) or any(e["qok"] != e["qwas"] for e in pub)}
+    # 論文ピックアップ（papers/）：中身が前回の公開から変わっていれば公開し直す。新しく入った週はNewsに使う
+    import papers as PP
+    plan["phash"] = PP.phash()
+    seenw = set(state.get("pweeks") or [])
+    plan["pweeks"] = [f[:-5] for f in PP.files()]
+    plan["pnew"] = [w for w in plan["pweeks"] if w not in seenw] if "pweeks" in state else []
+    plan["ptrial"] = bool((conf.get("papers") or {}).get("trial", True))
+    if plan["phash"] != state.get("phash", PP.phash() if not PP.files() else ""):
+        plan["changed"] = True
     if len(remove) > 3 or (state["published"] and not pub):   # 一度に大きく減るのは読み違いの疑い。人に確認する
         dump(plan, J("plan.json"))
         print("changed: STOP（一度に %d 枚の掲載をやめる計画になった。自動では進めない）" % len(remove)); sys.exit(2)
@@ -178,6 +187,9 @@ def news(plan_p):
     if upd: new.append({"d": d, "t": "「" + "」「".join(upd) + "」を更新しました"})
     if rem: new.append({"d": d, "t": "「" + "」「".join(rem) + "」は内容を確認中のため、掲載を一時止めています"})
     if hid: new.append({"d": d, "t": "「" + "」「".join(hid) + "」の掲載を止めています"})
+    if plan.get("pnew") and not plan.get("ptrial"):
+        fl = sorted({"総合診療" if w.endswith("-gp") else "内分泌・代謝" for w in plan["pnew"]}, reverse=True)
+        new.append({"d": d, "t": "今週の論文（" + "、".join(fl) + "）を追加しました"})
     qon = [e["name"] for e in P if e.get("qok") and not e.get("qwas")]
     if qon: new.append({"d": d, "t": "「" + "」「".join(qon) + "」に確認テストを追加しました"})
     dump(new + news, J("news.json"))
@@ -185,7 +197,10 @@ def news(plan_p):
 
 def state(plan_p):
     plan = load(plan_p)
-    dump({"published": {e["id"]: {k: e[k] for k in KEEP if k in e} for e in plan["publish"]}}, J("state.json"))
+    st = {"published": {e["id"]: {k: e[k] for k in KEEP if k in e} for e in plan["publish"]}}
+    for k in ("phash", "pweeks"):
+        if k in plan: st[k] = plan[k]
+    dump(st, J("state.json"))
     print("state:", len(plan["publish"]), "枚")
 
 if __name__ == "__main__":

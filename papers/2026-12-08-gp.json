@@ -1,0 +1,17 @@
+{
+ "field": "gp",
+ "week": "2026-12-08",
+ "items": [
+  {"title": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial", "jt": "HPVワクチンは9〜10歳から勧めると完了率が上がる", "journal": "JAMA", "ym": "2026年12月", "design": "RCT", "basis": "不明",
+   "one": "米国31小児科診療所・6.2万人超のクラスターRCTで、HPVワクチンの推奨開始を9〜10歳に前倒しすると13歳までの2回接種完了率が約62%対45%に上昇し、他の定期接種への悪影響はなかった。",
+   "points": "推奨年齢を早めるだけの低コストな診療所レベルの方針変更で接種完了が大きく改善しうる。日本の定期接種（小6〜高1）の勧め方・タイミングを考える材料になるが、制度と対象年齢が異なるため直接の外挿には注意が必要だ。"},
+  {"title": "Risk of oesophagogastric cancer in English primary care patients with a relevant symptom record or symptomatically similar disease diagnosis: a retrospective cohort study", "jt": "胃・食道がんの紹介判断に「似た病名」と喫煙・年齢を加味する", "journal": "British Journal of General Practice", "ym": "2026年11月", "design": "コホート", "basis": "不明",
+   "url": "https://bjgp.org/content/early/2026/11/30/BJGP.2026.0405",
+   "one": "英国プライマリケアの2007〜2018年データで、ディスペプシア・嚥下障害などの症状やGERD・胃炎など症状の似た疾患の記録後12か月の胃・食道がんリスクを年齢・性別・喫煙別に推定し、嚥下障害（OR 2.84）、ディスペプシア（OR 2.11）、現喫煙（OR 2.06）がリスクを押し上げ、組み合わせ次第で3%の紹介閾値を超えることを示した。",
+   "points": "「GERD」「胃炎」とラベル付けされた患者でも、喫煙や高齢との組み合わせでがんリスクが紹介閾値を超えうる。既診断ラベルに安心せず、リスク因子を重ねて再評価する診断推論の重要性を裏付ける。"},
+  {"title": "Advance Care Planning for Black and White Older Adults With Serious Illness: The EQUAL ACP Randomized Trial", "jt": "ACPは支援型も自己記入型も完了率に大差なし、ただし人種で効き方が異なる", "journal": "JAMA", "ym": "2026年12月（オンライン2026年10月）", "design": "RCT", "basis": "不明",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2854960",
+   "one": "米南部10診療所（9つがプライマリケア）で重篤疾患をもつ65歳以上の黒人・白人791人を対象に、ファシリテーター支援型ACP（Respecting Choices）と自己記入型（Five Wishes）を比較し、1年以内のACP完了は各人種内で有意差がなかったが、支援型は黒人で相対的に有効な傾向（交互作用あり）を示した。",
+   "points": "ACPは手法を問わず約7割で完了しており、「何かしら始める」ことの価値が示唆される。対象者の背景によって有効な支援形態が異なりうるため、一律の手法ではなく患者に合わせた選択が重要である。"}
+ ]
+}

@@ -275,3 +275,24 @@ details.hdl .ctg{padding:6px 2px}
 .qzb:active{border-color:var(--acc)}
 .qzb i{font-style:normal;font-size:11px;padding:0 5px;border:1px solid var(--acc);border-radius:5px;color:var(--acc)}
 .qzb span{font-size:12px;color:var(--mut)}
+
+/* 論文ピックアップ */
+#papers{display:flex;flex-direction:column}#papers[hidden]{display:none}
+#papersMain{flex:1;overflow-y:auto;padding:12px 14px calc(24px + var(--safe-b,0px));zoom:var(--fz,1)}
+.ppnote{padding:8px 12px;border:1px solid #d9a441;border-radius:10px;background:rgba(217,164,65,.12);font-size:13px!important;line-height:1.6!important}
+.pps{margin:10px 0 4px}
+.pp{margin:8px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pp.on{border-color:var(--acc)}
+.pph{display:block;width:100%;padding:12px 14px 4px;text-align:left;background:none;border:0;color:var(--tx)}
+.pph b{display:block;font-size:15.5px;line-height:1.5}
+.pph span{display:block;margin-top:4px;font-size:12px;color:var(--mut);line-height:1.5}
+.pph::after{content:"くわしく ▾";display:block;margin-top:6px;font-size:12px;color:var(--acc)}
+.pp.on .pph::after{content:"閉じる ▴"}
+.pp .ppone{margin:6px 14px 12px!important;font-size:14px!important}
+.ppd{padding:2px 14px 14px;border-top:1px solid var(--line)}
+.ppd h4{margin:14px 0 4px;font-size:13px;color:var(--acc)}
+.ppd p{margin:4px 0!important;font-size:14px!important}
+.ppd .ppt{margin-top:12px!important;font-size:12.5px!important;color:var(--mut);overflow-wrap:anywhere}
+.ppd dl{margin:0}.ppd dt{margin-top:8px;font-size:12.5px;color:var(--mut)}.ppd dd{margin:2px 0 0;font-size:14px;line-height:1.7}
+.ppl{display:flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;margin-top:12px}
+.ppl svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}

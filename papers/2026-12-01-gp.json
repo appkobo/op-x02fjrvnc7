@@ -1,0 +1,18 @@
+{
+ "field": "gp",
+ "week": "2026-12-01",
+ "items": [
+  {"title": "Blood-Pressure–Lowering Treatment across the Cardiovascular Risk Spectrum", "jt": "低リスク層でも降圧の相対効果は同じ、ただし絶対利益と害のバランスは要相談", "journal": "The New England Journal of Medicine", "ym": "2026年11月", "design": "SR/メタ解析", "basis": "不明",
+   "url": "https://doi.org/10.1056/NEJMoa2607848",
+   "one": "BPLTTCによる51RCT・35.7万人のIPDメタ解析。収縮期血圧5mmHg低下あたり主要心血管イベントはHR 0.90で、予測5年リスク4%未満の最低リスク層を含め相対効果は全リスク層で一定だった。一方、絶対リスク減少は最低リスク層0.4%（NNT 255）、最高リスク層2.6%（NNT 38）と大きく異なり、低血圧関連・腎・転倒関連の有害事象も全層で増加した。",
+   "points": "「低リスクだから降圧不要」とは言えないが、低リスク層ではNNTが大きく有害事象との兼ね合いが重要になる。絶対リスクに基づく共有意思決定（リスク計算→NNT/NNHの提示）をプライマリケアで行う根拠となる。"},
+  {"title": "Intensive Blood-Pressure Control in Patients with Previous Ischemic Stroke", "jt": "脳梗塞既往では収縮期120mmHg未満の強化降圧で心血管イベント減少", "journal": "The New England Journal of Medicine", "ym": "2026年11月", "design": "RCT", "basis": "不明",
+   "url": "https://doi.org/10.1056/NEJMoa2612924",
+   "one": "虚血性脳卒中/TIA既往の安定患者4,368人で、収縮期血圧目標120mmHg未満は140mmHg未満と比べて、中央値3.9年で心血管複合エンドポイントを減少させた（10.9% vs 13.5%、HR 0.79）。一方、腎複合エンドポイント（主に持続的eGFR低下）は増加した（3.9% vs 2.2%）。",
+   "points": "脳卒中二次予防で「より低い目標」を支持するRCTエビデンスである。ただし腎機能低下が増えるため、eGFR・電解質のモニタリングと、フレイル・起立性低血圧のある患者での個別化が前提となる。同時発表のOPTIMAL-DIABETES（糖尿病では有意差なし）との対比も重要である。"},
+  {"title": "Time Since Last Denosumab Dose and Jaw Osteonecrosis Risk After Tooth Extraction in Osteoporosis", "jt": "抜歯はデノスマブ最終投与から5〜7か月以降で顎骨壊死リスク低下", "journal": "JAMA Internal Medicine", "ym": "2026年11月", "design": "コホート", "basis": "不明",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2857048",
+   "one": "韓国国民健康保険データで、デノスマブ使用中に抜歯を受けた65歳以上の骨粗鬆症患者42,403人を解析。最終投与から90日以内に比べ、151〜210日でHR 0.71、211〜270日で0.41、270日超で0.28と顎骨壊死リスクが低下し、9か月までの延期で骨折リスクの増加はみられなかった。",
+   "points": "デノスマブは休薬でリバウンド骨折の懸念があるため、抜歯時の対応が難しかった。待機的抜歯であれば最終投与から5〜7か月以降に予定し、次回投与はなるべく遅らせすぎずに再開するという歯科との調整に使える実用的データである。"}
+ ]
+}

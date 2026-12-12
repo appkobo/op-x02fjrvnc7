@@ -47,3 +47,9 @@
 - 「テスト確認」が済に変わると plan.py は changed: True を出し、Newsに「…に確認テストを追加しました」が入る。PDFの用意は要らない（一覧に出なければ何もそろえない）。
 - 確認リストは A1:Q200 を読む（「テスト確認」は今はO列）。
 - 形がおかしい問題があると build.py が止まる（公開されない）。
+
+## 論文ピックアップ（v1.17、2026-12-12）
+- 毎週の定期作業（月曜＝内分泌・代謝、火曜＝総合診療）が、選んだ3本を `papers/<掲載週>-<gp|endo>.json` に置いて tools ブランチへ push する。形は papers.py の先頭に書いてある。`python3 papers.py --check <file>` で確かめてから push する。`python3 papers.py --seen` で、これまでに載せた論文（全分野）を出せる。
+- 毎朝の自動公開は papers/ をさわらない。plan.py が中身の変化を見つけると changed: True になり、build.py が1つにまとめて `s/papers.m`（暗号）として置く。PDFの用意は要らない。
+- config.json の `papers.trial` が true のあいだは試作で、アドレスの末尾に `#trial` を付けて開いた端末でだけ出る。全員に出すのはAkaneが決めてから（false にする）。
+- 画面には「AIが自動で集めて要約したもの。確認は入っていない」と必ず出る。

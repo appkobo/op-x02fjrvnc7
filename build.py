@@ -7,7 +7,7 @@ PDFのフォルダには <id>.pdf を置く。載せるシートは plan.json �
 import sys, os, re, json, shutil, hashlib, subprocess, unicodedata
 from PIL import Image, ImageDraw
 
-VERSION = "1.16"
+VERSION = "1.17"
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "src")
 PDFJS = os.path.join(HERE, "node_modules", "pdfjs-dist", "build")
@@ -220,6 +220,14 @@ def main():
     else:
         json.dump({"quiz": quiz}, open(os.path.join(out, "quiz.json"), "w", encoding="utf-8"), ensure_ascii=False)
     print("確認テスト", ", ".join("%s %d問%s" % (k, len(v["q"]), "（試作）" if v.get("trial") else "") for k, v in quiz.items()) or "なし")
+    # 論文ピックアップ：papers/ を1つにまとめる。設定の papers.trial が true のあいだは、試作の表示をオンにした端末でだけ出る
+    import papers as PP
+    pp = {"trial": bool((CONF.get("papers") or {}).get("trial", True)), "weeks": PP.load_all()}
+    if skeys:
+        encrypt(json.dumps({"papers": pp}, ensure_ascii=False).encode("utf-8"), os.path.join(out, "s", "papers.m"), "sitekey.json")
+    else:
+        json.dump({"papers": pp}, open(os.path.join(out, "papers.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    print("論文", "%d週分、%d本%s" % (len(pp["weeks"]), sum(len(w["items"]) for w in pp["weeks"]), "（試作）" if pp["trial"] else ""))
     if skeys:   # Newsにはシートの題名が入るので、これも暗号化して置く
         encrypt(json.dumps({"news": NEWS}, ensure_ascii=False).encode("utf-8"), os.path.join(out, "s", "site.m"), "sitekey.json")
     import datetime, zoneinfo
@@ -242,9 +250,9 @@ def main():
     if keys:
         shell += ["a/key.json", "a/index.json"]
     if skeys:
-        shell += ["s/key.json", "s/index.json", "s/site.m", "s/quiz.m"]
+        shell += ["s/key.json", "s/index.json", "s/site.m", "s/quiz.m", "s/papers.m"]
     else:
-        shell += ["quiz.json"]
+        shell += ["quiz.json", "papers.json"]
     stamp = hashlib.sha1()
     for fn in shell[1:]:
         stamp.update(open(os.path.join(out, fn), "rb").read())

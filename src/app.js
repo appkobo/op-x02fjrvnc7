@@ -169,6 +169,7 @@
       h += group("お気に入り", st.fav.filter(known).map(function (i) { return BY[i]; }));
       h += group("最近見たもの", st.recent.filter(known).filter(function (i) { return st.fav.indexOf(i) < 0; }).slice(0, 4).map(function (i) { return BY[i]; }));
       CATS.forEach(function (c) { h += group(c.name, SHEETS.filter(function (s) { return s.cat === c.id; })); });
+      if (ppOk()) { var w0 = PP.weeks[0]; h += '<div class="grp">今週の論文' + (PP.trial ? "（試作）" : "") + '</div><div class="cards"><div class="card" role="button" tabindex="0" data-papers="1"><span class="t"><span class="n">論文ピックアップ</span><span class="s wrap">総合診療・内分泌代謝から週3本ずつ。最新 ' + esc(ppDate(w0.week)) + "（" + PPF[w0.field] + "）</span></span></div></div>"; }
       var qs = Object.keys(QZ).filter(qzOk);
       qs.sort(function (a, b) { var ia = SHEETS.indexOf(BY[a]), ib = SHEETS.indexOf(BY[b]); return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib); });   // シートの並びに合わせる
       if (qs.length) h += '<div class="grp">確認テスト' + (qs.some(function (i) { return QZ[i].trial; }) ? "（試作）" : "") + '</div><div class="qzl">' + qs.map(quizCard).join("") + "</div>";
@@ -199,6 +200,7 @@
     if (act && act.dataset.act === "news") { openPanel("<h2>News</h2><div class=\"news\">" + C.news.map(newsRow).join("") + "</div>"); return; }
     if (act && act.dataset.act === "help") { openPanel(helpHtml()); return; }
     if (act && act.dataset.act === "feedback") { openFeedback(null); return; }
+    if (e.target.closest("[data-papers]")) { openPapers(true); return; }
     var qq = e.target.closest("[data-quiz]");
     if (qq) { openQuiz(qq.dataset.quiz, true); return; }
     var cc = e.target.closest("[data-calc]");
@@ -209,6 +211,7 @@
   $("list").addEventListener("keydown", function (e) {
     if (e.key === "Enter" && e.target.dataset.calc) { openCalc(e.target.dataset.calc, true); return; }
     if (e.key === "Enter" && e.target.dataset.quiz) { openQuiz(e.target.dataset.quiz, true); return; }
+    if (e.key === "Enter" && e.target.dataset.papers) { openPapers(true); return; }
     if (e.key === "Enter" && e.target.classList.contains("card")) openSheet(e.target.dataset.open, null, true);
   });
   $("chips").addEventListener("click", function (e) {
@@ -252,6 +255,7 @@
     $("viewer").hidden = name !== "viewer";
     $("calc").hidden = name !== "calc";
     $("quiz").hidden = name !== "quiz";
+    $("papers").hidden = name !== "papers";
   }
   function setLoading(msg, err) {
     var l = $("loading");
@@ -751,6 +755,7 @@
   $("btnFs2").addEventListener("click", function () { $("btnFs").click(); });
   $("btnFs3").addEventListener("click", function () { $("btnFs").click(); });
   $("btnFs4").addEventListener("click", function () { $("btnFs").click(); });
+  $("btnFs5").addEventListener("click", function () { $("btnFs").click(); });
   $("btnCalcBack").addEventListener("click", function () { if (history.state && history.state.calc) history.back(); else goHome(); });
   $("sheetBody").addEventListener("click", function (e) {
     var fsb = e.target.closest("[data-fs]");
@@ -920,6 +925,68 @@
     if (qz && qz.ph === "q") { qz.ph = "start"; quizRender(); toast("テストを中断した"); return; }
     if (history.state && history.state.quiz) history.back(); else goHome();
   });
+
+  /* ---------- 論文ピックアップ ----------
+     毎週の定期作業が選んだ論文（総合診療・内分泌代謝、各3本）。tools ブランチの papers/ を組み立てで1つにまとめたもの。
+     AIが自動で集めて要約したもので、人の確認は入っていない。画面にそのことを必ず出す */
+  var PP = { weeks: [] }, PPF = { gp: "総合診療", endo: "内分泌・代謝" }, ppF = "all", ppOpen = {};
+  function ppOk() { return !!(PP.weeks && PP.weeks.length) && (!PP.trial || st.trial); }
+  function ppDate(w) { var m = /^(\d+)-(\d+)-(\d+)$/.exec(w); return m ? m[1] + "." + (+m[2]) + "." + (+m[3]) : w; }
+  function papersLoad() {
+    var p = C.lock ? (siteKey ? fetch("s/papers.m", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP"); return r.arrayBuffer(); }).then(function (b) { return ADM.open(siteKey, b); }).then(function (pt) { return JSON.parse(new TextDecoder().decode(pt)); }) : Promise.reject())
+      : fetch("papers.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP"); return r.json(); });
+    return p.then(function (d) {
+      PP = d.papers || { weeks: [] };
+      if (!$("papers").hidden) papersRender(); else if (!cur && $("quiz").hidden && $("calc").hidden) renderHome();
+      if (location.hash === "#papers" && ppOk() && !cur && $("papers").hidden) openPapers(false);
+    }, function () {});
+  }
+  function openPapers(push) {
+    if (!ppOk()) return;
+    closeSheetDoc(); setLoading(null); $("viewer").classList.remove("hm"); hframe.hidden = true; showView("papers");
+    if (push) history.pushState({ papers: 1 }, "", "#papers");
+    papersRender(); $("papersMain").scrollTop = 0;
+  }
+  function papersRender() {
+    var h = '<div class="qbox"><p class="ppnote">AIが自動で集めて要約したもの。内容の確認は入っておらず、誤りを含むことがある。診療や発表に使う前に、必ず原著を確認すること。</p>' +
+      '<div class="seg pps" role="group" aria-label="分野">' + [["all", "すべて"], ["gp", "総合診療"], ["endo", "内分泌・代謝"]].map(function (x) {
+        return '<button data-ppf="' + x[0] + '"' + (ppF === x[0] ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + ">" + x[1] + "</button>";
+      }).join("") + "</div>";
+    var ws = PP.weeks.filter(function (w) { return ppF === "all" || w.field === ppF; });
+    if (!ws.length) h += "<p>この分野の論文は、まだ入っていない。</p>";
+    ws.forEach(function (w) {
+      h += '<div class="grp">' + esc(ppDate(w.week)) + "の週　" + PPF[w.field] + "</div>";
+      w.items.forEach(function (p, i) {
+        var k = w.week + "-" + w.field + "-" + i, op = !!ppOpen[k];
+        h += '<article class="pp' + (op ? " on" : "") + '"><button class="pph" data-ppk="' + k + '" aria-expanded="' + op + '"><b>' + esc(p.jt) + "</b><span>" + esc(p.journal) + "・" + esc(p.ym) + "・" + esc(p.design) + "</span></button>" +
+          '<p class="ppone">' + esc(p.one) + "</p>";
+        if (op) {
+          h += '<div class="ppd"><p class="ppt">' + esc(p.title) + (p.authors ? "<br>" + esc(p.authors) : "") + "</p>";
+          if (p.sum && p.sum.length) h += "<h4>研究の概要</h4><dl>" + p.sum.map(function (x) { return "<dt>" + esc(x[0]) + "</dt><dd>" + esc(x[1]) + "</dd>"; }).join("") + "</dl>";
+          h += "<h4>臨床的に重要なポイント</h4><p>" + esc(p.points) + "</p>";
+          if (p.limits) h += "<h4>限界</h4><p>" + esc(p.limits) + "</p>";
+          if (p.memo) h += "<h4>実践メモ</h4><p>" + esc(p.memo) + "</p>";
+          if (p.why) h += "<h4>選んだ理由</h4><p>" + esc(p.why) + "</p>";
+          h += '<p class="qsec">要約の元：' + (p.basis === "不明" ? "記録なし（以前のNotionの記録から移したもの）" : esc(p.basis) + "まで読んで作成") + "</p>";
+          h += p.url ? '<a class="big ghost ppl" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">原著のページを開く' + EXT + "</a>" : '<p class="qsec">原著のリンクは記録がない。題名で検索して確認する。</p>';
+          h += "</div>";
+        }
+        h += "</article>";
+      });
+    });
+    $("papersMain").innerHTML = h + "</div>";
+  }
+  $("papersMain").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.ppf) { ppF = b.dataset.ppf; papersRender(); $("papersMain").scrollTop = 0; return; }
+    if (b.dataset.ppk) {
+      var k = b.dataset.ppk, y = b.getBoundingClientRect().top;
+      ppOpen[k] = !ppOpen[k]; papersRender();
+      var nb = $("papersMain").querySelector('[data-ppk="' + k + '"]');      // 開閉しても、押した論文が同じ高さに残るようにする
+      if (nb) $("papersMain").scrollTop += nb.getBoundingClientRect().top - y;
+    }
+  });
+  $("btnPpBack").addEventListener("click", function () { if (history.state && history.state.papers) history.back(); else goHome(); });
 
   /* ---------- 使い方 ---------- */
   function helpHtml() {
@@ -1134,7 +1201,7 @@
       if (r[0] !== true) return false;
       if ($("lock")) $("lock").hidden = true;
       if (!cur) renderHome();
-      quizLoad();
+      quizLoad(); papersLoad();
       return true;
     }, function () { return false; });
   }
@@ -1199,7 +1266,8 @@
     if (s.s) { if (!cur || cur.s.id !== s.s) openSheet(s.s, null, false); }
     else if (s.calc) { if ($("calc").hidden) openCalc(s.calc, false); }
     else if (s.quiz) { if ($("quiz").hidden) openQuiz(s.quiz, false); }
-    else if (cur || !$("viewer").hidden || !$("calc").hidden || !$("quiz").hidden) goHome();
+    else if (s.papers) { if ($("papers").hidden) openPapers(false); }
+    else if (cur || !$("viewer").hidden || !$("calc").hidden || !$("quiz").hidden || !$("papers").hidden) goHome();
   });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") { if (!$("sheet").hidden) closePanel(); else if (cur) $("btnBack").click(); else if (!$("calc").hidden) $("btnCalcBack").click(); }
@@ -1213,7 +1281,7 @@
   }
   /* 新しい版が出ていたら、一覧を見ているときに1回だけ自動で読み込み直す */
   function checkFresh() {
-    if (cur || !$("sheet").hidden || !$("calc").hidden || !$("quiz").hidden || !navigator.onLine) return;   // 計算の入力中は読み込み直さない
+    if (cur || !$("sheet").hidden || !$("calc").hidden || !$("quiz").hidden || !$("papers").hidden || !navigator.onLine) return;   // 計算の入力中は読み込み直さない
     fetch("catalog.js?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {
       var u = (t.match(/"updated":"([^"]*)"/) || [])[1], done = null;
       if (!u || u === C.updated || cur) return;
@@ -1255,5 +1323,5 @@
       siteKey = rec.key;
       return siteLoad().then(function (ok) { if (ok) { openFirst(); startAdm(); } else if (!SHEETS.length) showLock("読み込めなかった。通信できる場所でもう一度。"); });
     }).catch(ask);
-  } else { quizLoad(); openFirst(); startAdm(); }
+  } else { quizLoad(); papersLoad(); openFirst(); startAdm(); }
 })();
