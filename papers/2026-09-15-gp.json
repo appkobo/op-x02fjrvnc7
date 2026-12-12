@@ -1,0 +1,37 @@
+{
+ "field": "gp",
+ "week": "2026-09-15",
+ "items": [
+  {
+   "title": "Ruling out acute coronary syndrome in primary care: a diagnostic trial (POB-HELP)",
+   "jt": "Marburg Heart Score＋高感度トロポニンI POCTで、プライマリケアの胸痛からACSを安全に除外できる",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年9月",
+   "design": "RCT",
+   "url": "https://doi.org/10.3399/BJGP.2026.0167",
+   "basis": "不明",
+   "one": "オランダの診療所クラスター無作為化診断試験。Marburg Heart Score（MHS）と高感度トロポニンI（hs-cTnI）POCTを組み合わせた臨床決断ルールは、ACSに対し感度98.3％・陰性的中率99.7％、心筋梗塞に対しては感度・陰性的中率ともに100％であった。ただし紹介率は通常診療と有意差がなかった。",
+   "points": "外来の胸痛診療で「帰してよいか」を判断する根拠となる。除外能は高いが特異度は約49％と低く、紹介を減らす効果は示されなかったため、過剰紹介の削減を期待して導入するのは早計である。"
+  },
+  {
+   "title": "Prenatal Acetaminophen (Paracetamol) Use and the Risk of Autism and/or Attention-Deficit/Hyperactivity Disorder Among Sibling-Matched Cohorts",
+   "jt": "きょうだい比較デザインでは、妊娠中のアセトアミノフェン使用と自閉スペクトラム症・ADHDの関連は消失する",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年9月",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "香港の70万組を超える母児コホートからきょうだい対応コホートを構築した研究。通常のコホート解析では正の関連がみられたが、きょうだい比較では自閉スペクトラム症（aHR 1.00）・ADHD（aHR 1.01）ともに関連は消失し、曝露時期・累積量・使用パターンによらず一貫していた。",
+   "points": "妊婦の発熱・疼痛時にアセトアミノフェンを使ってよいかという、日常的で答えにくい質問に対する有力な根拠となる。従来報告の正の関連は家族背景による残差交絡で説明できる可能性が高い。"
+  },
+  {
+   "title": "Mindfulness-Based Group Medical Visits for Persons With Chronic Low Back Pain: A Randomized Clinical Trial",
+   "jt": "プライマリケアで行うオンライン集団マインドフルネス外来は慢性腰痛を改善するが、効果量は臨床的最小重要差に届かない",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年9月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "米国3州のプライマリケアで行われたプラグマティックRCT（OPTIMUM試験、451名）。8週間の遠隔集団マインドフルネス外来は、通常診療と比べPEGスコアを6か月時点で有意に改善した（群間差−0.62）が、事前設定した臨床的最小重要差1点には達しなかった。",
+   "points": "慢性腰痛に対する非薬物療法をプライマリケアの枠内で提供できる可能性を示す。効果は統計学的に有意だが小さく、オピオイドやNSAIDsの代替というより併用・補完の位置づけで考えるのが妥当である。"
+  }
+ ]
+}

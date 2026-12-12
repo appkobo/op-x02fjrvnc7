@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-10-20",
+ "items": [
+  {
+   "title": "Clinical Decision Support for Fall Prevention in Primary Care: The eSTEPS Cluster Randomized Clinical Trial",
+   "jt": "転倒予防の電子カルテ支援で転倒が約1割減",
+   "journal": "JAMA Network Open",
+   "ym": "2026年10月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855390",
+   "basis": "不明",
+   "one": "転倒リスク陽性の65歳以上11,945名で、電子カルテ内の運動処方支援により転倒が19.3対21.2/100人年（RR 0.91）に減少した。",
+   "points": "転倒スクリーニングに運動処方の入力支援を組み合わせる実装の有効性を示す。ただし絶対差は小さく、処方率は22%にとどまる。"
+  },
+  {
+   "title": "Evaluation of Intervention Strategies to Improve Follow-Up Colonoscopy After Abnormal FIT/FOBT Result: A Systematic Review and Meta-Analysis",
+   "jt": "便潜血陽性後の大腸内視鏡完遂を上げる介入",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年10月",
+   "design": "SR/メタ解析",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2854543",
+   "basis": "不明",
+   "one": "便潜血陽性後の精査完遂率は対照47.8%から介入後69.1%へ上昇し、自動紹介（RR 1.68）やリマインダーが有効だった。",
+   "points": "スクリーニングは陽性後の精査完遂まで含めて設計すべきだと示す。ただし異質性が大きく、非ランダム化研究が多い。"
+  },
+  {
+   "title": "Temporary Cessation of DMARD Therapy and COVID-19 Supplemental Dose Vaccine Immunogenicity in Patients With Inflammatory Arthritis: The COVER Randomized Clinical Trial",
+   "jt": "DMARD休薬は不要、追加接種時に休薬しても抗体は上がらず",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年10月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2854542",
+   "basis": "不明",
+   "one": "炎症性関節炎840名で、COVID-19追加接種時の2週間の休薬は抗体反応を高めず（比0.96）、フレアが増えた（OR 2.27）。",
+   "points": "免疫抑制薬使用者のワクチン接種時に、休薬を日常的には勧めなくてよい根拠になる。"
+  },
+  {
+   "title": "Effect of the CP@clinic program (Community Paramedicine at Clinic program) on health care utilization from administrative data during and after the intervention: a cluster-randomized controlled trial",
+   "journal": "Frontiers in Health Services",
+   "ym": "2026年10月",
+   "design": "RCT",
+   "url": "https://www.frontiersin.org/journals/health-services/articles/10.3389/frhs.2026.1939050/full",
+   "basis": "不明",
+   "one": "低所得高齢者の集合住宅で救急救命士による週次の健康相談を行い、非選択的入院が介入中0.75倍、介入後0.82倍に減少した。",
+   "points": "地域での予防的な出張型プライマリケアが入院を減らしうることを示す。多重比較の補正がなく、結果は慎重に解釈すべきである。"
+  },
+  {
+   "title": "Communicating Uncertainties About the Benefits and Risks of New Cancer Drugs: Two Randomized Clinical Trials",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年10月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2854917",
+   "basis": "不明",
+   "one": "米国成人6,272名で、新規がん薬の不確実性（単群試験・代替エンドポイントなど）を伝えると服用意向が平均10.1ポイント低下した。",
+   "points": "新薬の説明で不確実性を明示すると意思決定が変わりうる。ただし仮想的な意思決定であり、実臨床での転帰は未検証である。"
+  },
+  {
+   "title": "Serologic Immunity to Hepatitis A and B in US Adults and High-Risk Populations",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年8月",
+   "design": "横断/質的",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2852503",
+   "basis": "不明",
+   "one": "NHANES 13,514名の解析で、A型肝炎免疫は39.5%、B型肝炎免疫は27.1%にとどまり、高リスク群でも低かった。",
+   "points": "慢性肝疾患・CKD・糖尿病などの患者でワクチン接種歴や抗体の確認が不十分である可能性を示す。横断研究で因果は言えない。"
+  },
+  {
+   "title": "Primary care cardiovascular risk reduction after pregnancy complications: a qualitative systematic review",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年10月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/10/05/BJGP.2026.0110",
+   "basis": "不明",
+   "one": "妊娠合併症後の女性339名・18研究の質的統合で、産後の回復、育児負担、リスク認識が心血管リスク低減行動の鍵であった。",
+   "points": "妊娠高血圧や妊娠糖尿病の既往を聴取し、将来の心血管リスクとして継続的にフォローする視点を支持する。英国の研究がなく、移転可能性は未検証である。"
+  },
+  {
+   "title": "Cost-Effectiveness of HCV Screening in Emergency Departments Using DETECT Hep C Trial Results",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年10月",
+   "design": "その他",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2855588",
+   "basis": "不明",
+   "one": "救急外来での非ターゲットHCVスクリーニングは費用対効果が良好（ICER 12,820ドル/QALY）だが、絶対的な利益は小さい。",
+   "points": "HCV排除に向けた一般集団スクリーニングの根拠だが、シミュレーションに依存し、日本の医療システムへの外挿は慎重を要する。"
+  },
+  {
+   "title": "Prescriber Practices and Barriers to Providing Prescription Medication Instructions for Patients With a Non-English Language Preference",
+   "journal": "Annals of Family Medicine",
+   "ym": "2026年9月",
+   "design": "横断/質的",
+   "url": "https://www.annfammed.org/content/24/5",
+   "basis": "不明",
+   "one": "外来処方医169名の調査で、61.5%が非英語話者向けの薬剤説明の最善策を知らず、時間と翻訳資源の不足が主な障壁だった。",
+   "points": "外国人患者への服薬説明の質を保つには、翻訳ラベルや通訳体制の整備が必要である。単施設の調査で一般化は限定的である。"
+  },
+  {
+   "title": "Quality Improvement in Residency: Training, Projects, and Outcomes",
+   "journal": "Annals of Family Medicine",
+   "ym": "2026年9月",
+   "design": "横断/質的",
+   "url": "https://www.annfammed.org/content/24/5/431",
+   "basis": "不明",
+   "one": "米国家庭医療レジデンシー責任者321名の調査で、臨床的変化につながるQIはチーム参加・複数年の継続・成果発表と関連していた。",
+   "points": "研修プログラムでのQI教育設計の参考になる。自己申告調査であり、因果関係は言えない。"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-08-11",
+ "items": [
+  {
+   "title": "Cardiovascular outcomes associated with tirzepatide versus sitagliptin in adults with type 2 diabetes and established atherosclerotic cardiovascular disease",
+   "jt": "チルゼパチド、実臨床でも心血管イベント減少と関連",
+   "journal": "The BMJ",
+   "ym": "2026年8月",
+   "design": "コホート",
+   "url": "https://www.bmj.com/content/394/bmj-2026-100011",
+   "basis": "不明",
+   "one": "米国2大クレームデータベースで2型糖尿病＋ASCVD患者のチルゼパチド開始群3万5353人とシタグリプチン開始群1万7618人を比較。1年MACEは2.9% vs 4.4%（相対32%減、NNT約70）で、主に心筋梗塞と全死亡の減少による関連であった。",
+   "points": "専用の心血管アウトカム試験（SURPASS-CVOT以外の実臨床データ）が限られる中、チルゼパチドの心血管ベネフィットを支持する実臨床エビデンス。ただし観察研究でありチャネリングバイアスは残るため、効果量をRCTと同等に扱うべきではない。"
+  },
+  {
+   "title": "Impact of structured medication reviews on prescribing in English primary care: a retrospective observational cohort study",
+   "jt": "英国の構造化服薬レビュー、処方の開始と中止の両方を促進",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "コホート",
+   "url": "https://bjgp.org/content/76/769/e603",
+   "basis": "不明",
+   "one": "英国の適格高齢者63万人のうちSMR実施は12.9%にとどまったが、実施群では潜在的不適切処方の12.5〜40.0%が3か月以内に是正され、NSAIDs・ベンゾジアゼピン等の中止と、ACE阻害薬・スタチン等の新規開始の双方が有意に増加した。",
+   "points": "薬剤師主導の構造化服薬レビューは「減薬のみ」でなく処方最適化（開始も中止も）として機能することを全国規模データで示した。日本のポリファーマシー外来・施設入所者の処方見直しでも、中止一辺倒でなく適応外の未治療への対応も含めた双方向の最適化が支持される。"
+  },
+  {
+   "title": "Comparative effectiveness of azithromycin versus roflumilast in patients with chronic obstructive pulmonary disease: emulated target trial",
+   "jt": "COPD増悪予防、アジスロマイシンがロフルミラストをやや上回る",
+   "journal": "The BMJ",
+   "ym": "2026年8月",
+   "design": "観察研究",
+   "url": "https://www.bmj.com/content/394/bmj-2026-100111",
+   "basis": "不明",
+   "one": "米国クレームデータ（2011〜2024年）でCOPD増悪予防目的の維持療法としてアジスロマイシンまたはロフルミラストを新規開始した7550組のマッチドペアを比較するターゲットトライアルエミュレーション。全死因入院または死亡を含む複数のアウトカムでアジスロマイシンが概ね良好だった。",
+   "points": "直接比較RCT（RELIANCE試験）の結果が待たれる領域で、頻回増悪型COPDの追加治療選択に実臨床の比較データを提供。ただし観察研究であり、マクロライド長期投与の耐性菌・QT延長・聴力障害リスクも含めて個別判断が必要。"
+  },
+  {
+   "title": "Colorectal Cancer Mortality Following an Organized Fecal Immunochemical Test-Based Screening Program",
+   "journal": "JAMA Network Open",
+   "ym": "2026年8月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2852451",
+   "basis": "不明",
+   "one": "組織的な便潜血免疫法（FIT）ベースの大腸がん検診プログラム導入後、大腸がん死亡率の持続的な低下が観察された後ろ向き人口ベースコホート研究。検診対象年齢層で低下が特に顕著だった。",
+   "points": "機会的検診に頼らず、対象者の同定・繰り返し受検・陽性者の内視鏡フォローまでを組織的に運用するプログラムの意義を支持する。観察研究のため治療進歩など時代効果の寄与は除外できないが、日本の対策型検診の受診率・精検受診率向上の重要性を裏づける。"
+  },
+  {
+   "title": "Evidence-based blood tests for monitoring adults with hypertension in primary care: rapid review, routine data analyses, and consensus study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "その他",
+   "url": "https://bjgp.org/content/76/769/e663",
+   "basis": "不明",
+   "one": "高血圧患者のモニタリング採血について、迅速レビュー・実臨床データ解析・コンセンサス法を組み合わせ、エビデンスに基づく最小限の検査セットを提案した混合研究。同号の論説は「最適」ではなく「最低基準」の推奨と位置づけている。",
+   "points": "高血圧フォローの定期採血は施設間のばらつきが大きく、過剰検査と見逃しの両方が起こりうる。腎機能・電解質を軸にした標準化は、外来の検査オーダーの合理化と低価値医療の削減に直結する。日本の定期採血間隔・項目を見直す議論の材料になる。"
+  },
+  {
+   "title": "Postpartum care navigation, self-measured blood pressure, and health coaching following hypertensive pregnancy",
+   "journal": "JAMA Network Open",
+   "ym": "2026年8月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2852539",
+   "basis": "不明",
+   "one": "妊娠高血圧既往女性140人のRCT。ケアナビゲーション＋家庭血圧測定＋ヘルスコーチングの複合介入により、1年後のプライマリケア受診率が71.0% vs 39.1%、家庭血圧130/80未満達成が55.3% vs 31.1%と改善した。",
+   "points": "妊娠高血圧症候群は将来の心血管リスクのマーカーだが、産科からプライマリケアへの移行が途切れやすい。能動的な橋渡し介入が受診とBP管理の双方を改善しうることを示した。単施設・小規模で追跡欠測もあり予備的結果だが、産後フォロー体制構築の参考になる。"
+  },
+  {
+   "title": "Management and long-term serum urate control in gout: a population-based primary care cohort study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "コホート",
+   "url": "https://bjgp.org/content/76/769/e624",
+   "basis": "不明",
+   "one": "プライマリケアの人口ベースコホートで痛風患者の長期管理を評価。尿酸降下療法の開始・継続と目標尿酸値（treat-to-target）達成が依然として不十分であることを示した。",
+   "points": "痛風はプライマリケアで完結しうる代表的疾患だが、発作対応のみで尿酸値モニタリングと用量調整が行われないケースが多い。定期的な尿酸測定とアロプリノール等の漸増による目標値達成という基本の徹底を再確認させるデータである。"
+  },
+  {
+   "title": "Digital adherence technology and tuberculosis treatment outcomes: pragmatic randomized trial",
+   "journal": "The BMJ",
+   "ym": "2026年8月",
+   "design": "RCT",
+   "url": "https://www.bmj.com/content/394/bmj-2026-100195",
+   "basis": "不明",
+   "one": "ブエノスアイレス4病院の薬剤感受性結核患者555人のプラグマティックRCT。服薬報告・双方向コミュニケーション・教育・生化学的確認を組み合わせたデジタル支援で治療成功率が約81% vs 71%に改善し、追跡脱落も減少した。",
+   "points": "単なるリマインダーではなく、患者支援システムに組み込まれたデジタル服薬支援が慢性疾患管理の成績を改善しうることを示す。比較対照は非監視下自己服薬でありDOTSとの優劣は不明だが、服薬アドヒアランス支援の設計原則として応用範囲が広い。"
+  },
+  {
+   "title": "Exploring the implementation and integration of structured medication reviews in primary care: a qualitative evaluation using normalisation process theory",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "実装研究",
+   "url": "https://bjgp.org/content/76/769/e613",
+   "basis": "不明",
+   "one": "英国のSMR（構造化服薬レビュー）の実装を正常化プロセス理論（NPT)を用いて質的に評価。薬剤師の役割定義・GPとの連携・患者の巻き込み方が定着の鍵であり、件数インセンティブが形式的実施を招くリスクも示された。",
+   "points": "Top1の量的研究と対をなす質的評価。服薬レビューを「制度」として根づかせるには、実施件数でなく質を評価する仕組みと、薬剤師・医師間の信頼関係構築が必要という示唆は、日本で多職種による処方見直しを導入する際にも当てはまる。"
+  },
+  {
+   "title": "High-Dose Vitamin D3 and Progression-Free Survival in Metastatic Colorectal Cancer: SOLARIS Randomized Clinical Trial",
+   "journal": "JAMA",
+   "ym": "2026年8月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2852445",
+   "basis": "不明",
+   "one": "未治療の転移性大腸がんで標準治療への高用量ビタミンD3追加を検証した二重盲検第3相RCT（SOLARIS）。無増悪生存期間中央値は11.8か月 vs 10.3か月で有意差なく、抗がん補助としての高用量ビタミンDは支持されなかった。",
+   "points": "「ビタミンDはがんに効くか」という患者からの頻繁な質問に対し、十分な検出力の第3相試験による否定的データで答えられる。欠乏症の是正自体を否定するものではない点の区別が患者説明上重要。サプリメント相談への対応根拠として有用。"
+  }
+ ]
+}

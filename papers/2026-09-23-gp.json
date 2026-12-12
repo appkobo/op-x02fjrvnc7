@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-09-23",
+ "items": [
+  {
+   "title": "Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults",
+   "jt": "70歳以上の一次予防スタチン、イベントは減るが「元気な余命」は延びない（STAREE）",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年8月",
+   "design": "RCT",
+   "url": "https://www.nejm.org/doi/10.1056/NEJMoa2607314",
+   "basis": "不明",
+   "one": "心血管疾患・糖尿病・認知症の既往がない70歳以上9,971名を対象にアトルバスタチン40mgとプラセボを比較した豪州のプラセボ対照RCT。主要心血管イベントは6.0%対8.3%（P<0.001）と有意に減少したが、無障害生存（死亡・認知症・持続的身体障害の複合）には差がなかった。",
+   "points": "「高齢だからスタチンは不要」という消極的判断を見直す根拠になる一方、患者が最も重視する自立期間は延びなかった。予後が5年に満たない患者やフレイル例では開始を控える判断が合理的であり、処方時は「心筋梗塞・脳卒中は減るが寝たきりや認知症を防ぐ根拠はない」と正直に伝えるべきだ。"
+  },
+  {
+   "title": "Immediate Ambulatory Electrocardiographic Monitoring in Syncope",
+   "jt": "原因不明の失神への即時14日間心電図、診断はつくが再発は減らない（ASPIRED）",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年9月",
+   "design": "RCT",
+   "url": "https://doi.org/10.1056/NEJMoa2605812",
+   "basis": "不明",
+   "one": "救急外来評価後も原因不明の失神患者2,234名を、即時14日間の貼付型連続心電図モニタリングと標準診療に無作為化した英国45施設のRCT。主要評価項目である1年後の失神再発頻度に有意差はなく、一方で診断確定率・不整脈の診断治療は改善した。",
+   "points": "「診断がつくこと」と「患者のアウトカムが改善すること」が別物であることを示した診断検査評価の教材的な試験。原因不明の失神でモニターを回す際は、再発予防のための検査ではないと患者に伝え、再発予防は誘因同定・水分塩分・起立時対処・降圧薬見直しといった非検査的介入で行う。"
+  },
+  {
+   "title": "Renal outcomes in people with type 2 diabetes with and without albuminuria treated with SGLT-2 inhibitors and GLP-1 receptor agonists: target trial emulation",
+   "jt": "SGLT2阻害薬・GLP-1の腎保護はアルブミン尿がある人の話",
+   "journal": "The BMJ",
+   "ym": "2026年9月",
+   "design": "観察研究",
+   "url": "https://www.bmj.com/content/394/bmj-2026-100574",
+   "basis": "不明",
+   "one": "米国の電子カルテ・請求データ75,455名を用いたtarget trial emulation。アルブミン尿がある患者ではSGLT2阻害薬・GLP-1受容体作動薬の腎機能低下5年リスクが3.2%とDPP-4阻害薬5.4%より低かったが、対象の82%を占めるアルブミン尿のない患者では2.4%対2.1%と明確な腎保護は示されなかった。",
+   "points": "腎保護目的の薬剤選択の前提として尿中アルブミン/クレアチニン比の測定が不可欠であることを示す。アルブミン尿がない患者にSGLT2阻害薬を出す根拠は、腎保護ではなく心不全予防・血糖・体重といった別の軸に置き直す必要がある。観察研究であり適応交絡は否定できない。"
+  },
+  {
+   "title": "Nicotine E-Cigarettes for Cigarette Smoking Cessation: Recommendations to US-Based Clinicians",
+   "journal": "JAMA",
+   "ym": "2026年9月",
+   "design": "ガイドライン",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2852321",
+   "basis": "不明",
+   "one": "SRNTの作業部会による米国初の臨床医向け公式ガイダンス。ニコチン電子タバコを、ニコチン置換療法・バレニクリン・ブプロピオンと並ぶ禁煙支援の選択肢として共有意思決定のもとで提示することを推奨している。",
+   "points": "日本ではニコチン含有電子タバコの流通状況が米国と大きく異なるため、そのまま適用はできない。ただし害の低減（harm reduction）を禁煙支援に組み込む議論の枠組みとして押さえる価値がある。系統的レビューではなくナラティブ統合であり、長期安全性は未解決である。"
+  },
+  {
+   "title": "Primary care quality and secondary healthcare utilisation in patients with multimorbidity: a retrospective cohort study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年9月",
+   "design": "コホート",
+   "url": "https://doi.org/10.3399/BJGP.2026.0161",
+   "basis": "不明",
+   "one": "英国プライマリケアにおいて、multimorbidity特異的な質指標の達成度が高い診療所ほど予定入院が少ない傾向を示した後ろ向きコホート研究。包括的で踏み込んだ定期チェックが下流の医療利用を抑えうると著者らは考察している。",
+   "points": "多疾患併存患者への「まとめて診る」仕組みが、入院という下流アウトカムに波及しうることを示唆する。日本の生活習慣病管理料・かかりつけ医機能の設計議論にも接続できる。観察研究のため因果は断定できない。"
+  },
+  {
+   "title": "Clinical empathy and relational continuity mitigate care fragmentation for patients with multiple long-term conditions",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年9月",
+   "design": "観察研究",
+   "url": "https://doi.org/10.3399/BJGP.2026.0171",
+   "basis": "不明",
+   "one": "複数の慢性疾患をもつ患者において、医師の臨床的共感と関係継続性がケアの分断を緩和することを示したスコットランドの研究。継続性を「同じ医師が診る」という形式だけでなく、関係性の質として捉え直している。",
+   "points": "多科受診・紹介が増える患者ほど、かかりつけ医が担う統合機能の価値が高まる。継続性を測る指標として受診回数だけでなく共感を含めるべきという示唆は、外来の面談姿勢そのものが介入になりうることを意味する。"
+  },
+  {
+   "title": "Alcohol Use Between 2018 and 2024: A National Cross-Sectional Study",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年9月",
+   "design": "横断/質的",
+   "url": "https://www.acpjournals.org/doi/10.7326/ANNALS-26-01824",
+   "basis": "不明",
+   "one": "米国NHIS（11万4,000人超）の連続横断解析。2022年から2024年にかけて若年層で飲酒・多量飲酒が減少した一方、50〜64歳では2018年比で多量飲酒が増加していた。",
+   "points": "飲酒スクリーニングの重点を若年層から中高年へ移す必要を示唆する。中高年の多量飲酒は肝疾患・がん・転倒・降圧薬との相互作用に直結するため、健診や慢性疾患フォローの場での聴取価値が高い。自己申告の横断データであり因果は論じられない。"
+  },
+  {
+   "title": "Cost savings from primary care clinic continuity among patients with chronic disease in Alberta, Canada: a retrospective population-level cross-sectional study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年9月",
+   "design": "横断/質的",
+   "url": "https://doi.org/10.3399/BJGP.2026.0085",
+   "basis": "不明",
+   "one": "カナダ・アルバータ州の人口規模データを用い、慢性疾患患者における診療所レベルのケア継続性が医療費の削減と関連することを示した後ろ向き横断研究。",
+   "points": "継続性の価値をアウトカムだけでなくコスト面から補強する。医師個人ではなく「診療所」単位の継続性で効果が見えた点は、グループ診療や複数医師体制が主流の現場でも実装しうることを意味する。横断デザインのため因果関係は示せない。"
+  },
+  {
+   "title": "An Indigenous Food Is Medicine Intervention: The MUTTON-HF Randomized Clinical Trial",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年9月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2852234",
+   "basis": "不明",
+   "one": "Navajo Nationの心不全患者206名に、文化的・医学的に調整した60日間の食事提供（1日2食）を行った非盲検RCT。入院またはER受診は40.6%対57.0%（RR 0.72、95%CI 0.54-0.96、P=.02）と有意に減少した。",
+   "points": "食事療法を「指導」ではなく「実際の食料提供」として実装すると医療利用が減りうることを示す。食料不安を抱える患者への社会的処方を考える際の具体例になる。非盲検・2施設・60日間と短く、持続性は不明である。"
+  },
+  {
+   "title": "Menopausal Hormone Therapy and Cardiovascular Risk in Midlife Women With Vasomotor Symptoms",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年9月",
+   "design": "観察研究",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2853611",
+   "basis": "不明",
+   "one": "SWANコホート（血管運動神経症状ありCVD既往なしの女性2,737名）のtarget trial emulation。ホルモン補充療法開始の心血管イベント補正HRは0.73（95%CI 0.52-1.02）、閉経後10年以内の開始では0.73（95%CI 0.58-0.93）であった。",
+   "points": "WHI以降に定着した「HRT＝心血管リスク」という理解を、症状のある閉経早期の女性については再考する材料となる。ただし観察研究でhealthy user biasを否定できず、全体推定の信頼区間は1をまたぐため、HRTを心血管予防目的で勧める根拠にはならない。"
+  }
+ ]
+}

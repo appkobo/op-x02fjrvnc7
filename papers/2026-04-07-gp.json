@@ -1,0 +1,92 @@
+{
+ "field": "gp",
+ "week": "2026-04-07",
+ "items": [
+  {
+   "title": "Discontinuation of Beta-Blocker Therapy after Myocardial Infarction",
+   "jt": "心筋梗塞後1年以上経過した安定患者ではβ遮断薬を中止しても安全：SMART-DECISION試験",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年3月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "心筋梗塞後1年以上の安定患者でβ遮断薬の中止は継続と非劣性。",
+   "points": "駆出率保持・安定患者のβ遮断薬漫然投与を見直す根拠。"
+  },
+  {
+   "title": "Spinal Manipulation and Clinician-Supported Biopsychosocial Self-Management for Acute Back Pain: The PACBACK Randomized Clinical Trial",
+   "jt": "急性腰痛に対する脊椎マニピュレーションは標準医療と有意差なし：PACBACK試験",
+   "journal": "JAMA",
+   "ym": "2026年2月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "脊椎マニピュレーション単独は標準医療と有意差なし。セルフマネジメント支援に小さな効果。",
+   "points": "急性腰痛への生物心理社会的アプローチの重要性を再確認。"
+  },
+  {
+   "title": "Comparison of antidepressant deprescribing strategies in individuals with clinically remitted depression: a systematic review and network meta-analysis",
+   "jt": "抗うつ薬の減薬は「緩徐な漸減＋心理的支援」が最も効果的：ネットワークメタアナリシス",
+   "journal": "The Lancet Psychiatry",
+   "ym": "2026年1月",
+   "design": "SR/メタ解析",
+   "basis": "不明",
+   "one": "抗うつ薬の減薬は「緩徐な漸減＋心理的支援」が最適。急激な中止は再発リスク2倍。",
+   "points": "減薬計画の作成と心理的サポートの併用が標準となるべき。"
+  },
+  {
+   "title": "Beta-Blockers after Myocardial Infarction with Normal Ejection Fraction (IPD Meta-analysis)",
+   "journal": "New England Journal of Medicine",
+   "design": "SR/メタ解析",
+   "basis": "不明",
+   "one": "5つのRCT（17,801名）の個別患者データを統合し、LVEF 50%以上の心筋梗塞後患者では、β遮断薬は全死亡・心筋梗塞・心不全の複合エンドポイントを低下させなかった。",
+   "points": "SMART-DECISION試験と合わせ、駆出率が正常な心筋梗塞後患者におけるβ遮断薬の「ルーチン」投与を見直す決定的なエビデンスとなる。プライマリケアでの処方整理の根拠。"
+  },
+  {
+   "title": "Efficacy and safety of oral semaglutide in early-stage symptomatic Alzheimer's disease (evoke and evoke+)",
+   "journal": "The Lancet",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "約3,800名を対象としたEVOKE試験で、経口セマグルチドは早期アルツハイマー病の認知機能低下を遅延させなかった。CSFバイオマーカーの改善は認められたが、臨床効果に結びつかなかった。",
+   "points": "GLP-1RAへの「万能薬」的期待に対する冷静な評価が必要。患者から「セマグルチドが認知症に効くと聞いた」と質問された際の根拠となるネガティブデータ。"
+  },
+  {
+   "title": "Deprescribing Following Access to Lifestyle Treatment: A Retrospective Chart Review of Primary Care Outcomes in Patients with Type 2 Diabetes",
+   "journal": "Journal of Clinical Medicine",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "ライフスタイル医学を統合したプライマリケアにおいて、2型糖尿病患者650名中6.3%で糖尿病治療薬の安全な減薬が確認された。BMIは平均2.2kg/m²減少、血糖値は50.5mg/dL低下。",
+   "points": "集中的な介入プログラムでなくとも、日常のプライマリケアにライフスタイル指導を組み込むことで糖尿病薬の減薬が実現しうることを示す実践的データ。"
+  },
+  {
+   "title": "Use of the Kidney Failure Risk Equation: a regional retrospective primary care cohort study in England",
+   "journal": "British Journal of General Practice",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "KFREスコア5%未満の患者では腎代替療法の確率は0.1%、死亡率は11.9%であり、死亡リスクが腎不全リスクを大幅に上回っていた。黒人・アジア人ではKFRE 20%超で腎不全リスクが死亡リスクを上回った。",
+   "points": "CKD患者の紹介基準に「死亡との競合リスク」と「民族的背景」を考慮する必要性を提示。不必要な腎臓内科紹介の削減と、公平なケアの両立を目指す重要な視点。"
+  },
+  {
+   "title": "Nasal sprays and a behavioural intervention for respiratory tract infections in primary care: 12-month follow-up of a randomised open-label trial",
+   "journal": "British Journal of General Practice",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "通常ケア群の21.8日の罹患日数に対し、Vicks First Defence群は17.8日であり、鼻腔スプレーと行動介入が呼吸器感染症の症状日数を約4日短縮した。",
+   "points": "低コストで安全なOTC鼻腔スプレーが呼吸器感染症の負担を軽減しうる可能性。抗菌薬の代替としての位置づけの検討に資するデータ。"
+  },
+  {
+   "title": "Chronic kidney disease management in primary care: challenges and possible developments",
+   "journal": "British Journal of General Practice",
+   "design": "その他",
+   "basis": "不明",
+   "one": "プライマリケアにおけるCKD管理の現状の課題と将来の発展について包括的にレビュー。SGLT2阻害薬やGLP-1RAの腎保護効果のエビデンス、AIによるCKD進行予測の可能性を論じた。",
+   "points": "CKD管理はプライマリケアの中核的課題であり、新規薬剤の導入とAIツールの活用が今後のケアの質を変えうることを示唆。腎臓内科との連携のあり方を再考する契機。"
+  },
+  {
+   "title": "Non-specialist delivery of interpersonal psychotherapy vs fluoxetine for major depression and PTSD in Kenyan primary care",
+   "journal": "The Lancet Primary Care",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "ケニアのプライマリケアにおいて、非専門家が提供する対人関係療法（IPT）とフルオキセチンの両方で、うつ病・PTSDの80-90%が寛解を達成。経済的生産性の改善も確認された。",
+   "points": "メンタルヘルスの専門家が不足する環境でも、プライマリケアにおけるタスクシフティングにより質の高いメンタルヘルスケアが提供可能であることを実証。日本の地域医療にも示唆がある。"
+  }
+ ]
+}

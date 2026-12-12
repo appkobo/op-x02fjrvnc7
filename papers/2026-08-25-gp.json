@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-08-25",
+ "items": [
+  {
+   "title": "Benefits and Harms of Dementia Screening for Family Members of Older Adults: A Randomized Clinical Trial",
+   "jt": "認知症スクリーニングは家族を傷つけない（COADS試験）",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年6月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2848024",
+   "basis": "不明",
+   "one": "プライマリケアでの認知症スクリーニングは、高齢者本人だけでなく家族介護者のQOL・抑うつ・不安を2年間にわたり悪化させなかった。",
+   "points": "USPSTFが「エビデンス不十分（I statement）」の根拠としてきた「家族への害」の懸念に、初めて直接的なRCTデータが示された。スクリーニング推進の是非を判断する材料が一段増えたが、診断後の支援体制の有無が前提となる。"
+  },
+  {
+   "title": "Mailed Outreach for Colorectal Cancer Screening in Community Health Centers: The CARES Pragmatic Cluster Randomized Clinical Trial",
+   "jt": "郵送大腸がん検診はFIT-DNAが便潜血より受診率で上回った",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年6月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2848032",
+   "basis": "不明",
+   "one": "米国の地域保健センター8施設・5127名のクラスターRCTで、郵送FIT-DNAは郵送FITより90日受診率が高かった（27.9%対22.6%）が、陽性後の大腸内視鏡完遂は36%にとどまった。",
+   "points": "検診キットの種類より「陽性後のフォローアップ」が律速であることを示す。検診受診率を上げる施策と、精査完遂を担保する仕組みを分けて設計する必要がある。"
+  },
+  {
+   "title": "Prolonged Short Sleep and Its Effect on Body Weight and Composition: A Pooled Analysis of Randomized Trials",
+   "jt": "毎晩1.5時間の睡眠不足が6週間で体重を増やす",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年7月",
+   "design": "RCT",
+   "url": "https://www.acpjournals.org/doi/10.7326/ANNALS-25-01660",
+   "basis": "不明",
+   "one": "心血管代謝リスクの高い成人95名で、6週間の睡眠1.5時間短縮により体重0.45kg・腹囲0.52cm増加、座位時間も約17分/日増加した。",
+   "points": "「睡眠不足で太る」ことを介入研究として示した数少ない中期データ。体重指導の場面で、食事・運動に加えて睡眠時間を具体的な介入対象として提示する根拠になる。"
+  },
+  {
+   "title": "Multilevel Stewardship Intervention for Use of Anticoagulation-Antiplatelet Therapy",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年6月",
+   "design": "実装研究",
+   "url": "https://doi.org/10.1001/jamainternmed.2026.2036",
+   "basis": "不明",
+   "one": "教育的アウトリーチ・電子カルテ改修・薬剤師向けアラートを組み合わせた2段階の抗血栓薬スチュワードシップにより、DOAC使用者における不要な抗血小板薬の併用が減少した。",
+   "points": "「DOAC＋抗血小板薬」の漫然併用は出血リスクを高める代表的な処方の惰性である。個々の医師への教育だけでなく、システム側の仕組みを組み合わせることで是正しうることを示した実装研究である。"
+  },
+  {
+   "title": "Patient perspectives on the impact of an initial non-cancer diagnosis prior to a subsequent cancer diagnosis: a secondary qualitative analysis",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年7月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/07/30/BJGP.2025.0710",
+   "basis": "不明",
+   "one": "がん診断に至る前に非がんの診断（暫定診断）を受けた患者の語りを二次質的分析し、暫定診断が「安心」として作用して再受診を遅らせる過程を記述した。",
+   "points": "非がん診断のラベルが患者側の再受診閾値を上げるという指摘は、セーフティネッティングの伝え方に直結する。「今回はこう考えるが、こうなったら必ず戻ってきてほしい」という条件付きの説明の重要性を裏づける。"
+  },
+  {
+   "title": "Prompt and Intensive Antiviral Chemoprophylaxis in Nursing Home Influenza Outbreaks",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年6月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2846967",
+   "basis": "不明",
+   "one": "介護施設のインフルエンザアウトブレイクにおいて、迅速かつ広範な抗ウイルス薬予防投与戦略と全死因死亡・入院リスクとの関連を検討したコホート研究。",
+   "points": "施設内アウトブレイク対応で「誰に・いつから予防投与するか」の判断材料になる。施設嘱託医として関わる場面が多く、初動の速さが転帰に効く可能性を示す。"
+  },
+  {
+   "title": "Enriching New-onset Diabetes for Pancreatic Cancer (ENDPAC): External validation using English sentinel network",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年7月",
+   "design": "コホート",
+   "url": "https://bjgp.org/content/early/2026/07/01/BJGP.2024.0253",
+   "basis": "不明",
+   "one": "新規発症糖尿病から膵癌の高リスク者を絞り込むENDPACスコアを、英国のプライマリケアのセンチネルネットワークデータで外的検証した。",
+   "points": "「高齢発症の糖尿病＋体重減少」という日常的に遭遇する組み合わせを、膵癌検索のトリガーとして構造化できるか否かを検討したもの。実装するには陽性的中率の低さと過剰検査のバランスの吟味が要る。"
+  },
+  {
+   "title": "International Generalist Physicians’ Conceptions of Generalism: “The Way,” “The Privilege,” and “The Indescribable Whole”",
+   "journal": "The Annals of Family Medicine",
+   "ym": "2026年7月",
+   "design": "横断/質的",
+   "url": "https://www.annfammed.org/content/24/4/342",
+   "basis": "不明",
+   "one": "各国の総合診療医へのインタビューから、ジェネラリズムを「あり方（The Way）」「特権（The Privilege）」「言語化しがたい全体性（The Indescribable Whole）」の3概念で整理した理論研究。",
+   "points": "総合診療の専門性を臓器横断性や幅の広さではなく、関係性と全体性の観点から言語化する枠組み。指導・専門医試験の面接・専門性の説明の場面で使える語彙を与えてくれる。"
+  },
+  {
+   "title": "Management of Orthostatic Hypotension: A Review",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年6月",
+   "design": "その他",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2847532",
+   "basis": "不明",
+   "one": "ジェネラリスト向けに起立性低血圧の診断アプローチと非薬物・薬物治療を整理したレビュー。",
+   "points": "転倒・失神・ふらつきの鑑別で頻繁に問題になる病態であり、降圧薬をはじめとする原因薬剤の見直し（減薬）が第一手であることを再確認できる。日常外来での実用性が高い。"
+  },
+  {
+   "title": "Evaluating Additional Roles in Primary Care: Expanding Capacity and Transforming Care Delivery",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年7月",
+   "design": "実装研究",
+   "url": "https://bjgp.org/content/early/2026/07/06/BJGP.2026.0067",
+   "basis": "不明",
+   "one": "英国のARRS（Additional Roles Reimbursement Scheme）により診療所に配置された多職種が、外来のキャパシティとケアの提供様式に与えた影響を評価した研究。",
+   "points": "医師不足への対応として多職種を増やす政策が、実際に医師の負担軽減とアクセス改善につながるかを検証したもの。日本の地域包括ケアや外来のタスクシフト議論に直接示唆がある。"
+  }
+ ]
+}

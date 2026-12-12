@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-11-16",
+ "items": [
+  {
+   "title": "Discontinuing Statins in Older Adults without Cardiovascular Disease",
+   "jt": "多疾患併存高齢者のスタチン中止は「非劣性」だが心血管イベントは増える（STREAM）",
+   "journal": "The New England Journal of Medicine",
+   "ym": "2026年11月",
+   "design": "RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2606634",
+   "basis": "不明",
+   "one": "一次予防でスタチンを服用中の70歳以上・2疾患以上併存の高齢者1,880人で、スタチン中止は2年間の無イベント生存期間で継続に非劣性（差約2週）だったが、MI・虚血性脳卒中・死亡は中止群で数値上多かった。",
+   "points": "SAGA/SITEに続く中止RCTであり、多疾患併存高齢者のデプレスクライビングを議論する根拠になる。ただし非劣性マージン内でも約40人に1人の心血管イベント増加が示唆され、一律中止ではなく、余命・価値観・服薬負担を踏まえた共有意思決定が前提となる。"
+  },
+  {
+   "title": "Are non-cancer diagnoses missed opportunities in diagnosing cancer? Observational case-control studies",
+   "jt": "がん診断前の「別の病名」は見逃しのサインか",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年11月",
+   "design": "観察研究",
+   "url": "https://bjgp.org/content/early/2026/10/29/BJGP.2026.0314",
+   "basis": "不明",
+   "one": "英国CPRDの22万人超のデータで、がん診断前に付いた非がん診断（GORD・胃炎など）37種を同定し、その多く（18種）が予後不良と関連していた。",
+   "points": "症状を良性疾患として説明して終わる「早期閉鎖（premature closure）」のリスクを可視化した研究である。暫定診断に対するセーフティネッティングと再評価の基準をもつことの重要性を示す。"
+  },
+  {
+   "title": "Molecular bacterial detection in nasopharyngeal swabs does not predict the clinical course of lower respiratory tract infections in primary care: an ancillary study of a randomized controlled trial",
+   "jt": "下気道感染の鼻咽頭PCRで細菌が出ても経過は変わらない",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年11月",
+   "design": "RCT",
+   "url": "https://bjgp.org/content/early/2026/10/29/BJGP.2026.0056",
+   "basis": "不明",
+   "one": "スイスのプライマリケアRCTの付随研究で、下気道感染患者345人の41%で鼻咽頭PCRにより細菌が検出されたが、回復期間（中央値7日）や咳の持続期間に差はなく、抗菌薬処方との交互作用もなかった。",
+   "points": "鼻咽頭の細菌検出は保菌を反映しやすく、外来下気道感染の予後予測や抗菌薬適応の判断材料にならないことを示す。マルチプレックスPCRの安易な導入に慎重であるべき根拠となる。"
+  },
+  {
+   "title": "Telehealth Treatment of Anxiety in Patients With Low-Risk Chest Pain in the Emergency Department: The PACER Randomized Clinical Trial",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年11月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2854603",
+   "basis": "不明",
+   "one": "救急外来の低リスク胸痛で中等度以上の不安を有する成人375人で、ピアサポート付きインターネットCBTはプライマリケア紹介より12か月後のGAD-7を1.2点多く改善した（効果量0.25）。",
+   "points": "「心臓ではない胸痛」の後の不安に、紹介だけでなく遠隔CBTという具体的な選択肢がある。効果は小さいが重症不安で大きく、繰り返す受診を防ぐフォロー設計の参考になる。"
+  },
+  {
+   "title": "Risk of Shoulder Injury Related to Vaccine Administration for COVID-19 and Influenza Vaccinations",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年11月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2856238",
+   "basis": "不明",
+   "one": "KPSCの約183万接種で、ワクチン接種関連肩障害（SIRVA）はCOVID-19ワクチン後1.84/1万、インフルエンザ後1.15/1万と稀で、調整RR 1.63とCOVID-19ワクチンでやや多かった。",
+   "points": "SIRVAは1万接種に1〜2件と稀であり、接種をためらう理由にはならない。一方で接種部位（三角筋の適切な位置）と手技の徹底、接種後の肩痛遷延時の想起が重要である。"
+  },
+  {
+   "title": "Prostate Cancer Screening and Likelihood of Benefit in Veterans Affairs and Fee-for-Service Medicare",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年11月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2854602",
+   "basis": "不明",
+   "one": "65歳以上の退役軍人141万人で、80歳以上や余命5年未満の男性へのPSA検査・生検はVAの方が出来高払いMedicareより約3割少なく、益の小さい層への低価値スクリーニングが医療制度で異なっていた。",
+   "points": "高齢・余命の短い男性へのPSA検査は低価値医療の代表であり、支払い制度や組織文化で抑制できることを示す。外来での「やめどき」の議論に有用である。"
+  },
+  {
+   "title": "Fasting Duration and Differences Across Routine Laboratory Tests",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年11月",
+   "design": "横断/質的",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2854601",
+   "basis": "不明",
+   "one": "韓国の外来患者約10万人・約975万件の検査結果で、8時間以上の絶食なら12時間超と比べて許容誤差を超える差のある項目はなく、8時間未満では血糖・中性脂肪・GGT・リパーゼが上昇した。",
+   "points": "「12時間絶食」は過剰であり、8時間で十分という実務的根拠となる。患者負担を減らし採血時間の柔軟化に役立つが、単施設横断研究である点に留意する。"
+  },
+  {
+   "title": "Who will I find behind the door? Perspectives of chronically ill patients after the loss of their regular general practitioner in southern Spain",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年11月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/11/10/BJGP.2026.0018",
+   "basis": "不明",
+   "one": "かかりつけGPを失ったスペイン南部の慢性疾患患者26人へのインタビューで、毎回違う医師に病歴を繰り返す経験が不信・不満・見捨てられ感を生んでいた。",
+   "points": "継続性が信頼・効率・情緒的支援の基盤であることを患者の言葉で示す。医師不足下でもチーム内での担当制や引き継ぎの工夫が求められる。"
+  },
+  {
+   "title": "General practice workforce data reveal impact on emergency hospital attendances in England",
+   "journal": "BJGP Open",
+   "ym": "2026年11月",
+   "design": "横断/質的",
+   "url": "https://bjgpopen.org/content/early/2026/11/04/BJGPO.2025.0095",
+   "basis": "不明",
+   "one": "イングランドの766診療所をクラスタリングすると、パートナーGP比率が低く非医師職の診療比率が高い診療所群では、ACSCによる救急受診のオッズが11%高かった。",
+   "points": "医師以外の職種へのタスクシフトが進むなか、診療所の人員構成が救急受診に影響しうることを示唆する。ただし横断研究で、都市部・貧困などの交絡が残る。"
+  },
+  {
+   "title": "Uptake of Annual Health Checks in Primary Care for People with Severe Mental Illness: A Systematic Review and Qualitative Synthesis",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年10月",
+   "design": "SR/メタ解析",
+   "url": "https://bjgp.org/content/early/2026/10/20/BJGP.2026.0166",
+   "basis": "不明",
+   "one": "重度精神疾患患者の年次健康チェックに関する質的研究8件（375人）の統合で、目的の理解不足、個人・関係性・サービスの障壁、診察の質、その後の行動変容の難しさなど5テーマが抽出された。",
+   "points": "SMI患者の身体疾患による早期死亡を減らすには、健診を「実施する」だけでなく、目的の説明と関係性、結果に基づくフォローまで設計する必要がある。"
+  }
+ ]
+}

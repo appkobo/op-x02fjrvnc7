@@ -1,0 +1,107 @@
+{
+ "field": "gp",
+ "week": "2026-09-01",
+ "items": [
+  {
+   "title": "Defining recurrent urinary tract infection and reinfection risk: electronic health record study",
+   "jt": "反復性UTIの定義を変えると再発リスクは倍違う ― 予防投与の共同意思決定に使える数字",
+   "journal": "BJGP Open",
+   "ym": "2026年8月",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "英国の2つの大規模EHR（IORD、CPRD Aurum）を用い、反復性UTI（rUTI）の定義を変えた場合の以後のUTI再発リスクをKaplan-Meier法で推定した研究。現行定義では12か月以内に2回以上再発する確率は16〜17%だが、「6か月以内に3回以上」と定義すると32〜33%に上昇した。",
+   "points": "「rUTIだから予防投与」という一律の判断ではなく、直近の頻度と年齢に応じて再発確率を提示し、抗菌薬予防・メテナミン・局所エストロゲンの是非を患者と共同決定するための具体的な数字が得られた。"
+  },
+  {
+   "title": "Scottish Referral Guidelines for Suspected Cancer (2025): key clinical changes",
+   "jt": "がん疑い紹介ガイドラインの2025年改訂 ― リスク層別化と非特異的症状への道筋",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年9月",
+   "design": "ガイドライン",
+   "url": "https://bjgp.org/content/76/770/429",
+   "basis": "不明",
+   "one": "スコットランドのがん疑い紹介ガイドラインが全面改訂され、喫煙歴による胸部X線基準の層別化、qFIT閾値の10→20µgHb/gへの引き上げ、非特異的症状への新しい紹介推奨などが導入された。",
+   "points": "「症状1つで紹介」から「リスクに応じて紹介先と検査を変える」への移行を示す実例であり、非特異的症状やGPのgut feelingを正式な紹介根拠として位置づけた点が日本の総合診療にも示唆的である。"
+  },
+  {
+   "title": "Diagnosis and management of migraine in adults: a population-based study in England",
+   "jt": "片頭痛は今も診断されず・予防されず・急性期薬が過剰 ― 英国150万人の実態",
+   "journal": "BJGP Open",
+   "ym": "2026年8月",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "英国CPRD Aurumの成人150万人超を対象とした後ろ向きコホート研究。プライマリケアを受診した頭痛の57.1%が「未分類の頭痛」のままコードされ、片頭痛と診断された47.6万人のうち予防薬が処方されたのは36.5%、トリプタンは36.6%にとどまった。オピオイド使用者の44.3%、トリプタン使用者の23.6%が薬剤過剰使用の基準に該当した。",
+   "points": "片頭痛は「診断されない・予防されない・急性期薬が過剰」という三重の課題が依然続いていることを大規模データで示した。頭痛にコードを付ける段階から診療の質が決まるという点が実務的な示唆である。"
+  },
+  {
+   "title": "Does ethnicity affect primary palliative care identification and coding? An observational retrospective cohort study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年9月",
+   "design": "コホート",
+   "url": "https://bjgp.org/content/76/770/e712",
+   "basis": "不明",
+   "one": "民族的背景によって、プライマリケアにおける緩和ケア対象者としての同定・登録に差があるかを検討した後ろ向きコホート研究。",
+   "points": "緩和ケアの入口である「気づいて登録する」段階に格差があれば、その後のケア全体に波及する。誰を緩和ケア登録に載せるかという日常判断の偏りを自覚させる研究である。"
+  },
+  {
+   "title": "Online triage and cancer diagnostic activity in general practice: a cross-sectional study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/08/23/BJGP.2025.0735",
+   "basis": "不明",
+   "one": "英国の一般診療所を対象に、オンライン受付・トリアージの導入状況とがん診断関連の活動（緊急がん紹介や検査依頼）との関連を検討した横断研究。",
+   "points": "オンライン初診経路の拡大が、がんの早期発見に有利に働くのか不利に働くのかという、日本のオンライン診療・事前問診の議論にも直結する論点を扱っている。"
+  },
+  {
+   "title": "Qualitative insights into identifying and managing polypharmacy: Patient, pharmacist and GP perspectives",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年7月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/07/01/BJGP.2025.0793",
+   "basis": "不明",
+   "one": "ポリファーマシーの同定と管理について、患者・薬剤師・GPの3者の視点を質的に検討した研究。",
+   "points": "減薬が進まない理由は知識不足ではなく、誰が責任を持つのかという役割の曖昧さと患者の不安にあることを示唆する。多職種での処方見直しの設計に直結する。"
+  },
+  {
+   "title": "Impact of local enhanced incentive schemes on the performance of general practices within the United Kingdom: a systematic review",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年7月",
+   "design": "SR/メタ解析",
+   "url": "https://bjgp.org/content/early/2026/07/06/BJGP.2025.0377",
+   "basis": "不明",
+   "one": "英国の一般診療所に対する地域単位の上乗せインセンティブ制度が診療の質・実績に与える影響を検討した系統的レビュー。",
+   "points": "金銭的インセンティブによる質改善が、どの条件で機能しどこで頭打ちになるかを示す。日本の診療報酬加算による行動変容を考える際の参照枠になる。"
+  },
+  {
+   "title": "Respiratory multi-viral rapid-antigen point-of-care tests in New Zealand primary care: a mixed-methods pilot",
+   "journal": "BJGP Open",
+   "ym": "2026年8月",
+   "design": "その他",
+   "url": "https://bjgpopen.org/content/early/2026/08/09/BJGPO.2025.0108",
+   "basis": "不明",
+   "one": "ニュージーランドのプライマリケアで、呼吸器ウイルス複数項目の迅速抗原POCTを導入した混合研究法によるパイロット研究。",
+   "points": "多項目迅速検査が診療の意思決定と抗菌薬処方にどう影響するかを、実装可能性の観点から検討している。日本でも一般的な複合迅速検査の使いどころを考える材料になる。"
+  },
+  {
+   "title": "Eczema, acne, and psoriasis in people with skin of colour: a qualitative UK-based study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年9月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/76/770/e693",
+   "basis": "不明",
+   "one": "有色皮膚（skin of colour）の人における湿疹・ざ瘡・乾癬の診療経験を、英国で質的に検討した研究。",
+   "points": "紅斑を前提とした皮疹の記載・教材が、有色皮膚では診断の遅れにつながる。皮膚所見の言語化と教材の偏りを見直す契機となる。"
+  },
+  {
+   "title": "Factors affecting the likelihood of documented medication concerns in patients with multimorbidity: a cross-sectional study in primary care",
+   "journal": "BJGP Open",
+   "ym": "2026年8月",
+   "design": "横断/質的",
+   "url": "https://bjgpopen.org/content/early/2026/08/24/BJGPO.2025.0243",
+   "basis": "不明",
+   "one": "スペインのプライマリケアにおいて、多疾患併存患者のカルテに薬剤に関する懸念が記録される要因を検討した横断研究。",
+   "points": "薬剤の問題が「記録される／されない」を左右する患者・診療側の要因を明らかにし、処方見直しの対象を拾い上げる仕組みづくりの手がかりとなる。"
+  }
+ ]
+}

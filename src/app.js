@@ -947,44 +947,70 @@
     if (push) history.pushState({ papers: 1 }, "", "#papers");
     papersRender(); $("papersMain").scrollTop = 0;
   }
-  function papersRender() {
-    var h = '<div class="qbox"><p class="ppnote">AIが自動で集めて要約したもの。内容の確認は入っておらず、誤りを含むことがある。診療や発表に使う前に、必ず原著を確認すること。</p>' +
-      '<div class="seg pps" role="group" aria-label="分野">' + [["all", "すべて"], ["gp", "総合診療"], ["endo", "内分泌・代謝"]].map(function (x) {
-        return '<button data-ppf="' + x[0] + '"' + (ppF === x[0] ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + ">" + x[1] + "</button>";
-      }).join("") + "</div>";
+  var ppQ = "", ppWk = {}, PP_OPEN_N = 4;
+  function ppHit(p, q) { return norm([p.jt, p.title, p.journal, p.one, p.design].filter(Boolean).join(" ")).indexOf(q) >= 0; }
+  function ppList() {
+    var q = norm(ppQ.trim()), h = "";
     var ws = PP.weeks.filter(function (w) { return ppF === "all" || w.field === ppF; });
-    if (!ws.length) h += "<p>この分野の論文は、まだ入っていない。</p>";
-    ws.forEach(function (w) {
-      h += '<div class="grp">' + esc(ppDate(w.week)) + "の週　" + PPF[w.field] + "</div>";
-      w.items.forEach(function (p, i) {
-        var k = w.week + "-" + w.field + "-" + i, op = !!ppOpen[k];
-        h += '<article class="pp' + (op ? " on" : "") + '"><button class="pph" data-ppk="' + k + '" aria-expanded="' + op + '"><b>' + esc(p.jt) + "</b><span>" + esc(p.journal) + "・" + esc(p.ym) + "・" + esc(p.design) + "</span></button>" +
+    if (!ws.length) return "<p>この分野の論文は、まだ入っていない。</p>";
+    var total = 0, shown = 0;
+    ws.forEach(function (w, wi) {
+      var its = w.items.map(function (p, i) { return { p: p, i: i }; });
+      if (q) its = its.filter(function (x) { return ppHit(x.p, q); });
+      if (!its.length) return;
+      total += its.length;
+      var wk = w.week + "-" + w.field, open = q ? true : (wk in ppWk ? ppWk[wk] : wi < PP_OPEN_N);
+      h += '<button class="grp ppw" data-ppw="' + wk + '" aria-expanded="' + open + '"' + (q ? " disabled" : "") + ">" + esc(ppDate(w.week)) + "の週　" + PPF[w.field] + "<span>" + its.length + "本" + (q ? "" : open ? " ▴" : " ▾") + "</span></button>";
+      if (!open) return;
+      its.forEach(function (x) {
+        if (q && shown >= 60) return;
+        shown++;
+        var p = x.p, k = wk + "-" + x.i, op = !!ppOpen[k], meta = [p.journal, p.ym, p.design].filter(Boolean).join("・");
+        h += '<article class="pp' + (op ? " on" : "") + '"><button class="pph" data-ppk="' + k + '" aria-expanded="' + op + '"><b' + (p.jt ? "" : ' class="en"') + ">" + esc(p.jt || p.title) + "</b><span>" + esc(meta) + "</span></button>" +
           '<p class="ppone">' + esc(p.one) + "</p>";
         if (op) {
-          h += '<div class="ppd"><p class="ppt">' + esc(p.title) + (p.authors ? "<br>" + esc(p.authors) : "") + "</p>";
-          if (p.sum && p.sum.length) h += "<h4>研究の概要</h4><dl>" + p.sum.map(function (x) { return "<dt>" + esc(x[0]) + "</dt><dd>" + esc(x[1]) + "</dd>"; }).join("") + "</dl>";
-          h += "<h4>臨床的に重要なポイント</h4><p>" + esc(p.points) + "</p>";
+          h += '<div class="ppd">';
+          if (p.jt || p.authors) h += '<p class="ppt">' + (p.jt ? esc(p.title) : "") + (p.jt && p.authors ? "<br>" : "") + (p.authors ? esc(p.authors) : "") + "</p>";
+          if (p.sum && p.sum.length) h += "<h4>研究の概要</h4><dl>" + p.sum.map(function (y) { return "<dt>" + esc(y[0]) + "</dt><dd>" + esc(y[1]) + "</dd>"; }).join("") + "</dl>";
+          if (p.points) h += "<h4>臨床的に重要なポイント</h4><p>" + esc(p.points) + "</p>";
           if (p.limits) h += "<h4>限界</h4><p>" + esc(p.limits) + "</p>";
           if (p.memo) h += "<h4>実践メモ</h4><p>" + esc(p.memo) + "</p>";
           if (p.why) h += "<h4>選んだ理由</h4><p>" + esc(p.why) + "</p>";
-          h += '<p class="qsec">要約の元：' + (p.basis === "不明" ? "記録なし（以前のNotionの記録から移したもの）" : esc(p.basis) + "まで読んで作成") + "</p>";
+          h += '<p class="qsec">要約の元：' + (p.conf ? esc(p.conf) : p.basis === "不明" ? "記録なし（以前のNotionの記録から移したもの）" : esc(p.basis) + "まで読んで作成") + "</p>";
           h += p.url ? '<a class="big ghost ppl" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">原著のページを開く' + EXT + "</a>" : '<p class="qsec">原著のリンクは記録がない。題名で検索して確認する。</p>';
           h += "</div>";
         }
         h += "</article>";
       });
     });
-    $("papersMain").innerHTML = h + "</div>";
+    if (q) h = '<p class="qsec">' + (total ? "「" + esc(ppQ.trim()) + "」を含む論文：" + total + "本" + (total > shown ? "（はじめの" + shown + "本を表示。語を足すと絞れる）" : "") : "「" + esc(ppQ.trim()) + "」を含む論文はない。") + "</p>" + h;
+    return h;
   }
+  function papersRender() {
+    var n = PP.weeks.reduce(function (a, w) { return a + w.items.length; }, 0);
+    $("papersMain").innerHTML = '<div class="qbox"><p class="ppnote">AIが自動で集めて要約したもの。内容の確認は入っておらず、誤りを含むことがある。診療や発表に使う前に、必ず原著を確認すること。</p>' +
+      '<div class="seg pps" role="group" aria-label="分野">' + [["all", "すべて"], ["gp", "総合診療"], ["endo", "内分泌・代謝"]].map(function (x) {
+        return '<button data-ppf="' + x[0] + '"' + (ppF === x[0] ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + ">" + x[1] + "</button>";
+      }).join("") + "</div>" +
+      '<input id="ppQ" class="ppq" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="論文をさがす（全' + n + '本。薬剤名・病名・雑誌名）" aria-label="論文をさがす" value="' + esc(ppQ) + '">' +
+      '<div id="ppList">' + ppList() + "</div></div>";
+  }
+  var ppT = 0;
+  $("papersMain").addEventListener("input", function (e) {
+    if (e.target.id !== "ppQ") return;
+    ppQ = e.target.value; clearTimeout(ppT);
+    ppT = setTimeout(function () { var l = $("ppList"); if (l) l.innerHTML = ppList(); }, 200);      // 入力欄は作り直さない（キーボードが閉じないように）
+  });
   $("papersMain").addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b) return;
-    if (b.dataset.ppf) { ppF = b.dataset.ppf; papersRender(); $("papersMain").scrollTop = 0; return; }
-    if (b.dataset.ppk) {
-      var k = b.dataset.ppk, y = b.getBoundingClientRect().top;
-      ppOpen[k] = !ppOpen[k]; papersRender();
-      var nb = $("papersMain").querySelector('[data-ppk="' + k + '"]');      // 開閉しても、押した論文が同じ高さに残るようにする
-      if (nb) $("papersMain").scrollTop += nb.getBoundingClientRect().top - y;
-    }
+    if (b.dataset.ppf) { ppF = b.dataset.ppf; $("ppList").innerHTML = ppList(); [].forEach.call($("papersMain").querySelectorAll("[data-ppf]"), function (x) { var on = x.dataset.ppf === ppF; x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); }); return; }
+    var y = b.getBoundingClientRect().top, sel = null;
+    if (b.dataset.ppw) { var wk = b.dataset.ppw; ppWk[wk] = b.getAttribute("aria-expanded") !== "true"; sel = '[data-ppw="' + wk + '"]'; }
+    else if (b.dataset.ppk) { var k = b.dataset.ppk; ppOpen[k] = !ppOpen[k]; sel = '[data-ppk="' + k + '"]'; }
+    if (!sel) return;
+    $("ppList").innerHTML = ppList();
+    var nb = $("papersMain").querySelector(sel);      // 開閉しても、押した行が同じ高さに残るようにする
+    if (nb) $("papersMain").scrollTop += nb.getBoundingClientRect().top - y;
   });
   $("btnPpBack").addEventListener("click", function () { if (history.state && history.state.papers) history.back(); else goHome(); });
 

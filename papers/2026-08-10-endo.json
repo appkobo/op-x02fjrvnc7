@@ -1,0 +1,175 @@
+{
+ "field": "endo",
+ "week": "2026-08-10",
+ "items": [
+  {
+   "title": "Finerenone in Persons with Chronic Kidney Disease without Diabetes（FIND-CKD）",
+   "jt": "FIND-CKD試験：糖尿病を伴わないCKDに対するフィネレノン",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年（ERA 2026で発表、2026年8月6日号に掲載）",
+   "design": "RCT（Phase 3、二重盲検、プラセボ対照）",
+   "authors": "Heerspink HJL, et al.（FIND-CKD Investigators）",
+   "basis": "不明",
+   "one": "糖尿病を伴わないCKDにおいても、フィネレノンがeGFR低下速度を有意に緩やかにした。非ステロイド型MRA（nsMRA）の適応が非糖尿病CKDへ拡大しうる試験である。",
+   "sum": [
+    [
+     "研究背景",
+     "フィネレノンはFIDELIO-DKD、FIGARO-DKD、FINE-ONEなどで糖尿病性腎臓病におけるエビデンスが確立しているが、糖尿病を伴わないCKDでの有効性は未検証であった。"
+    ],
+    [
+     "デザイン",
+     "24か国の国際多施設、二重盲検、プラセボ対照RCT。"
+    ],
+    [
+     "対象患者",
+     "糖尿病のないCKD患者1584例（フィネレノン群793例、プラセボ群791例）。基礎疾患は高血圧関連腎症や糸球体疾患（約57%）を含む。RAS阻害薬はほぼ全例（99.7%）で併用。"
+    ],
+    [
+     "介入/比較",
+     "標準治療にフィネレノンまたはプラセボを上乗せ。"
+    ],
+    [
+     "主要評価項目",
+     "32か月までのeGFR総スロープ（低下速度）。"
+    ],
+    [
+     "主な結果",
+     "フィネレノン群でeGFR低下がプラセボ群より有意に緩徐であった。事前規定の階層的検定で、腎・心血管複合アウトカムもHR 0.77（95% CI 0.60-0.99、P=0.04）と有意に低下した。"
+    ]
+   ],
+   "points": "・糖尿病の有無を問わずCKD進行抑制にnsMRAが有効である可能性を初めて大規模RCTで示した。 ・SGLT2阻害薬との併用や使い分けの位置づけが今後の焦点となる。 ・MRA共通の課題である高カリウム血症のモニタリングは必須である。",
+   "limits": "・主要評価項目がeGFRスロープであり、腎不全や死亡などのハードアウトカムに対する検出力は限定的である。 ・複合アウトカムのHRの信頼区間上限が0.99と1に近く、効果量の推定には不確実性が残る。 ・心血管イベント単独への効果は確立していない。",
+   "memo": "・明日からの診療: 日本では現時点でフィネレノンの適応は2型糖尿病を合併するCKDであり、非糖尿病CKDへの使用は適応外である。適応拡大の承認動向を注視する。 ・カンファレンス: 「FIND-CKDでnsMRAの効果が非糖尿病CKDにも拡張された。ただしスロープ主体の評価でありハードアウトカムは今後の課題」と紹介できる。 ・患者説明: 「腎臓を保護する薬の対象が糖尿病のない腎臓病にも広がる可能性が出てきた」と説明できる。",
+   "why": "大規模RCTで研究デザインが強く、フィネレノンという糖尿病診療の中核薬の適応拡大に直結し、実践を変えうるため。"
+  },
+  {
+   "title": "Olezarsen for Managing Severe Hypertriglyceridemia and Pancreatitis Risk（CORE-TIMI 72a／CORE2-TIMI 72b）",
+   "jt": "CORE試験：重症高トリグリセリド血症に対するolezarsen",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年1月（AHA 2025で発表）",
+   "design": "RCT（Phase 3、二重盲検、プラセボ対照、2試験）",
+   "authors": "TIMI Study Group／CORE Investigators",
+   "basis": "不明",
+   "one": "APOC3を標的とするアンチセンス核酸olezarsenが、重症高トリグリセリド血症でTGを最大7割低下させ、急性膵炎の発生を85%減少させた。",
+   "sum": [
+    [
+     "研究背景",
+     "重症高TG血症（sHTG）は急性膵炎の主要リスクだが、フィブラート等の既存治療では管理不十分な症例が多い。"
+    ],
+    [
+     "デザイン",
+     "2つの並行するPhase 3 RCT（CORE-TIMI 72a、CORE2-TIMI 72b）。"
+    ],
+    [
+     "対象患者",
+     "重症高TG血症の成人。"
+    ],
+    [
+     "介入/比較",
+     "olezarsen 50mg、80mg、プラセボを1:1:1で月1回皮下投与、12か月間。"
+    ],
+    [
+     "主要評価項目",
+     "6か月時点のTG変化率（プラセボ調整）。"
+    ],
+    [
+     "主な結果",
+     "TG変化はCOREで-62.9〜-72.2パーセントポイント、CORE2で-49.2〜-54.5パーセントポイント。急性膵炎はrate ratio 0.15（95% CI 0.05-0.40、P<0.001）と有意に減少。有害事象は群間で同程度であった。"
+    ]
+   ],
+   "points": "・TG低下という代替指標にとどまらず、急性膵炎という臨床アウトカムの減少を示した点が画期的である。 ・家族性カイロミクロン血症症候群以外の広いsHTG集団で効果を示した。",
+   "limits": "・膵炎イベント数自体は少なく、信頼区間が広い（0.05-0.40）。 ・心血管アウトカムへの効果は本試験では評価されていない。 ・長期安全性のデータは今後の蓄積を要する。",
+   "memo": "・明日からの診療: 国内未承認であり、現行の食事療法・フィブラート・オメガ3脂肪酸による管理を継続しつつ、膵炎既往のあるsHTG症例を将来の候補として把握しておく。 ・カンファレンス: 「APOC3阻害はTGを下げるだけでなく膵炎を減らすことがRCTで示された」と紹介できる。 ・患者説明: 「中性脂肪が著しく高い方の膵炎を防ぐ新しい注射薬の開発が進んでいる」と説明できる。",
+   "why": "脂質異常症領域でガイドラインを変えうる強いデザイン（RCT2本）の試験であり、膵炎予防という明確な臨床的意義があるため。"
+  },
+  {
+   "title": "Levothyroxine for subclinical hypothyroidism in older adults: no evidence of benefit on quality of life or cardiovascular outcomes: a systematic review",
+   "jt": "高齢者の潜在性甲状腺機能低下症に対するレボチロキシン：系統的レビュー",
+   "journal": "BMC Geriatrics",
+   "ym": "2026年",
+   "design": "系統的レビュー（PRISMA 2020準拠、RCT＋前向きコホート）",
+   "authors": "BMC Geriatrics掲載の系統的レビュー（PROSPERO: CRD420251176144）",
+   "basis": "不明",
+   "one": "60歳以上の軽症潜在性甲状腺機能低下症（TSH 4.5-10 mIU/L、fT4正常）では、レボチロキシン補充がQOLも心血管イベントも改善するというエビデンスはない。",
+   "sum": [
+    [
+     "研究背景",
+     "高齢者の潜在性甲状腺機能低下症（SCH）は頻度が高いが、TRUST試験など既存RCTで補充療法の利益は一貫して示されていない。"
+    ],
+    [
+     "デザイン",
+     "PubMed/MEDLINE、Embase、Scopus、Cochrane Library等を検索した系統的レビュー。"
+    ],
+    [
+     "対象患者",
+     "60歳以上、TSH 4.5-10 mIU/L・fT4正常のSCH。"
+    ],
+    [
+     "介入/比較",
+     "レボチロキシン補充 vs プラセボまたは無治療。"
+    ],
+    [
+     "主要評価項目",
+     "健康関連QOL（HRQoL）と主要有害心血管イベント（MACE）。"
+    ],
+    [
+     "主な結果",
+     "RCT 2件と前向きコホート6件（追跡60-96か月）を統合。HRQoL・MACEのいずれにも有意な利益を認めず、経過観察（active surveillance）を支持する結果であった。"
+    ]
+   ],
+   "points": "・高齢者SCHへの安易なレボチロキシン開始は避けるべきである。 ・2026年4月に紹介したJAMAのレボチロキシン減処方（deprescribing）研究とも整合する知見である。",
+   "limits": "・組み入れRCTが2件のみで、メタ解析としての検出力は限定的である。 ・TSH>10 mIU/Lの症例や明らかな症候性の症例は対象外であり、結果を外挿できない。 ・掲載誌は総合老年医学誌であり、主要5誌・専門誌ではない点に留意する。",
+   "memo": "・明日からの診療: 高齢者でTSH 4.5-10・fT4正常なら、まず数か月後の再検で持続性を確認し、経過観察を基本とする。 ・カンファレンス: 「高齢者の軽症SCHは治療より監視。開始するなら明確な適応を確認」と共有できる。 ・患者説明: 「数値がやや高いだけの場合、薬を始めるより経過を見る方が良いことが分かってきている」と説明できる。",
+   "why": "重点テーマである甲状腺領域で、日常診療で極めて頻繁に遭遇する臨床疑問に直結する系統的レビューであるため。"
+  },
+  {
+   "title": "Finerenone in Patients With Chronic Kidney Disease Due to Glomerular Diseases",
+   "journal": "JAMA（2026年6月）",
+   "design": "RCTの事前規定サブグループ解析",
+   "basis": "不明",
+   "one": "FIND-CKDのうち糸球体疾患903例（IgA腎症46%等）の解析。eGFRスロープ差は0.73 mL/min/1.73m2/年、12か月時のアルブミン尿を42%減少。糸球体疾患でもnsMRAの腎保護が示唆される。"
+  },
+  {
+   "title": "Use and Misuse of GLP-1 Receptor Agonists Among People With Eating Disorders",
+   "journal": "JAMA Psychiatry（2026年6月）",
+   "design": "横断調査（研究レター）",
+   "basis": "不明",
+   "one": "米国の摂食障害成人436例で生涯GLP-1使用32.1%、現在使用22.0%、誤用10.1%、compounded製剤使用9.9%。処方前の摂食障害スクリーニングと多職種管理の必要性を示す。"
+  },
+  {
+   "title": "Online Prescribing of GLP-1 Receptor Agonists",
+   "journal": "JAMA（2026年7月）",
+   "design": "実態調査（研究レター）",
+   "basis": "不明",
+   "one": "オンライン販売業者経由のGLP-1処方は臨床的関与（問診・検査・followなど）が乏しい実態を報告。外来では自己調達しているGLP-1使用の聴取が重要である。"
+  },
+  {
+   "title": "Melanocortin-4 Receptor Regulation of Endocrine Axes and Clinical Effects of Setmelanotide",
+   "journal": "JCEM（2026年8月号）",
+   "design": "総説・臨床データ統合",
+   "basis": "不明",
+   "one": "MC4R経路による内分泌軸の調節とsetmelanotideの臨床効果を整理。遺伝性肥満・視床下部性肥満の病態理解と治療選択に有用である。"
+  },
+  {
+   "title": "Application of Theranostics in Thyroid Cancer Management",
+   "journal": "JCEM（2026年8月号）",
+   "design": "レビュー",
+   "basis": "不明",
+   "one": "甲状腺癌における診断・治療一体型（セラノスティクス）アプローチの現状を整理。RAI不応性分化型甲状腺癌の治療戦略を考えるうえで参考になる。"
+  },
+  {
+   "title": "PFAS exposure and gestational diabetes risk（NIH ECHO Cohort Consortiumプール解析）",
+   "journal": "Diabetes Care（2026年）",
+   "design": "複数コホートのプール解析",
+   "basis": "不明",
+   "one": "有機フッ素化合物（PFAS）曝露と妊娠糖尿病リスクの有意な関連を認めなかった。環境要因に関する患者の不安への説明材料となる。"
+  },
+  {
+   "title": "GLP-1 Receptor Agonists and Eating Disorders — Cause for Concern",
+   "journal": "NEJM（2026年）",
+   "design": "Perspective（論説）",
+   "basis": "不明",
+   "one": "摂食障害患者・既往者へのGLP-1使用の懸念と処方時の注意点を論じる。5番の実証データと併読することで外来での処方判断に活かせる。"
+  }
+ ]
+}

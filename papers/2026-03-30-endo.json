@@ -1,0 +1,175 @@
+{
+ "field": "endo",
+ "week": "2026-03-30",
+ "items": [
+  {
+   "title": "Retatrutide in Adults with Type 2 Diabetes: TRANSCEND-T2D-1 Phase 3 Trial",
+   "jt": "Retatrutide（GIP/GLP-1/グルカゴン三重受容体作動薬）Phase 3 TRANSCEND-T2D-1試験トップライン結果",
+   "journal": "2026年6月ADA Scientific Sessionsにて発表予定（2026年3月19日トップライン結果公表）",
+   "ym": "2026年3月（トップライン結果）",
+   "design": "Phase 3, RCT, double-blind, placebo-controlled",
+   "authors": "Eli Lilly and Company（詳細著者は学会発表・論文公開時に確定予定）",
+   "basis": "不明",
+   "one": "GIP/GLP-1/グルカゴン三重受容体作動薬retatrutideは、食事・運動療法のみで血糖コントロール不十分な2型糖尿病患者において、40週時点でHbA1cを最大2.0ポイント低下させ、体重を最大16.8%減少させた。これはtirzepatideを上回る可能性を示唆する結果である。",
+   "sum": [
+    [
+     "研究背景",
+     "Retatrutideは、GIP・GLP-1・グルカゴンの3つの受容体に作用する初のトリプルアゴニストである。Phase 2試験で有望な結果が示されていたが、2型糖尿病を対象としたPhase 3試験の結果が待たれていた。"
+    ],
+    [
+     "研究デザイン",
+     "国際共同、多施設、二重盲検、プラセボ対照RCT。40週間の介入期間。"
+    ],
+    [
+     "対象患者",
+     "HbA1c 7.0〜9.5%の2型糖尿病患者537名。食事・運動療法のみで管理されており、罹病期間の平均は2.5年であった。"
+    ],
+    [
+     "介入/比較",
+     "Retatrutide 4mg、9mg、12mg（2mgから4週ごとに漸増）またはプラセボを週1回皮下注射。"
+    ],
+    [
+     "主要評価項目",
+     "40週時点でのHbA1cのベースラインからの変化量。"
+    ],
+    [
+     "主な結果",
+     "HbA1cは、retatrutide群で1.7〜2.0ポイント低下（プラセボ群0.8ポイント）。体重は、12mg群で平均16.8%（約16.6 kg）減少し（プラセボ群2.5%）、40週時点でもなおプラトーに達していなかった。非HDLコレステロール、中性脂肪、収縮期血圧にも臨床的に意義のある改善が認められた。"
+    ]
+   ],
+   "points": "Retatrutideは、GIP/GLP-1デュアルアゴニストであるtirzepatideをさらに上回る血糖降下・体重減少効果を示す可能性がある。グルカゴン受容体への作用が追加されることで、エネルギー消費増加や肝脂肪減少といった付加的なメカニズムが期待される。トリプルアゴニストという新たなクラスが実臨床に登場すれば、肥満合併2型糖尿病の治療パラダイムがさらに大きく変わる可能性がある。",
+   "limits": "・トップライン結果のみであり、詳細なデータ（サブグループ解析、長期安全性等）は未公表である。 ・40週という観察期間は、体重減少の持続性や心血管アウトカムの評価には不十分である。 ・食事・運動療法のみの患者が対象であり、他の血糖降下薬との併用時の有効性・安全性は不明である。 ・消化器系有害事象（悪心16〜27%、下痢19〜26%、嘔吐15〜18%）はインクレチン関連薬で一般的に見られる水準であるが、dysesthesia（2.3〜4.5%）は新たな注意点である。",
+   "memo": "・明日からの診療で: 現時点では未承認であるが、今後のADA 2026での詳細発表と論文化を注視する。tirzepatide以上の効果が確認されれば、肥満合併2型糖尿病における治療選択肢が大きく広がる。 ・カンファレンスで: GIP/GLP-1/グルカゴンのトリプルアゴニストという新規作用機序を解説し、既存のデュアルアゴニスト（tirzepatide）との差異を議論する。グルカゴン作用による血糖上昇への懸念が臨床的に問題とならなかった点を強調する。 ・患者説明: 「肥満と糖尿病の両方により強力に効く可能性のある新しい注射薬の大規模な臨床試験で、非常に良い結果が出た。今後、使えるようになる可能性がある」と伝える。",
+   "why": "GIP/GLP-1/グルカゴン三重受容体作動薬という新規クラスの初のPhase 3試験結果であり、HbA1c低下と体重減少の両面でこれまでの薬剤を凌駕する可能性を示した。2型糖尿病・肥満治療の次世代を担う薬剤として、臨床的インパクトは極めて大きい。"
+  },
+  {
+   "title": "Prediabetes remission and cardiovascular morbidity and mortality: post-hoc analyses from the Diabetes Prevention Program Outcome study and the DaQing Diabetes Prevention Outcome study",
+   "jt": "前糖尿病の寛解と心血管疾患の罹患率・死亡率：DPPOSおよびDaQingDPOSの事後解析",
+   "journal": "The Lancet Diabetes & Endocrinology",
+   "ym": "2026年2月（Volume 14, Issue 2, pp.137-148）",
+   "design": "2つのランドマーク予防試験の事後解析（Post-hoc analysis）",
+   "authors": "Vazquez Arreola E, Gong Q, Birkenfeld AL, et al.",
+   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(25)00295-5/fulltext",
+   "basis": "不明",
+   "one": "前糖尿病から正常血糖への寛解を達成した人は、寛解しなかった人と比較して、心血管死亡または心不全入院のリスクが約60%低下し、その効果は20〜30年にわたり持続することが2つの大規模予防試験の長期追跡データから示された。",
+   "sum": [
+    [
+     "研究背景",
+     "前糖尿病に対する生活習慣介入やメトホルミンが2型糖尿病の発症を予防・遅延させることは知られていたが、前糖尿病の寛解が長期的な心血管アウトカムを改善するかは不明であった。"
+    ],
+    [
+     "研究デザイン",
+     "米国Diabetes Prevention Program Outcomes Study（DPPOS、追跡期間中央値20年）と中国DaQing Diabetes Prevention Outcome Study（DaQingDPOS、追跡期間30年）の事後解析。寛解はADA基準（正常耐糖能への回復）で判定。"
+    ],
+    [
+     "対象患者",
+     "DPPOS 2,402名、DaQingDPOS 540名。いずれも前糖尿病と診断された集団。"
+    ],
+    [
+     "主要評価項目",
+     "心血管死亡または心不全による入院の複合エンドポイント。"
+    ],
+    [
+     "主な結果",
+     "DPPOSでは、介入1年後に11.5%（275名）が寛解を達成。寛解群のイベント発生率は1.74/1000人年 vs 非寛解群4.17/1000人年であった（調整HR 0.41, 95% CI 0.20-0.84, p=0.014）。DaQingDPOSでも同様の結果が確認された（HR 0.49, 95% CI 0.28-0.84, p=0.010）。メタ解析でも一貫した結果が得られた。心筋梗塞・脳卒中などの主要心血管イベントリスクも42%低下した。"
+    ]
+   ],
+   "points": "前糖尿病の寛解が単なる糖尿病発症予防にとどまらず、数十年にわたる心血管保護効果をもたらすことを初めて長期データで示した画期的な研究である。空腹時血糖97 mg/dL以下が、年齢・体重・民族によらず持続的に低い心血管リスクと関連する閾値として浮上した点は、プライマリケアでの簡便なスクリーニング指標として有用である。",
+   "limits": "・事後解析であるため、因果関係の証明には限界がある。 ・寛解の達成率は11.5%と低く、達成者にはselection biasの可能性がある（もともと健康的な行動変容が可能な集団）。 ・寛解の維持期間や再発の影響については十分に検討されていない。 ・DaQingDPOSは中国の集団に限定されており、人種間の一般化可能性に留意が必要である。",
+   "memo": "・明日からの診療で: 前糖尿病患者への生活習慣介入の動機づけとして、「正常血糖に戻すことで心臓病のリスクが半減し、その効果は数十年続く」というエビデンスを活用できる。空腹時血糖97 mg/dL以下を目標値として共有するのも一案である。 ・カンファレンスで: 前糖尿病の寛解を治療目標に明確に位置づけるべきか、ガイドラインへの反映を議論する。 ・患者説明: 「血糖値が少し高い状態（前糖尿病）を正常に戻すことで、将来の心臓病のリスクを大きく下げられることが20年以上の追跡調査でわかった」と伝える。",
+   "why": "2つの歴史的なランドマーク試験（DPP、DaQing）の超長期追跡データを用いた解析であり、前糖尿病の寛解という治療目標の心血管保護効果を初めて定量的に示した。予防医療の観点から臨床的インパクトが極めて大きい。"
+  },
+  {
+   "title": "Continuous glucose monitoring and risks of acute and chronic diabetes-related complications and mortality in adults with type 1 diabetes: a nationwide cohort study",
+   "jt": "1型糖尿病成人における持続血糖モニタリング（CGM）と急性・慢性合併症および死亡リスク：韓国全国コホート研究",
+   "journal": "Diabetologia",
+   "ym": "2026年3月",
+   "design": "全国規模後ろ向きコホート研究",
+   "authors": "Kim JY, Kim S, Kim JH",
+   "url": "https://link.springer.com/article/10.1007/s00125-026-06709-2",
+   "basis": "不明",
+   "one": "韓国の国民健康保険データを用いた大規模コホート研究で、1型糖尿病患者におけるCGM使用は、糖尿病性ケトアシドーシス（DKA）、末期腎不全（ESKD）、心血管疾患（CVD）、全死亡のリスクをいずれも40〜70%低下させることが示された。",
+   "sum": [
+    [
+     "研究背景",
+     "CGMの1型糖尿病における血糖コントロール改善効果は確立されているが、合併症や死亡といったハードエンドポイントへの影響を評価した大規模研究は限られていた。"
+    ],
+    [
+     "研究デザイン",
+     "韓国国民健康保険サービスコホート（2016〜2022年）を用いた全国規模後ろ向きコホート研究。傾向スコアマッチングによる群間比較。"
+    ],
+    [
+     "対象患者",
+     "強化インスリン療法を受けている1型糖尿病成人17,018名（CGM使用者8,509名、非使用者8,509名）。"
+    ],
+    [
+     "主要評価項目",
+     "DKA、重症低血糖、ESKD、CVD、全死亡。"
+    ],
+    [
+     "主な結果",
+     "CGM使用者は非使用者と比較して、DKA（調整HR 0.40）、ESKD（HR 0.43）、CVD（HR 0.28）、全死亡（HR 0.38）のリスクがいずれも有意に低かった。重症低血糖については群間差を認めなかったが（HR 0.92）、CGM使用者においてCGM開始前後の比較では重症低血糖が61.5%減少していた。"
+    ]
+   ],
+   "points": "CGMの「合併症予防」効果を大規模リアルワールドデータで初めて包括的に示した研究として重要である。特にCVDリスクの72%低下（HR 0.28）と全死亡の62%低下（HR 0.38）という結果は、CGMが単なる血糖モニタリングツールを超えて、1型糖尿病の生命予後を改善しうることを示唆する。",
+   "limits": "・後ろ向き観察研究であり、傾向スコアマッチングを行っても残余交絡の影響を完全に排除できない。CGM使用者はセルフケア能力や医療アクセスが良好な集団である可能性がある。 ・韓国の国民健康保険データに基づくため、他国への一般化可能性については慎重な解釈が必要である。 ・重症低血糖について群間比較では有意差を認めなかった点は、定義やデータ捕捉の問題を反映している可能性がある。 ・CGMの種類（リアルタイムCGM vs 間歇スキャンCGM）やTime in Range等のCGM指標との関連は検討されていない。",
+   "memo": "・明日からの診療で: 1型糖尿病患者へのCGM導入を推奨する根拠がさらに強固になった。「血糖の見える化だけでなく、合併症予防・生命予後改善につながる可能性がある」と説明する。 ・カンファレンスで: CGMの費用対効果の議論に、合併症・死亡リスク低下のデータを加えることで、保険適用拡大の根拠を補強できる。 ・患者説明: 「持続血糖モニターを使っている人は、腎臓や心臓の合併症リスクが大幅に低いことが大規模な調査で示された。長期的な健康維持のために、積極的な使用を勧める」と伝える。",
+   "why": "1型糖尿病におけるCGMのハードエンドポイント（合併症・死亡）への影響を17,000人超の全国コホートで検証した初の大規模研究であり、CGM推奨の根拠を大きく強化するデータである。"
+  },
+  {
+   "title": "Trends in cause-specific mortality among people with and without diabetes in high-income settings",
+   "journal": "Lancet Diabetes Endocrinol",
+   "design": "多国間人口ベース研究",
+   "url": "https://sciencedirect.com/science/article/abs/pii/S2213858725003985",
+   "basis": "不明",
+   "one": "高所得国11地域で2型糖尿病患者の心血管死亡率が低下し、がんや認知症が主要死因として浮上。心血管疾患はもはや普遍的な最大死因ではなくなった。"
+  },
+  {
+   "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist, in Early Type 2 Diabetes (ACHIEVE-1)",
+   "journal": "NEJM",
+   "design": "Phase 3 RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2505669",
+   "basis": "不明",
+   "one": "初の経口小分子GLP-1受容体作動薬orforglipronが、早期2型糖尿病においてHbA1cを最大1.48ポイント低下させ、体重を7.6%減少させた。食事制限なく服用可能な点が特徴。"
+  },
+  {
+   "title": "Exposure to GLP-1RA and Risk of Structural Progression in Differentiated Thyroid Cancer",
+   "journal": "JCEM",
+   "design": "マッチドコホート研究",
+   "url": "https://academic.oup.com/jcem/advance-article-abstract/doi/10.1210/clinem/dgag051/8487285",
+   "basis": "不明",
+   "one": "GLP-1受容体作動薬は分化型甲状腺がん患者において再発・進行リスクを増加させず、甲状腺がん既往患者にもGLP-1RAの心代謝的恩恵を否定する必要はないことを示唆。"
+  },
+  {
+   "title": "Patterns of Thyroid-Stimulating Hormone Test After GLP-1 RAs Initiation in Patients on Levothyroxine",
+   "journal": "JCEM",
+   "design": "Target trial emulation",
+   "url": "https://academic.oup.com/jcem/advance-article-abstract/doi/10.1210/clinem/dgag131/8552549",
+   "basis": "不明",
+   "one": "レボチロキシン服用中の患者がGLP-1RA開始後もTSH検査頻度はSGLT2阻害薬群と差がなく、体重減少に伴うレボチロキシン用量調整の機会が見逃されている可能性を指摘。"
+  },
+  {
+   "title": "Diabetes mellitus and thyroid disease",
+   "journal": "Nat Rev Endocrinol",
+   "design": "総説",
+   "basis": "不明",
+   "one": "糖尿病と甲状腺疾患の疫学的・機序的関連を包括的にレビュー。自己免疫の共通基盤、インスリン抵抗性と甲状腺機能の双方向的影響、公衆衛生上の意義を論じた。"
+  },
+  {
+   "title": "Impact of canagliflozin on the cardiorenal effects of dietary sodium intake in type 2 diabetes: a post hoc analysis of the CREDENCE trial",
+   "journal": "Diabetologia",
+   "design": "RCTの事後解析",
+   "url": "https://link.springer.com/article/10.1007/s00125-026-06705-6",
+   "basis": "不明",
+   "one": "CREDENCE試験の事後解析で、食塩摂取量の過多・過少いずれも心腎アウトカム不良と関連するが、カナグリフロジンの腎保護効果は食塩摂取量によらず一貫していた。"
+  },
+  {
+   "title": "A Randomized Trial of Automated Insulin Delivery in Type 2 Diabetes",
+   "journal": "NEJM",
+   "design": "RCT",
+   "url": "https://www.nejm.org/doi/10.1056/NEJMoa2415948",
+   "basis": "不明",
+   "one": "2型糖尿病に対する自動インスリン投与（AID）システムControl-IQ+が、CGM単独と比較してHbA1cを0.6ポイント多く低下。AIDの適応が1型から2型に拡大する道を開く画期的な試験。"
+  }
+ ]
+}

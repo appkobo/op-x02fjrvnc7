@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-10-06",
+ "items": [
+  {
+   "title": "Health Communication and Stepped Reminders Interventions for Lung Cancer Screening: A Randomized Clinical Trial",
+   "jt": "PCPへの事前オーダー＋患者リマインドで肺がん年次検診受診率が28ポイント上昇",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年8月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2852476",
+   "basis": "不明",
+   "one": "前回の低線量CTが正常だった1,837人を対象とした2×2要因RCTで、期限4週前にPCPへ検査オーダーを保留提示し患者へ段階的リマインドを送る『Stepped Reminders』は年次肺がん検診完了率を47%から76%へ高めたが、教育資材（印刷物・動画）は効果がなかった。",
+   "points": "検診継続率を上げるのは知識提供ではなくシステム側の『仕組み』であることを示した。現喫煙者で効果がより大きく、受診中断しがちな層にも届く。日本の特定健診・がん検診の再受診勧奨や電子カルテのリマインド設計に応用しうる。"
+  },
+  {
+   "title": "A digital intervention to protect cognitive health in older adults with cognitive impairment: a three-arm, open-label, randomised controlled trial",
+   "jt": "認知機能低下高齢者へのデジタル介入（Active Brains）11,500人RCT",
+   "journal": "The Lancet Primary Care",
+   "ym": "2026年9月",
+   "design": "RCT",
+   "url": "https://www.thelancet.com/journals/lanprc/article/PIIS3050-5143(26)00088-9/fulltext",
+   "basis": "不明",
+   "one": "GP経由で募集した60〜85歳の認知機能障害者約11,500人で、身体活動・地中海食・脳トレを促すWeb介入（±看護師等の短時間支援）は、短い助言のみの対照と比べ12か月の言語推論スコアをわずかに改善した。",
+   "points": "低コスト・低負荷のデジタル介入をプライマリケアから大規模に届けられる可能性を示した。ただし効果量は小さく、対照群でも28%が「障害なし」に戻っており、平均への回帰や測定のばらつきを考慮すべきで、『認知障害が治る』という報道的解釈は避けるべきである。"
+  },
+  {
+   "title": "Pharmacologic Treatments for Females with Menopausal Vasomotor Symptoms: A Clinical Guideline from the American College of Physicians",
+   "jt": "ACP新ガイドライン：更年期血管運動症状の第一選択はホルモン療法",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年10月",
+   "design": "ガイドライン",
+   "url": "https://www.acpjournals.org/doi/10.7326/ANNALS-26-01205",
+   "basis": "不明",
+   "one": "ACPは更年期のホットフラッシュ・寝汗に対し、エストロゲン＋プロゲストーゲン（子宮あり）またはエストロゲン単剤（子宮なし）を第一選択、SNRI（デスベンラファキシン・ベンラファキシン）を第二選択、SSRI・ガバペンチン・NK受容体拮抗薬（フェゾリネタント・エリンザネタント）を第三選択として推奨した。",
+   "points": "内科系主要学会が総合内科・プライマリケア医向けにホルモン療法を明確に第一選択と位置づけた点が大きい。症状を自ら訴えない女性が多いため、こちらから尋ねることが推奨されている。日本で使用可能な薬剤や保険適用の違いを踏まえた適用が必要である。"
+  },
+  {
+   "title": "Predictive Utility of Coronary Artery Calcium Score Added to the PREVENT Atherosclerotic Cardiovascular Disease Equations",
+   "journal": "JAMA",
+   "ym": "2026年8月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2853347",
+   "basis": "不明",
+   "one": "ASCVDのない成人6,098人で、PREVENT-ASCVD 10年リスク式にCACスコアを加えても識別能（C統計量）の改善は0.02と小さく、NRIは0.095で、再分類の利益は主に境界域リスク者に集中した。",
+   "points": "新しいPREVENT式の時代でも、CACは全員に測るものではなく、境界域リスクでスタチン導入に迷う患者に限って意思決定を補助する検査として使うのが妥当である。被曝・費用・偶発所見も考慮すべきである。"
+  },
+  {
+   "title": "Multimorbidity patterns influence mobility disability prevention in frail older adults from the SPRINTT trial",
+   "journal": "Nature Aging",
+   "ym": "2026年8月",
+   "design": "その他",
+   "url": "https://www.nature.com/articles/s43587-026-01188-x",
+   "basis": "不明",
+   "one": "フレイル・サルコペニア・2疾患以上を有する70歳以上1,199人のSPRINTT試験事後解析で、運動＋栄養指導の多因子介入は移動障害または死亡を全体で減らし（HR 0.78）、精神系パターン（HR 0.65）で効果が最も明瞭、心代謝・呼吸器パターンでは不確実であった（交互作用は有意でない）。",
+   "points": "多疾患併存（中央値6疾患）のフレイル高齢者でも構造化された運動・栄養介入の恩恵は期待でき、併存疾患の多さを理由に除外すべきではない。パターン別の差は仮説生成的であり、サブグループ結果で介入を差し控える根拠にはならない。"
+  },
+  {
+   "title": "Initiation, Adherence, and Persistence to Guideline-Directed Medical Therapy After Heart Failure Hospitalization",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年9月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2851432",
+   "basis": "不明",
+   "one": "米国地域医療システムの心不全入院後退院患者6,111人で、退院時の新規GDMT処方の約半数が一度も調剤されず（β遮断薬51%、RAS阻害薬48%、MRA39%、SGLT2阻害薬35%）、6か月時点で全薬剤に持続していたのは51%、アドヒアランス良好は42%にとどまった。",
+   "points": "退院時に処方しても患者が服用しているとは限らない。退院後の初回外来で実際の服薬状況・費用・副作用の不安を確認し、薬剤師や訪問看護と連携することが、プライマリケア医の重要な役割である。"
+  },
+  {
+   "title": "Influenza Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season",
+   "journal": "JAMA",
+   "ym": "2026年9月",
+   "design": "SR/メタ解析",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2853779",
+   "basis": "不明",
+   "one": "2025〜2026年に発表された69研究（RCT 21件を含む）のシステマティックレビューで、季節性インフルエンザワクチンは入院リスク低下と関連し（VE 19〜43%）、65歳以上でも19〜43%、妊娠中接種で生後6か月未満児の検査確定インフルエンザが44%減少し、新たな安全性の懸念はなかった。",
+   "points": "今シーズンの接種勧奨の最新根拠として外来で説明に使える。高齢者でのVEは中等度にとどまるが、重症化予防効果があること、妊婦接種が乳児を守ることを具体的数字で伝えられる。"
+  },
+  {
+   "title": "Specialist Referral for Cardiovascular Risk in Patients With Prostate Cancer: A Randomized Clinical Trial",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年8月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2853474",
+   "basis": "不明",
+   "one": "8か国55施設の前立腺がん患者2,487人で、内科医・循環器医への定型紹介（収縮期血圧130mmHg以下、コレステロール値によらないスタチン、禁煙・食事運動指導）は通常ケアに比べコレステロール管理を改善したが、心血管イベント減少は不確実であった。",
+   "points": "がんサバイバー（特にアンドロゲン除去療法中）の心血管リスク管理は見落とされやすく、がん治療医任せにせず、かかりつけ医が体系的に介入する意義を支持する。イベント抑制の証明はなく、代替指標の改善にとどまる点に注意する。"
+  },
+  {
+   "title": "Social Support in Group Medical Visits for Chronic Pain in Primary Care",
+   "journal": "Annals of Family Medicine",
+   "ym": "2026年9月",
+   "design": "横断/質的",
+   "url": "https://www.annfammed.org/content/24/5/422",
+   "basis": "不明",
+   "one": "サンフランシスコのセーフティネット診療所で行われた集団外来（group medical visits）による慢性疼痛管理RCTの質的・記述的解析で、集団外来は情緒的・評価的・情報的・手段的の4種類の社会的支援を生み出し、それが治療過程の中核となっていた。",
+   "points": "慢性疼痛を生物心理社会的に扱う手段として、集団外来・患者教室が個別診療を補完しうることを示す。孤立や恥の感情を和らげる場の設計（ファシリテーターの自己開示、ピア同士の工夫の共有）が鍵である。"
+  },
+  {
+   "title": "Prognostic Value of Blood-Based P-Tau217 Levels for Progression to Cognitive Impairment",
+   "journal": "JAMA",
+   "ym": "2026年7月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2851720",
+   "basis": "不明",
+   "one": "認知機能正常の高齢者2,684人（6コホート統合）で、血漿p-tau217が1SD高いごとに認知障害への進行リスクが上昇し（HR 1.38）、高値・著明高値群の5年絶対リスクはそれぞれ24%・38%であった。",
+   "points": "血液バイオマーカーが外来で利用可能になりつつあるが、選択されたコホートでのデータであり、無症状者への個別予後告知や検査の乱用には慎重であるべきである。患者から検査を求められた際の説明材料（絶対リスクの提示）として有用である。"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "field": "gp",
+ "week": "2026-03-17",
+ "items": [
+  {
+   "title": "Point-of-care testing strategy versus usual care to safely reduce antibiotic prescribing for acute respiratory tract infections in primary care (PRUDENCE): a pragmatic, randomised controlled trial in 13 countries",
+   "jt": "ポイントオブケア検査は急性呼吸器感染症への抗菌薬処方を減らさなかった：13カ国での大規模実用的RCT（PRUDENCE試験）",
+   "journal": "The Lancet Primary Care",
+   "ym": "2026年3月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "POCTの追加は、臨床医が処方を予定している患者の抗菌薬処方率を低下させなかった。",
+   "points": "検査の導入だけでなく、処方文化の変革と臨床医教育の併用が不可欠。"
+  },
+  {
+   "title": "Oral Semaglutide and Cardiovascular Outcomes in High-Risk Type 2 Diabetes",
+   "jt": "経口セマグルチドは高リスク2型糖尿病患者の心血管イベントを14%低減：SOUL試験",
+   "journal": "New England Journal of Medicine",
+   "ym": "2025年3月（NEJM.org公開）",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "経口セマグルチドが高リスクT2DM患者のMACEを14%低減。",
+   "points": "注射不要のGLP-1RAで心血管保護を達成。処方の選択肢が拡大。"
+  },
+  {
+   "title": "Personal GP continuity improves healthcare outcomes in primary care populations: a systematic review",
+   "jt": "かかりつけ医の継続性は死亡率・入院・救急受診を減少させる：系統的レビュー",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年3月",
+   "design": "SR/メタ解析",
+   "basis": "不明",
+   "one": "かかりつけ医の継続性が死亡率・入院・救急受診を減少させる。",
+   "points": "「継続性」の臨床的価値をハードアウトカムで実証。制度設計への根拠。"
+  },
+  {
+   "title": "Seven Opportunities for Artificial Intelligence in Primary Care Electronic Visits: Qualitative Study of Staff and Patient Views",
+   "journal": "Annals of Family Medicine",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "プライマリケアのeVisitにおけるAI活用の7つの機会（ワークフロー、トリアージ、優先順位付け、質問生成、文書作成支援、セルフヘルプ情報提供、対面予約）を患者・スタッフへのインタビューから特定。",
+   "points": "AIをプライマリケアの業務に統合する具体的な方向性を示し、スタッフの負担軽減と患者安全の両立の可能性を提示。"
+  },
+  {
+   "title": "Urine human papillomavirus testing for cervical screening in a UK general screening population: a diagnostic test accuracy study",
+   "journal": "British Journal of General Practice",
+   "design": "その他",
+   "basis": "不明",
+   "one": "尿中HPV検査の特異度は子宮頸部検体と非劣性（85.2% vs 87.8%）で、CIN2+の96%を検出。尿自己採取は子宮頸がん検診の現実的な代替手段となり得る。",
+   "points": "検診受診率向上の切り札として期待。特に検診忌避者へのアプローチに有用。日本でもHPV一次検診への移行を見据えた重要なエビデンス。"
+  },
+  {
+   "title": "GenAI and clinical decision making in general practice",
+   "journal": "British Journal of General Practice",
+   "design": "その他",
+   "basis": "不明",
+   "one": "生成AIが総合診療の臨床判断にどのように関与しうるかを論じ、利点とリスク（診断バイアスの増幅、過度の依存）のバランスを検討。",
+   "points": "AI活用が急速に進む中、プライマリケア医がAIの限界を理解し、臨床的判断力を維持する重要性を強調。"
+  },
+  {
+   "title": "Patient Portal Messaging and Continuity of Care Preferences",
+   "journal": "Annals of Family Medicine",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "2,268名の調査で、患者は他の医師との早い受診よりも、自分のかかりつけ医からの3日以内のポータルメッセージを最も好むことが判明。",
+   "points": "オンラインツールは継続性を補完する手段であり、代替ではない。かかりつけ医との関係性を維持しながらデジタルを活用する方策が重要。"
+  },
+  {
+   "title": "Patterns of antidepressant prescribing around pregnancy",
+   "journal": "British Journal of General Practice",
+   "design": "その他",
+   "basis": "不明",
+   "one": "妊娠前後の抗うつ薬処方パターンを臨床データを用いて記述。妊娠判明後の処方変更や中止のタイミング、継続処方の割合を明らかに。",
+   "points": "妊娠中の精神科薬物療法について、プライマリケアでのリスクとベネフィットの共同意思決定に役立つ実態データ。"
+  },
+  {
+   "title": "Managing multiple long-term conditions in people experiencing socioeconomic deprivation: primary care perspectives",
+   "journal": "British Journal of General Practice",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "社会経済的困窮を抱える多疾病患者のケアにおけるプライマリケアの視点を質的に分析。社会的要因がケアの複雑性を増大させる構造を解明。",
+   "points": "健康の社会的決定要因を考慮したプライマリケアの再設計の必要性を示唆。社会処方やコミュニティリソースとの連携の重要性。"
+  },
+  {
+   "title": "Cardiovascular Disease and Risk Management: Standards of Care in Diabetes—2026",
+   "journal": "Diabetes Care (ADA)",
+   "design": "ガイドライン",
+   "basis": "不明",
+   "one": "ADA 2026年版ガイドラインで、心不全スクリーニングの強化、GLP-1RA・SGLT2i併用の推奨強化、6ヶ月毎の血圧測定などが更新。ACCから8年連続の承認。",
+   "points": "プライマリケアでの糖尿病患者の心血管リスク管理の最新標準。特に心不全のスクリーニングと早期介入の重要性が増している。"
+  }
+ ]
+}

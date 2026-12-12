@@ -1,0 +1,175 @@
+{
+ "field": "endo",
+ "week": "2026-07-20",
+ "items": [
+  {
+   "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist for Obesity Treatment（ATTAIN-1）",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年",
+   "design": "第3相・二重盲検・プラセボ対照・ランダム化比較試験",
+   "authors": "Wharton S, ほか（Eli Lilly ATTAIN-1 Investigators）",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2511774",
+   "basis": "不明",
+   "one": "注射不要の経口低分子GLP-1受容体作動薬オルフォルグリプロンが、糖尿病を伴わない肥満者で72週にわたり有意な体重減少をもたらした。ペプチドではない経口薬で臨床的に意味のある減量が示された点が重要である。",
+   "sum": [
+    [
+     "研究背景",
+     "既存のGLP-1受容体作動薬の多くは注射製剤またはペプチド経口薬で、食事制限や吸収の制約がある。オルフォルグリプロンは食事の影響を受けにくい非ペプチド低分子であり、服薬簡便性の向上が期待されていた。"
+    ],
+    [
+     "デザイン",
+     "72週、二重盲検、プラセボ対照、ランダム化。オルフォルグリプロン6mg・12mg・36mgの単剤とプラセボを比較。"
+    ],
+    [
+     "対象患者",
+     "糖尿病を伴わない肥満、または高血圧・脂質異常症・閉塞性睡眠時無呼吸・心血管疾患のいずれかを合併する過体重の成人3127例。"
+    ],
+    [
+     "介入／比較",
+     "オルフォルグリプロン各用量 対 プラセボ。"
+    ],
+    [
+     "主要評価項目",
+     "72週時のベースラインからの体重変化率。"
+    ],
+    [
+     "主な結果",
+     "最高用量36mgで平均約12.4%（約27.3ポンド）の体重減少を達成し、全用量でプラセボに対し優越性を示した。36mg群では59.6%が10%以上、39.6%が15%以上の体重減少を達成した。血圧・脂質などの心血管代謝指標も改善した。"
+    ]
+   ],
+   "points": "・注射に抵抗のある患者や、注射薬の供給・コスト・手技が障壁となる患者に対し、経口での減量選択肢を広げうる。 ・食事タイミングの制約が少ない設計は、経口セマグルチドと比べて実臨床でのアドヒアランス向上につながる可能性がある。",
+   "limits": "・対象は糖尿病非合併例であり、2型糖尿病合併肥満での有効性は別試験（ATTAIN-2）で評価が必要である。 ・注射薬（チルゼパチド・セマグルチド高用量）との頭対頭比較ではなく、絶対的な減量幅は最新の注射薬にはやや及ばない可能性がある。 ・消化器系有害事象や長期の心血管アウトカムは追加の検討を要する。",
+   "memo": "・明日からの診療：現時点で本邦未承認だが、経口GLP-1という新しい選択肢が近づいていることを念頭に置く。注射に抵抗のある肥満症患者の相談時に情報として有用である。 ・カンファレンス：「経口低分子GLP-1は注射薬をどこまで代替しうるか」を議論の切り口にできる。 ・患者説明：飲み薬でも1割以上の減量が得られうるが、効果には個人差があり、生活習慣の併用が前提である旨を伝える。",
+   "why": "経口低分子GLP-1として初めて大規模第3相で臨床的に意味のある減量を示した節目の報告であり、肥満症治療のアクセスを大きく変えうるため最優先とした。"
+  },
+  {
+   "title": "Tirzepatide for Heart Failure with Preserved Ejection Fraction and Obesity（SUMMIT）",
+   "journal": "New England Journal of Medicine",
+   "ym": "2025年",
+   "design": "第3相・二重盲検・プラセボ対照・ランダム化比較試験",
+   "authors": "Packer M, ほか（SUMMIT Trial Investigators）",
+   "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2410027",
+   "basis": "不明",
+   "one": "肥満を伴うHFpEF（左室駆出率が保たれた心不全）患者で、チルゼパチドが心血管死・心不全増悪の複合を減少させ、症状・QOLも改善した。減量が単なる代謝改善にとどまらず、心不全アウトカムに結びつくことを示した点で意義が大きい。",
+   "sum": [
+    [
+     "研究背景",
+     "肥満はHFpEFの主要な病態修飾因子だが、これまで予後を改善する薬物療法は限られていた。"
+    ],
+    [
+     "デザイン",
+     "二重盲検、プラセボ対照、ランダム化。追跡期間中央値は約104週。"
+    ],
+    [
+     "対象患者",
+     "肥満（BMI 30以上）を伴うHFpEF患者731例（チルゼパチド364例、プラセボ367例）。"
+    ],
+    [
+     "介入／比較",
+     "チルゼパチド皮下注 対 プラセボ。"
+    ],
+    [
+     "主要評価項目",
+     "心血管死または心不全増悪イベントの複合、および52週時のKCCQ-CSS（症状・QOLスコア）の変化。"
+    ],
+    [
+     "主な結果",
+     "複合エンドポイントはチルゼパチド群9.9%、プラセボ群15.3%（ハザード比0.62、95%CI 0.41〜0.95、P=0.026）。心不全増悪イベントは8.0% 対 14.2%（HR 0.54）。KCCQ-CSSの群間差は+6.9（95%CI 3.3〜10.6、P<0.001）と有意に改善した。"
+    ]
+   ],
+   "points": "・肥満合併HFpEFという「治療選択肢が乏しい表現型」に対し、インクレチン系薬が予後改善の一手となりうる。 ・症状・運動耐容能・QOLの改善は患者が実感しやすいアウトカムであり、治療動機づけに活用できる。",
+   "limits": "・イベント数は比較的少なく、複合エンドポイントの信頼区間はやや広い。心血管死単独への効果は本試験単独では結論づけにくい。 ・対象は肥満合併例に限られ、非肥満HFpEFへの外挿はできない。 ・追跡期間は中期的であり、より長期の予後（死亡・入院）への効果は継続検証が必要である。",
+   "memo": "・明日からの診療：肥満を伴うHFpEF患者では、減量介入を心不全管理の一環として明確に位置づける。SGLT2阻害薬との併用・使い分けを意識する。 ・カンファレンス：「HFpEFの肥満表現型」に対する減量薬の役割を、SGLT2阻害薬のエビデンスと並べて整理する好材料である。 ・患者説明：体重を減らすこと自体が心不全症状や入院リスクの軽減につながりうると具体的に説明できる。",
+   "why": "内分泌・代謝領域の薬剤が循環器の重要アウトカムを改善した象徴的な試験であり、専門領域を越えた実臨床インパクトが大きいため上位とした。"
+  },
+  {
+   "title": "Efficacy and Safety of Once-daily Oral Paltusotine in Medically Untreated Patients with Acromegaly（PATHFNDR-2）／ENDO 2026 長期併合解析",
+   "jt": "Once-daily Oral Paltusotine in Acromegaly（PATHFNDR-2 ほか、ENDO 2026 長期成績）",
+   "journal": "Journal of Clinical Endocrinology & Metabolism ／ ENDO 2026 発表",
+   "ym": "2024〜2026年（長期データは2026年）",
+   "design": "第3相・プラセボ対照・ランダム化比較試験＋非盲検継続試験の長期解析",
+   "authors": "Gadelha MR, Fleseriu M, ほか（PATHFNDR Investigators）",
+   "basis": "不明",
+   "one": "1日1回の経口薬パルツソチンが、先端巨大症のIGF-1・GHコントロールを達成し、2年間持続した。注射のソマトスタチン受容体リガンド（SRL）に代わる経口治療の実用性が裏づけられた。",
+   "sum": [
+    [
+     "研究背景",
+     "先端巨大症の内科治療は月1回の注射SRLが中心で、通院・注射負担や症状の谷間（breakthrough）が課題であった。"
+    ],
+    [
+     "デザイン",
+     "PATHFNDR-2は未治療の活動性先端巨大症を対象とした第3相・プラセボ対照RCT。PATHFNDR-1は注射SRLからの切り替えを検証。両試験の継続投与167例で2年間の長期成績を評価。"
+    ],
+    [
+     "対象患者",
+     "生化学的に未治療または注射SRLで安定している先端巨大症の成人。"
+    ],
+    [
+     "介入／比較",
+     "経口パルツソチン1日1回 対 プラセボ（PATHFNDR-2）。"
+    ],
+    [
+     "主要評価項目",
+     "IGF-1の基準達成（1.3×ULN未満）など。"
+    ],
+    [
+     "主な結果",
+     "PATHFNDR-2でIGF-1<1.3×ULN達成はパルツソチン66.7% 対 プラセボ14.0%、GH（5点平均）<1.0 ng/mL達成は57.4% 対 17.5%。継続投与では2年間コントロールが維持された。主な有害事象は下痢15.6%、関節痛11.4%、頭痛11.4%、尿路感染10.2%であった。"
+    ]
+   ],
+   "points": "・経口薬による先端巨大症コントロールが現実的な選択肢となり、注射負担の軽減とアドヒアランス向上が期待できる。 ・注射SRLで安定した患者を経口へ切り替えても効果が維持されうる点は、治療の個別化に資する。",
+   "limits": "・長期成績は非盲検継続試験に基づき、プラセボ対照ではないため効果の過大評価に注意が必要である。 ・腫瘍サイズ縮小効果や重症例・術後残存例での位置づけは、さらなるデータを要する。 ・日本人を含むアジア人データや長期の心血管・代謝アウトカムは限定的である。",
+   "memo": "・明日からの診療：本邦での使用可否は今後の動向次第だが、経口SRL類縁薬という選択肢を念頭に置く。注射負担が大きい患者の相談材料になる。 ・カンファレンス：「先端巨大症の内科治療における経口薬の役割」をSRL・パシレオチド・ペグビソマントと並べて整理できる。 ・患者説明：飲み薬で先端巨大症の指標を抑えられる可能性が出てきたが、効果や副作用は個人差があり定期的な生化学モニタリングが必要と伝える。",
+   "why": "下垂体領域で経口治療の実用化を示す新規性の高い報告であり、糖尿病・肥満に偏りがちな話題に専門領域の広がりを加える意義があるため選定した。"
+  },
+  {
+   "title": "Olezarsen for Hypertriglyceridemia in Patients at High Cardiovascular Risk",
+   "journal": "N Engl J Med",
+   "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2402309",
+   "basis": "不明",
+   "one": "APOC3を標的とするアンチセンス薬オレザルセンが中等度高TG例でトリグリセリドを約49〜53%低下させた。心血管イベント抑制はアウトカム試験で検証中だが、高TG治療の新機軸である。"
+  },
+  {
+   "title": "Cagrilintide–Semaglutide in Adults with Overweight or Obesity and Type 2 Diabetes（REDEFINE 2）",
+   "journal": "N Engl J Med",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2502082",
+   "basis": "不明",
+   "one": "アミリン作動薬カグリリンチドとセマグルチドの配合（CagriSema）が、2型糖尿病合併肥満でセマグルチド単剤を上回るHbA1c低下と大きな体重減少（およそ14%前後）を示した。"
+  },
+  {
+   "title": "Tirzepatide for Obesity Treatment and Diabetes Prevention（SURMOUNT-1、3年）",
+   "journal": "N Engl J Med",
+   "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2410819",
+   "basis": "不明",
+   "one": "前糖尿病を伴う肥満で3年間の投与により、2型糖尿病発症を相対的に約94%抑制（発症1.3% 対 プラセボ13.3%）し、体重減少（15mgで約22.9%）も持続した。糖尿病一次予防への含意が大きい。"
+  },
+  {
+   "title": "Once-weekly Insulin Efsitora Alfa versus Once-daily Insulin Degludec in Adults with Type 1 Diabetes（QWINT-5）",
+   "journal": "The Lancet",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(24)01804-X/abstract",
+   "basis": "不明",
+   "one": "1型糖尿病で週1回エフシトラはHbA1c低下がデグルデクに非劣性だったが、レベル2/3の重症低血糖がやや多い傾向を示した。1型では有効性と安全性のバランスに注意が必要である。"
+  },
+  {
+   "title": "Once-weekly IcoSema versus Multiple Daily Insulin Injections in Type 2 Diabetes（COMBINE 3）",
+   "journal": "Lancet Diabetes & Endocrinol",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S221385872500052X",
+   "basis": "不明",
+   "one": "週1回のicodec＋セマグルチド配合（IcoSema）が、頻回注射に対しHbA1cで非劣性〜優越を示し注射回数を大幅に削減した。体重面ではGLP-1単剤に劣る点に留意する。"
+  },
+  {
+   "title": "Real-world Evaluation of Teplizumab in Type 1 Diabetes: Progression to Insulin Requirement",
+   "journal": "Diabetes Obes Metab",
+   "url": "https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.70354",
+   "basis": "不明",
+   "one": "抗CD3抗体テプリズマブの実臨床評価で、ステージ3進行の遅延という臨床試験の知見が実装下でも支持された。1型糖尿病の発症遅延治療の実用性を裏づける。"
+  },
+  {
+   "title": "Safety and Efficacy of Obicetrapib in Patients at High Cardiovascular Risk（BROADWAY）",
+   "journal": "N Engl J Med",
+   "url": "https://www.nejm.org/doi/10.1056/NEJMoa2415820",
+   "basis": "不明",
+   "one": "経口CETP阻害薬オビセトラピブが高リスク例でLDL-Cを約30%、Lp(a)を約33%低下させた。既存脂質低下療法への上乗せ経口薬の選択肢となりうる。"
+  }
+ ]
+}

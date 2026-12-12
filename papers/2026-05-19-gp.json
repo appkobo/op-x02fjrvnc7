@@ -1,0 +1,90 @@
+{
+ "field": "gp",
+ "week": "2026-05-19",
+ "items": [
+  {
+   "title": "Multifaceted Strategies for Hypertension Control in Low-Income Patients",
+   "jt": "低所得層の高血圧コントロールを多面的介入で改善",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年4月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "多面的介入で18か月SBPを通常ケアより6.4 mmHg多く低下。",
+   "points": "チーム医療と家庭血圧、プロトコル運用が高血圧コントロールを変える。"
+  },
+  {
+   "title": "The Effect of Fluvoxamine and Metformin for Fatigue in Patients With Long COVID: An Adaptive Randomized Trial",
+   "jt": "フルボキサミンがLong COVIDの疲労を改善",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年3月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "フルボキサミンがLong COVID疲労を有意に改善、メトホルミンは無効。",
+   "points": "Long COVID疲労に対する初期の薬物選択肢としてSSRIを議論する根拠。"
+  },
+  {
+   "title": "Ambient AI Scribes in Clinical Practice: A Randomized Trial",
+   "journal": "NEJM AI・並行三群RCT",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "AIスクライブで記載時間と燃え尽きが有意に改善。",
+   "points": "外来文書作業の負担軽減と医師の働き方改革に直結。"
+  },
+  {
+   "title": "A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being",
+   "journal": "NEJM AI",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "AIスクライブが医療者のwell-being（職業的充足・対人疲労）を改善。",
+   "points": "燃え尽き対策としてのAI導入を後押しする補強エビデンス。"
+  },
+  {
+   "title": "Once-Monthly Maridebart Cafraglutide for the Treatment of Obesity — A Phase 2 Trial",
+   "journal": "NEJM",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "GLP-1作動・GIP拮抗の月1回ペプチドで12〜16%の減量。",
+   "points": "肥満症治療の選択肢が「月1回」へ広がる可能性。第3相と長期安全性に注目。"
+  },
+  {
+   "title": "Multimorbidity and cardiovascular prevention in primary care: Cohort study in New Zealand",
+   "journal": "BJGP",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "多疾患併存があると心血管予防介入の実施率が下がる傾向。",
+   "points": "マルチモビディティ症例で予防医療が後回しになりやすい点を可視化、診療所運営の指標に。"
+  },
+  {
+   "title": "Point-of-care biomarkers or laboratory-based tests to reduce antibiotic prescribing for COPD exacerbations in primary care: a literature review and meta-analysis",
+   "journal": "BJGP",
+   "design": "SR/メタ解析",
+   "basis": "不明",
+   "one": "CRPのPOCTはCOPD増悪時の抗菌薬処方を減らせる可能性。",
+   "points": "抗菌薬適正使用とCOPD増悪管理を両立する具体策。日本のPOCT普及状況での応用検討。"
+  },
+  {
+   "title": "Implementation and effectiveness of a care process to prioritize weight management in primary care: a stepped-wedge cluster-randomized trial (PATHWEIGH)",
+   "journal": "Nature Medicine",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "EHR組込み型の体重管理プロセスが通常ケアより減量を実現。",
+   "points": "システム設計で減量を促す実装研究。プライマリケア改革の参照モデル。"
+  },
+  {
+   "title": "Effects of a 2-Year Primary Care Weight Loss Intervention on Quality of Life in Patients With Obesity",
+   "journal": "Obesity",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "2年間の集中的生活習慣介入で減量するほどQOLも改善。",
+   "points": "減量プログラム継続のモチベーション付けに使えるエビデンス。"
+  },
+  {
+   "title": "Pharmacist Intervention for Safer Prescribing in Patients With Type 2 Diabetes at High Risk: A Randomized Clinical Trial",
+   "journal": "JAMA Network Open",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "薬剤師介入で2型糖尿病ハイリスク群の安全な処方が改善。",
+   "points": "多職種連携による処方安全性向上の具体例。診療所での導入余地。"
+  }
+ ]
+}

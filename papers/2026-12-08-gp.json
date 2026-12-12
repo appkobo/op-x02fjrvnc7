@@ -2,16 +2,105 @@
  "field": "gp",
  "week": "2026-12-08",
  "items": [
-  {"title": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial", "jt": "HPVワクチンは9〜10歳から勧めると完了率が上がる", "journal": "JAMA", "ym": "2026年12月", "design": "RCT", "basis": "不明",
+  {
+   "title": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial",
+   "jt": "HPVワクチンは9〜10歳から勧めると完了率が上がる",
+   "journal": "JAMA",
+   "ym": "2026年12月",
+   "design": "RCT",
+   "basis": "不明",
    "one": "米国31小児科診療所・6.2万人超のクラスターRCTで、HPVワクチンの推奨開始を9〜10歳に前倒しすると13歳までの2回接種完了率が約62%対45%に上昇し、他の定期接種への悪影響はなかった。",
-   "points": "推奨年齢を早めるだけの低コストな診療所レベルの方針変更で接種完了が大きく改善しうる。日本の定期接種（小6〜高1）の勧め方・タイミングを考える材料になるが、制度と対象年齢が異なるため直接の外挿には注意が必要だ。"},
-  {"title": "Risk of oesophagogastric cancer in English primary care patients with a relevant symptom record or symptomatically similar disease diagnosis: a retrospective cohort study", "jt": "胃・食道がんの紹介判断に「似た病名」と喫煙・年齢を加味する", "journal": "British Journal of General Practice", "ym": "2026年11月", "design": "コホート", "basis": "不明",
+   "points": "推奨年齢を早めるだけの低コストな診療所レベルの方針変更で接種完了が大きく改善しうる。日本の定期接種（小6〜高1）の勧め方・タイミングを考える材料になるが、制度と対象年齢が異なるため直接の外挿には注意が必要だ。"
+  },
+  {
+   "title": "Risk of oesophagogastric cancer in English primary care patients with a relevant symptom record or symptomatically similar disease diagnosis: a retrospective cohort study",
+   "jt": "胃・食道がんの紹介判断に「似た病名」と喫煙・年齢を加味する",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年11月",
+   "design": "コホート",
    "url": "https://bjgp.org/content/early/2026/11/30/BJGP.2026.0405",
+   "basis": "不明",
    "one": "英国プライマリケアの2007〜2018年データで、ディスペプシア・嚥下障害などの症状やGERD・胃炎など症状の似た疾患の記録後12か月の胃・食道がんリスクを年齢・性別・喫煙別に推定し、嚥下障害（OR 2.84）、ディスペプシア（OR 2.11）、現喫煙（OR 2.06）がリスクを押し上げ、組み合わせ次第で3%の紹介閾値を超えることを示した。",
-   "points": "「GERD」「胃炎」とラベル付けされた患者でも、喫煙や高齢との組み合わせでがんリスクが紹介閾値を超えうる。既診断ラベルに安心せず、リスク因子を重ねて再評価する診断推論の重要性を裏付ける。"},
-  {"title": "Advance Care Planning for Black and White Older Adults With Serious Illness: The EQUAL ACP Randomized Trial", "jt": "ACPは支援型も自己記入型も完了率に大差なし、ただし人種で効き方が異なる", "journal": "JAMA", "ym": "2026年12月（オンライン2026年10月）", "design": "RCT", "basis": "不明",
+   "points": "「GERD」「胃炎」とラベル付けされた患者でも、喫煙や高齢との組み合わせでがんリスクが紹介閾値を超えうる。既診断ラベルに安心せず、リスク因子を重ねて再評価する診断推論の重要性を裏付ける。"
+  },
+  {
+   "title": "Advance Care Planning for Black and White Older Adults With Serious Illness: The EQUAL ACP Randomized Trial",
+   "jt": "ACPは支援型も自己記入型も完了率に大差なし、ただし人種で効き方が異なる",
+   "journal": "JAMA",
+   "ym": "2026年12月（オンライン2026年10月）",
+   "design": "RCT",
    "url": "https://jamanetwork.com/journals/jama/fullarticle/2854960",
+   "basis": "不明",
    "one": "米南部10診療所（9つがプライマリケア）で重篤疾患をもつ65歳以上の黒人・白人791人を対象に、ファシリテーター支援型ACP（Respecting Choices）と自己記入型（Five Wishes）を比較し、1年以内のACP完了は各人種内で有意差がなかったが、支援型は黒人で相対的に有効な傾向（交互作用あり）を示した。",
-   "points": "ACPは手法を問わず約7割で完了しており、「何かしら始める」ことの価値が示唆される。対象者の背景によって有効な支援形態が異なりうるため、一律の手法ではなく患者に合わせた選択が重要である。"}
+   "points": "ACPは手法を問わず約7割で完了しており、「何かしら始める」ことの価値が示唆される。対象者の背景によって有効な支援形態が異なりうるため、一律の手法ではなく患者に合わせた選択が重要である。"
+  },
+  {
+   "title": "Prescribing cascades, associated patient characteristics, and health-care utilisation in older community-dwelling adults in Ireland: a retrospective, observational cohort study",
+   "journal": "The Lancet Primary Care",
+   "ym": "2026年10月頃",
+   "design": "コホート",
+   "url": "https://www.thelancet.com/journals/lanprc/article/PIIS3050-5143(26)00102-0/fulltext",
+   "basis": "不明",
+   "one": "アイルランド44診療所の65歳以上約12,800人で9種類の処方カスケードを調べ、1年以内に3.2%に発生し、その67%超は初回処方から6か月以内であった。代表例はCa拮抗薬→利尿薬、SSRI/SNRI→睡眠薬、α遮断薬→めまい薬で、カスケードは2年間で約5回のGP受診増加と関連した。",
+   "points": "新規処方後6か月以内の新たな症状は副作用の可能性をまず考える、という処方見直しの基本を数値で裏付ける。多剤併用や併存症の多さとは関連しなかったため、処方数が少ない患者でも注意が必要である。"
+  },
+  {
+   "title": "Long-Term Low-Dose Aspirin Adherence and Cardiovascular Risk in Patients With Coronary Heart Disease",
+   "journal": "JAMA Network Open",
+   "ym": "2026年12月",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "ストックホルムの冠動脈疾患患者44,790人で、低用量アスピリン中止はMACE増加と関連した（aHR 1.46）が、アドヒアランス不良の影響は65歳未満・治療開始3年以内で大きく、80歳以上や8年超では明らかでなかった。",
+   "points": "二次予防のアスピリン中止は依然リスクであり、安易な中止は避けるべきである。一方、超高齢者や長期服用者ではアドヒアランス不良の影響が小さく、出血リスクとの比較で個別化を検討する余地を示唆するが、観察研究であり中止の根拠とはならない。"
+  },
+  {
+   "title": "Prescription Opioid Continuation, Tapering, or Buprenorphine Switching and Pain Intensity Among US Veterans",
+   "journal": "JAMA Network Open",
+   "ym": "2026年12月",
+   "design": "観察研究",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857336",
+   "basis": "不明",
+   "one": "長期オピオイド使用中でリスクの高い退役軍人3,746人のtarget trial emulationで、継続に比べ漸減（−0.24点）とブプレノルフィン切り替え（−0.54点）で12〜18か月後の痛みがわずかに改善し、漸減しても痛みは悪化しなかった。",
+   "points": "「減らすと痛みが悪化する」という懸念に対し、少なくとも悪化しないことを示す。効果は小さく、1年以上かけて現れるため、長期の伴走が必要である。日本ではブプレノルフィン貼付剤等の位置づけが異なり、外挿には注意する。"
+  },
+  {
+   "title": "Long-Term Alcohol Consumption and Mortality: A 28-Year Prospective Cohort Study",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年12月",
+   "design": "コホート",
+   "url": "https://www.acpjournals.org/doi/10.7326/ANNALS-26-01509",
+   "basis": "不明",
+   "one": "スウェーデンの2コホート81,598人を28年間追跡し、飲酒量を3時点で反復測定した。長期の中等量飲酒は少量飲酒より全死亡が低い関連を示した一方、生涯非飲酒者が全死亡・心血管死・がん死で最も低リスクであり、多量飲酒（週200g以上）は肝疾患死亡を大きく増やした。",
+   "points": "「適量飲酒は体に良い」という解釈には使えない。非飲酒者が最も低リスクであったことから、飲まない人に飲酒を勧める根拠はなく、多量飲酒者への介入の重要性を再確認する研究である。"
+  },
+  {
+   "title": "Reducing the Transition From Acute to Chronic Musculoskeletal Pain Among Older Adults (BETTER Randomized Clinical Trial)",
+   "journal": "JAMA Network Open",
+   "ym": "2026年12月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "救急・urgent careを受診した急性筋骨格系疼痛の50歳以上330人の3群RCTで、教育動画、または動画＋看護師の電話フォロー＋プライマリケアからのメッセージは、通常ケアと比べて6か月後の疼痛スコアを統計学的に有意には改善しなかった（差は約−0.55点、事後解析の統合比較のみ有意）。",
+   "points": "急性痛の慢性化予防として低強度の教育・遠隔フォローを加えても効果は小さい。救急受診後のプライマリケア連携の重要性は残るが、より強度の高い介入や対象の絞り込みが必要と考えられる。"
+  },
+  {
+   "title": "Understanding suicide through coroners' narratives: a mixed-methods study of 157 coroners' reports",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年12月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/08/31/BJGP.2026.0207",
+   "basis": "不明",
+   "one": "北イングランドの自殺例157件の検死官記録の混合研究で、約半数（49.7%）が死亡前3か月以内にGPを受診し、そのうちメンタルヘルスの記録があったのは約半数にとどまった。62%に長期の身体疾患、37%に関係破綻、22%に住居不安定があった。",
+   "points": "自殺のハイリスク者の多くはプライマリケアを直前に受診しており、身体疾患や社会的ストレス（離別・住居・仕事）の重なりと、サービス移行期を拾い上げることが予防の機会となる。（注：原題の一部は確認できた範囲で記載）"
+  },
+  {
+   "title": "Life-Course Cumulative Blood Pressure Load and Cardiovascular-Kidney-Metabolic Syndrome in Midlife",
+   "journal": "JAMA Network Open",
+   "ym": "2026年12月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857338",
+   "basis": "不明",
+   "one": "中国・漢中の小児期（6〜18歳）から36年間追跡した1,803人で、小児期からの累積血圧負荷が高いほど中年期の進行CKM症候群（ステージ3〜4）が多く、収縮期血圧負荷の最高三分位でOR 3.75、拡張期で6.79であった。",
+   "points": "血圧は単回値だけでなく長期の累積曝露が中年期の心腎代謝疾患に関わることを示す。若年者・小児期の血圧高値を見逃さず、家族単位で生活習慣介入を行うプライマリケアの役割を裏付けるが、観察研究であり因果は断定できない。"
+  }
  ]
 }

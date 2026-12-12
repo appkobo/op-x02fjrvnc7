@@ -1,0 +1,92 @@
+{
+ "field": "gp",
+ "week": "2026-03-31",
+ "items": [
+  {
+   "title": "Procalcitonin testing combined with NEWS2 evaluation compared with usual care based on NEWS2 for identification of sepsis and antibiotic initiation in the emergency department in England and Wales (PRONTO): a multicentre, randomised, controlled, open-label, phase 3 trial",
+   "jt": "プロカルシトニンガイド下アルゴリズムは敗血症疑い患者の28日死亡率を低下させた：英国20施設のRCT（PRONTO試験）",
+   "journal": "The Lancet Respiratory Medicine",
+   "ym": "2026年3月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "PCT検査の追加は抗菌薬開始を遅らせず、敗血症疑い患者の28日死亡率を17%低減。",
+   "points": "PCTは敗血症の重症度評価と予後改善に寄与する可能性。健康格差の縮小効果も。"
+  },
+  {
+   "title": "Tramadol versus placebo for chronic pain: a systematic review with meta-analysis and trial sequential analysis",
+   "jt": "トラマドールの慢性疼痛への効果は臨床的に意味のある閾値に達せず、有害事象リスクが上回る：系統的レビュー＆メタアナリシス",
+   "journal": "BMJ Evidence-Based Medicine",
+   "ym": "2025年12月（2026年に広く引用）",
+   "design": "SR/メタ解析",
+   "basis": "不明",
+   "one": "トラマドールの鎮痛効果は臨床的に意味のある閾値未満、重篤有害事象リスクは2倍。",
+   "points": "慢性疼痛へのトラマドール処方を見直す根拠。非薬物療法やNSAIDsを優先すべき。"
+  },
+  {
+   "title": "Do Vitreous Floaters Predict Retinal Detachment? Retrospective Cohort Study in Primary Care",
+   "jt": "飛蚊症は網膜剥離を予測する：プライマリケアにおける後ろ向きコホート研究",
+   "journal": "Annals of Family Medicine",
+   "ym": "2026年3月",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "飛蚊症の網膜剥離リスクは6.1%で、光視症のみ（4.7%）より高い。",
+   "points": "飛蚊症を軽視せず、急性・多数なら眼科紹介を。問診がリスク層別化の鍵。"
+  },
+  {
+   "title": "Oral Semaglutide and Heart Failure Outcomes in Persons With Type 2 Diabetes: A Secondary Analysis of the SOUL Randomized Clinical Trial",
+   "journal": "JAMA Internal Medicine",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "経口セマグルチドは、心不全既往のある2型糖尿病患者において心不全関連イベントを22%低減した（HR 0.78）。特にHFpEFでは41%低減（HR 0.59）。",
+   "points": "先行するSOUL試験のMACE低減に加え、心不全アウトカムでも有効性を示した。注射不要のGLP-1RAが心不全合併T2DM患者にも恩恵をもたらす可能性。"
+  },
+  {
+   "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist for Obesity Treatment (ATTAIN-1)",
+   "journal": "New England Journal of Medicine",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "経口小分子GLP-1RA オルフォルグリプロン36mg群は72週で体重11.2%減少（プラセボ2.1%）。食事・水分制限なしで服用可能。",
+   "points": "注射型GLP-1RAの代替として、食事制限のない経口剤が肥満治療に登場する可能性。プライマリケアでの肥満管理の選択肢が大きく広がる。"
+  },
+  {
+   "title": "Antithrombotic Therapy Discontinuation, Bleeding, and Thromboembolic Events in Patients With Cancer During the Last Phase of Life: Insights From Primary Care Records",
+   "journal": "Annals of Family Medicine",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "がん患者2,860名の終末期において、32.5%が抗血栓療法を使用中であった。プライマリケアの記録から、中止の判断、出血・血栓イベントの実態を詳細に記述。",
+   "points": "終末期のがん患者における抗血栓療法の継続・中止の判断は困難である。本研究はプライマリケアの現場から、実臨床でのデータを提供し、共同意思決定の基盤となる。"
+  },
+  {
+   "title": "Decreased levels of confidence and trust when speaking to a health professional on the phone or by video versus in-person appointments",
+   "journal": "British Journal of General Practice",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "対面診療と比較して、電話やビデオ診療では患者の信頼感や安心感が低下することが示された。誰に診てもらっているかの理解が信頼構築に重要。",
+   "points": "遠隔診療の拡大が進む中、対面の価値を再確認するとともに、遠隔診療の質向上（自己紹介、役割の説明など）の必要性を示唆。"
+  },
+  {
+   "title": "Associations of Social and Physical Isolation With Material Deprivation and Inadequate Use of Preventive Care in the United States",
+   "journal": "Annals of Family Medicine",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "米国の成人において、社会的孤立と物理的孤立はいずれも物質的困窮と予防ケアの不十分な利用と関連していた。",
+   "points": "孤立は健康の社会的決定要因として予防医療へのアクセスに影響する。プライマリケアで孤立のスクリーニングを行い、社会的処方につなげる根拠。"
+  },
+  {
+   "title": "Continuity of Primary Care in Community Health Centers",
+   "journal": "Annals of Family Medicine",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "米国のコミュニティヘルスセンターにおけるプライマリケアの継続性を定量的に評価。継続性は施設や患者特性によって大きく異なることが明らかに。",
+   "points": "先週のBJGP系統的レビューに続き、ケアの継続性の実態を異なる医療制度で検証。アクセスの公平性と継続性の両立が課題。"
+  },
+  {
+   "title": "Optimal medical management in primary care for individuals with chronic breathlessness (OptiMed)",
+   "journal": "BJGP Open",
+   "design": "その他",
+   "basis": "不明",
+   "one": "慢性呼吸困難の原因疾患９つに対する、プライマリケア向けのエビデンスに基づく管理チェックリストを多職種ワークショップで開発。安全ネット項目も含む。",
+   "points": "慢性呼吸困難は複数の疾患が関与する複雑な症状であり、プライマリケアでの管理は標準化されていない。実用的なチェックリストは臨床の質向上に貢献しうる。"
+  }
+ ]
+}

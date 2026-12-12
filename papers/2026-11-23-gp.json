@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-11-23",
+ "items": [
+  {
+   "title": "OPTIMAL-DIABETES: Intensive vs Standard Blood Pressure Lowering in Type 2 Diabetes (Santo K et al., N Engl J Med 2026)",
+   "jt": "2型糖尿病の降圧目標<120は心血管イベントを有意に減らさず、腎イベントは増加",
+   "journal": "The New England Journal of Medicine",
+   "ym": "2026年11月",
+   "design": "RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612922",
+   "basis": "不明",
+   "one": "ブラジル33施設・2型糖尿病高リスク高血圧9,476名で収縮期血圧<120 vs <140 mmHgを比較。到達SBP 121.8 vs 135.4 mmHgだったが主要心血管複合アウトカムはHR 0.90（95%CI 0.77-1.06）で有意差なし、腎複合アウトカムは5.7% vs 3.7%と強化群で多かった。",
+   "points": "BPROAD（陽性）とACCORD BP（陰性）の議論に新たな中立的RCTが加わった。統合解析ではHR 0.84と利益が示唆されるが、腎機能悪化の増加を踏まえると、糖尿病患者全員に<120を一律適用するのではなく、eGFR・フレイル・起立性低血圧を見ながら<130前後を基本に個別化する方針が妥当である。"
+  },
+  {
+   "title": "Steatotic Liver Disease Risk Scores to Predict Cirrhosis and Hepatocellular Carcinoma",
+   "jt": "脂肪性肝疾患の肝硬変予測はSAFE・FIB-4が有用、HCC予測は不十分",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年11月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2854075",
+   "basis": "不明",
+   "one": "米VAの画像で確認された脂肪性肝疾患853,131名（追跡中央値8.5年）で9つのリスクスコアを比較。10年肝硬変予測ではFIB-4・APRI・SAFEが優れ、特にSAFEの臨床的有用性が高かったが、HCCについてはスクリーニング対象を選べるスコアはなかった。",
+   "points": "プライマリケアでのMASLD/SLDのトリアージにFIB-4（および利用可能ならSAFE）を用いる現行の流れを大規模データで裏付けた。一方、非肝硬変からのHCCを拾う手段は未確立であり、スコアでHCCリスクを過度に安心・不安視しないことが重要である。"
+  },
+  {
+   "title": "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)",
+   "jt": "Lp(a)を78%下げても心血管イベントは減らず（Lp(a)HORIZON）",
+   "journal": "The New England Journal of Medicine",
+   "ym": "2026年11月",
+   "design": "RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610159",
+   "basis": "不明",
+   "one": "Lp(a)≥70 mg/dLの心血管疾患既往8,323名でアンチセンス薬pelacarsen月1回皮下注 vs プラセボを比較。Lp(a)は平均78%低下したが、MACEまでの時間に差はなく、Lp(a)≥90 mg/dLのサブグループでも中立的だった。",
+   "points": "「Lp(a)を下げればイベントが減る」という仮説が初の大規模アウトカム試験で支持されなかった。Lp(a)はリスク層別化マーカーとしての価値は残るが、現時点では測定結果に基づく治療は従来リスク因子（LDL-C・血圧・喫煙等）の徹底であることを再確認させる。"
+  },
+  {
+   "title": "Orforglipron for Obstructive Sleep Apnea: Results From 2 Randomized Clinical Trials (ATTAIN-OSA)",
+   "journal": "JAMA",
+   "ym": "2026年11月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2856406",
+   "basis": "不明",
+   "one": "BMI≥27の中等症〜重症OSA患者を対象とした2つの第3相RCT（PAP非使用363名、PAP使用349名）で、経口GLP-1受容体作動薬orforglipronは52週時のAHIをプラセボより約12〜13回/時多く減少させた。消化器系有害事象は約7割と多かった。",
+   "points": "肥満合併OSAに対し、経口薬での体重減少がAHI改善につながることを示した。ただしAHIは平均50回/時台から約17回/時の減少にとどまり、多くは中等症以上が残るためPAPの代替ではなく併用・補完と位置づけるべきである。"
+  },
+  {
+   "title": "Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease",
+   "journal": "The New England Journal of Medicine",
+   "ym": "2026年11月",
+   "design": "RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612126",
+   "basis": "不明",
+   "one": "ASCVD・CKD・hsCRP≥2 mg/Lの6,376名（ZEUS試験）でIL-6阻害薬ziltivekimab月1回皮下注 vs プラセボ。hsCRPは大きく低下したが3点MACEは17.6% vs 17.7%（HR 0.99）で差がなく、重篤感染症・蜂窩織炎・VTE・血小板減少が増えた。",
+   "points": "「炎症を下げれば心血管イベントが減る」というCANTOS以来の仮説が、高リスクCKD集団では支持されなかった。hsCRPを治療標的とする考えには慎重であるべきで、CKD合併ASCVDでは従来の確立した治療の最適化が引き続き中心となる。"
+  },
+  {
+   "title": "Recording of Pharmacy First consultations in general practice records in England: an observational study of the service's first year using OpenSAFELY",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年11月",
+   "design": "コホート",
+   "url": "https://bjgp.org/content/early/2026/11/16/BJGP.2025.0678",
+   "basis": "不明",
+   "one": "英国の薬局で7疾患を診療するPharmacy First初年度に、GP記録へ取り込まれた402,165件を解析。咽頭炎・単純性膀胱炎が多く、疾患・処方がコード化されていたのは2025年1月時点で36.2%にとどまり、記録件数も全国償還データより大幅に少なかった。",
+   "points": "タスクシフト（薬局での軽症疾患対応）を進めても、情報がかかりつけ医の記録に戻らなければ継続性・安全性（反復UTI、抗菌薬使用歴の把握）が損なわれる。日本でも薬局・オンライン診療との情報連携設計の重要性を示す。"
+  },
+  {
+   "title": "Use of and Revenue From the G2211 Longitudinal Care Code Among Primary Care Clinicians and Practices",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年11月",
+   "design": "横断/質的",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2856162",
+   "basis": "不明",
+   "one": "米Medicareが継続的・包括的ケアを評価するために導入した加算コードG2211（約16ドル）について、プライマリケア医・診療所での利用状況、既存の医師患者関係との対応、収益への寄与を検討したリサーチレター（横断研究）。",
+   "points": "「継続性」を診療報酬で評価する試みの実効性を検証する研究であり、先行のJAMA論文では専門医が支払い総額の多くを得ていたことも示されている。加算単価が小さく、報酬設計だけでプライマリケアを支えるのは難しいという制度論の議論材料になる（詳細な数値は本文で要確認）。"
+  },
+  {
+   "title": "Difficulties with early prostate cancer diagnosis: a multi-perspective mixed-methods study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年11月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/10/29/BJGP.2025.0614",
+   "basis": "不明",
+   "one": "ウェールズで患者210名・GP65名・泌尿器科医69名の質問票と、患者・GP・専門医計53名の面接で前立腺がん診断経路を解析。症状認識の遅れ、受診障壁、繰り返し受診、検査待ち、GPの不確実性、泌尿器科の資源不足が早期診断を妨げていた。",
+   "points": "前立腺がんの診断遅延は単一の要因ではなく、患者・GP・二次医療の各段階に分散していることを示す。排尿症状での反復受診を「再評価のトリガー」とし、PSA検査の意思決定共有を構造化することが総合診療医の役割となる。"
+  },
+  {
+   "title": "GP roles in emergency ambulance services in the UK: a qualitative realist study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年11月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/11/02/BJGP.2026.0105",
+   "basis": "不明",
+   "one": "英国の救急車サービスに配置されたGPの役割を専門職27名へのリアリスト面接で検討。GPは主にアルゴリズム型トリアージ後の高度な遠隔評価を担い、組織的リスクを個別化することで「より踏み込んだ」非搬送判断を可能にし、救急車資源を守っていた。",
+   "points": "総合診療医の強みである「不確実性下での個別化したリスク判断」が救急システムの効率化に寄与しうることを示す。日本の#7119や救急相談、在宅医療との連携設計にも示唆がある一方、安全性アウトカムの定量評価は今後の課題である。"
+  },
+  {
+   "title": "Exploring patient satisfaction, care experience, and access to primary care services — who are we listening to? a systematic scoping review of surveys",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年11月",
+   "design": "SR/メタ解析",
+   "url": "https://bjgp.org/content/early/2026/11/16/BJGP.2025.0525",
+   "basis": "不明",
+   "one": "プライマリケアの患者満足度・受療体験・アクセスを測る調査票をスコーピングレビュー（69論文・46の検証済み調査票）。医療弱者向けに適応された調査は約30%にとどまり、デジタル診療に関する項目はほとんどなかった。",
+   "points": "患者経験調査が「声を上げやすい層」に偏りやすく、デジタル化の影響を測れていないことを示す。診療所の質改善で患者アンケートを用いる際、高齢者・外国人・低リテラシー層への配慮やオンライン受診の項目追加を検討すべきである。"
+  }
+ ]
+}

@@ -296,3 +296,9 @@ details.hdl .ctg{padding:6px 2px}
 .ppd dl{margin:0}.ppd dt{margin-top:8px;font-size:12.5px;color:var(--mut)}.ppd dd{margin:2px 0 0;font-size:14px;line-height:1.7}
 .ppl{display:flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;margin-top:12px}
 .ppl svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+
+.ppq{display:block;width:100%;box-sizing:border-box;margin:6px 0 2px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--tx);font-size:16px}
+.ppw{display:flex;width:calc(100% - 8px);align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:6px 4px;background:none;border:0;border-bottom:1px solid var(--line);text-align:left}
+.ppw span{font-weight:400;letter-spacing:0;white-space:nowrap}
+.ppw[aria-expanded="true"]{border-bottom-color:transparent}
+.pph b.en{font-size:14.5px;font-weight:600;overflow-wrap:anywhere}

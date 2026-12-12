@@ -1,0 +1,90 @@
+{
+ "field": "gp",
+ "week": "2026-06-02",
+ "items": [
+  {
+   "title": "Association between gabapentinoid treatment, concurrent use with opioid or benzodiazepine and the risk of drug poisoning: A self-controlled case series study",
+   "jt": "ガバペンチノイドへのオピオイド・ベンゾ併用は薬物中毒リスクを高める",
+   "journal": "PLOS Medicine",
+   "ym": "2026年4月",
+   "design": "観察研究",
+   "basis": "不明",
+   "one": "ベンゾ併用で中毒リスク約2倍、併用開始4週以内が最も高リスク。",
+   "points": "併用導入直後を高リスク期とみなし最小処方・短期フォローを。"
+  },
+  {
+   "title": "Effectiveness of hypnotherapy for paediatric abdominal pain in primary care: a randomised controlled trial",
+   "jt": "小児の機能性腹痛に在宅ガイド付き催眠療法が早期の症状緩和をもたらす",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年5月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "在宅催眠療法で小児機能性腹痛の症状緩和が早まる（12か月で差は消失）。",
+   "points": "薬に頼らない在宅・低コストの選択肢として提示可能。"
+  },
+  {
+   "title": "From tool to teammate: clinician-AI collaborative diagnosis",
+   "journal": "npj Digital Medicine・RCT",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "AI協働で診断精度向上（85%・82%）。AIは医師に同調しやすい。",
+   "points": "AIの組み込み方が成果を左右。独立推論を引き出す設計が重要。"
+  },
+  {
+   "title": "Continuity of home-based primary care and emergency/hospital use",
+   "journal": "Annals of Family Medicine",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "在宅プライマリケアで担当GPの継続性が75%以上だと救急受診39%減・入院35%減。",
+   "points": "在宅医療における「顔の見える継続性」が救急・入院抑制につながることを示す。"
+  },
+  {
+   "title": "Effectiveness of remote monitoring for patients with high cardiovascular risk: a 12-month matched cohort study in primary care",
+   "journal": "European Heart Journal - Digital Health",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "遠隔モニタリング（血圧・体重・活動量）で家庭血圧・体重が改善し受診頻度は低下。",
+   "points": "デジタル機器を用いたCVDリスク管理の実装可能性。診察室血圧の変化は小さく解釈に注意。"
+  },
+  {
+   "title": "Gabapentinoids and unexplained death in general practice: case series and feasibility study",
+   "journal": "European Journal of General Practice",
+   "design": "その他",
+   "basis": "不明",
+   "one": "ガバペンチノイド服用者の原因不明死の検討。安全性シグナルの探索。",
+   "points": "ガバペンチノイド処方の安全性監視の必要性を補強（探索的）。"
+  },
+  {
+   "title": "Prayer for Pain and Anxiety in a Primary Care Setting: A Randomized Controlled Trial",
+   "journal": "Annals of Family Medicine",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "祈りの介入が音楽聴取より痛みと不安の軽減で優れたと報告。",
+   "points": "非薬物的・補完的ケアの可能性を示すが、盲検化困難など解釈は慎重に。"
+  },
+  {
+   "title": "Factors influencing UK medical students' choice of general practice: a systematic review",
+   "journal": "British Journal of General Practice",
+   "design": "SR/メタ解析",
+   "basis": "不明",
+   "one": "医学生が総合診療を選ぶ要因（実習体験・ロールモデル等）を整理。",
+   "points": "総合診療医の人材確保・教育設計に資する health systems 視点。"
+  },
+  {
+   "title": "Recognising the signs of ketamine uropathy in general practice for young people",
+   "journal": "British Journal of General Practice",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "若年者のケタミン乱用に伴う膀胱障害（ケタミン尿路症）の早期認識を促す。",
+   "points": "見逃されやすい薬物関連の泌尿器症状への気づきを高める。"
+  },
+  {
+   "title": "Fall-Related Emergency Department Visits Among Adults With and Without Intellectual and Developmental Disabilities or Cerebral Palsy",
+   "journal": "Annals of Family Medicine",
+   "design": "その他",
+   "basis": "不明",
+   "one": "知的・発達障害や脳性麻痺のある成人で転倒関連の救急受診が多い。",
+   "points": "脆弱な集団への転倒予防・健康格差の視点を提供。"
+  }
+ ]
+}

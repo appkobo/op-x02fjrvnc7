@@ -1,0 +1,114 @@
+{
+ "field": "gp",
+ "week": "2026-11-02",
+ "items": [
+  {
+   "title": "Discontinuation of statins for primary prevention of atherosclerotic cardiovascular disease in adults aged 75 years or older (SAGA/SITE): a multicentre, open-label, pragmatic, non-inferiority randomised trial",
+   "jt": "75歳以上の一次予防スタチンは中止できるか",
+   "journal": "The Lancet Healthy Longevity",
+   "ym": "2026年8月",
+   "design": "RCT",
+   "url": "https://www.thelancet.com/journals/lanhl/article/PIIS2666-7568(26)00068-1/fulltext",
+   "basis": "不明",
+   "one": "75歳以上（平均約80歳）の一次予防スタチンを中止しても、3年間の全死亡・主要心血管イベント・QOLに有意差はなかった（非劣性の枠組み）。中止群ではLDLが約50%上昇した。",
+   "points": "高齢者の一次予防スタチンは、状態の安定した例で中止を検討する選択肢になりうる。ただし対象は比較的健康な集団で、全例に中止を勧める結論ではない。"
+  },
+  {
+   "title": "Continuous Glucose Monitoring in Non–Insulin-Treated Type 2 Diabetes",
+   "jt": "非インスリン2型糖尿病でもCGMでHbA1cが下がる",
+   "journal": "The New England Journal of Medicine",
+   "ym": "2026年10月",
+   "design": "RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608571",
+   "basis": "不明",
+   "one": "プライマリケア施設の非インスリン治療2型糖尿病（HbA1c 7.5%以上）で、26週時のHbA1cはリアルタイムCGM群で約1.6ポイント低下し、通常ケア群より約0.9ポイント大きく低下した（スポンサー報告値）。",
+   "points": "血糖コントロール不良の非インスリン例にもCGMの適応を広げる根拠になりうる。ただしメーカー資金の非盲検試験で、費用対効果・長期の臨床転帰は未確認である。"
+  },
+  {
+   "title": "Intensive vs Standard Blood Pressure Lowering in People With and Without Chronic Kidney Disease: A Systematic Review and Meta-Analysis",
+   "jt": "強化降圧の心血管益はCKDでも同様",
+   "journal": "JAMA Cardiology",
+   "ym": "2026年10月",
+   "design": "SR/メタ解析",
+   "url": "https://doi.org/10.1001/jamacardio.2026.4445",
+   "basis": "不明",
+   "one": "27試験・88,830人のメタ解析で、収縮期血圧10 mmHg低下あたりの主要心血管イベントはRR 0.85（0.81–0.89）で、CKDの有無による不均一性はなかった。絶対リスク減少はCKD群4.3、非CKD群2.7件/1,000人年。腎不全は増えず（RR 0.97）、eGFRの持続30%以上低下はRR 1.42と増えた。",
+   "points": "著者らはCKDの有無にかかわらず強化降圧を推奨し、CKDではベースラインリスクが高いため絶対リスク減少は少なくとも同等と述べる。ただしeGFR低下の増加があり、腎機能の慷重なモニタリングが前提である。"
+  },
+  {
+   "title": "American Society of Hematology (ASH) 2026 guidelines for diagnosis of iron deficiency",
+   "jt": "鉄欠乏診断のフェリチン閾値が引き上げに",
+   "journal": "Blood Advances",
+   "ym": "2026年8月",
+   "design": "ガイドライン",
+   "basis": "不明",
+   "one": "ASHの新ガイドラインは、成人の鉄欠乏診断のフェリチン閾値を従来の15以下から30 ng/mL以下に引き上げ（症状やリスクがあれば50まで）、炎症合併の貧血ではフェリチン100未満またはTSAT 20%未満を考慮するとした。",
+   "points": "外来での鉄欠乏の見逃しを減らしうるが、エビデンスの確実性は低〜非常に低く、過剰診断・過剰治療への注意が必要である。"
+  },
+  {
+   "title": "Implications of the 2026 Dyslipidemia Guideline for Primary Prevention Statin Therapy",
+   "jt": "新脂質ガイドラインでスタチン適応が約2,150万人増",
+   "journal": "JAMA",
+   "ym": "2026年7月",
+   "design": "横断/質的",
+   "url": "https://jamanetwork.com/journals/jama/article-abstract/2851792",
+   "basis": "不明",
+   "one": "NHANES 2017〜2023の横断解析で、2026年脂質ガイドラインでは米国成人の56.6%（約8,750万人）が一次予防のスタチン適格となり、2018年版より約2,150万人（13.9%）が新たに適格になる。",
+   "points": "新規適格者の推定10年ASCVDリスクは平均3.1%と低く、適応拡大が実臨床で益をもたらすかは共有意思決定が前提である。"
+  },
+  {
+   "title": "Real-World Effectiveness of AI-Enabled Clinical Decision Support in Primary Care: Systematic Review",
+   "jt": "プライマリケアのAI診療支援は実世界でどこまで効くか",
+   "journal": "Journal of Medical Internet Research",
+   "ym": "2026年10月",
+   "design": "SR/メタ解析",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42849036/",
+   "basis": "不明",
+   "one": "プライマリケアの実世界評価24研究（学習型AIを含むのは10研究）の系統的レビューで、一部の検出は増えた（統合OR 1.32）が、患者にとって重要な転帰の持続的改善は示されていない。",
+   "points": "AI診療支援は過程指標の改善にとどまり、転帰への効果は未証明である。導入は転帰評価とセットで考えるべきである。（PubMedに同題の記録あり。数値・誌名は集約サイト由来で、本文未確認）"
+  },
+  {
+   "title": "Early Detection of Cognitive Impairment in Primary Care—Evidence in Support of a Screening Policy",
+   "jt": "認知機能スクリーニングは害が小さいとする論説",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年4月",
+   "design": "その他",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2848027",
+   "basis": "不明",
+   "one": "無症状高齢者の認知機能スクリーニングを巡る論説で、IU CHOICE試験とCOADS試験の結果から、スクリーニングは抑うつ・不安・QOLや家族介護者に有意な害を示さず、低害の介入だと論じる。",
+   "points": "USPSTFはエビデンス不十分としてきたが、害の懸念が小さいという議論の材料になる。ただし論説であり、転帰改善の根拠ではない。"
+  },
+  {
+   "title": "Phenobarbital vs Diazepam for Alcohol Withdrawal Syndrome",
+   "jt": "アルコール離脱の初期治療、フェノバルビタールとジアゼパム",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年10月",
+   "design": "観察研究",
+   "basis": "不明",
+   "one": "米国754病院・24,643人の入院例の観察的比較で、フェノバルビタール開始はジアゼパム開始と比べて在院日数・侵襲的人工呼吸に差が検出されなかった。",
+   "points": "長時間作用型どうしの比較で参考になるが、観察研究のため同等性は示せない。入院診療の選択肢として位置づける。"
+  },
+  {
+   "title": "Fighting to be heard: a thematic analysis of parent perspectives on safety in UK general practice",
+   "jt": "親の声から見る小児診療の安全性",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年11月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/76/772",
+   "basis": "不明",
+   "one": "英国の一般診療における安全性を、親の視点から主題分析した質的研究（BJGP 2026年11月号、抄録未確認）。タイトルから、親が懸念を聞き入れてもらうための苦労が主題と考えられる。",
+   "points": "小児の診断の見落としや安全性の議論で、親の訴えをどう受け止めるかを考える材料になる。詳細は本文で確認が必要である。"
+  },
+  {
+   "title": "Experience and impacts of violence and abuse by patients and the public towards general practice staff: a qualitative study",
+   "jt": "診療所スタッフへの暴力・ハラスメントの実態",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年11月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/76/772/e905.short?rss=1",
+   "basis": "不明",
+   "one": "患者や一般市民による一般診療スタッフへの暴力・虐待の経験と影響を探った質的研究（BJGP 2026年11月号、抄録未確認）。",
+   "points": "診療所の安全管理と人材定着に関わる課題で、院内の対応方針や研修を見直す材料になる。詳細は本文で確認が必要である。"
+  }
+ ]
+}

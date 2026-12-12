@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-11-10",
+ "items": [
+  {
+   "title": "Drug Burden Index Stewardship to Deprescribe Anticholinergic or Sedative Drugs in Older Inpatients: A Stepped-Wedge Cluster Randomized Clinical Trial",
+   "jt": "DBI stewardshipで退院時の減薬は約5pt増、持続せず",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年11月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2856158",
+   "basis": "不明",
+   "one": "高齢入院患者4,827名のstepped-wedge cluster RCT。薬剤師主導の抗コリン・鎮静薬の減薬介入で、退院時に1剤以上減薬された割合は38.1%から41.4%へ上昇（調整差5.3ポイント、95%CI 0.1〜10.6）。効果は介入終了後に持続しなかった。",
+   "points": "抗コリン・鎮静薬の減薬は情報提供だけでは進みにくく薬剤師の介入が要るが、効果は小さく持続性もない。退院サマリーへの減薬提案の記載増（23.4% vs 14.6%）は、外来での継続的な見直しにつながる実践的成果である。"
+  },
+  {
+   "title": "Implementation of Single-Pill Combination Therapy Through Team-Based Care for Hypertension Control in Resource-Constrained Settings: A Cluster Randomized Clinical Trial",
+   "jt": "配合剤×チーム医療で収縮期血圧が約10mmHg追加低下",
+   "journal": "JAMA",
+   "ym": "2026年11月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2856399",
+   "basis": "不明",
+   "one": "コロンビア・ジャマイカのプライマリケア40施設のcluster RCT（1,706名）。配合剤を軸にしたチーム医療で、18か月後の収縮期血圧は通常診療より10.1mmHg大きく低下し（95%CI −13.3〜−6.9）、血圧コントロール率は69.5% vs 29.2%だった。",
+   "points": "配合剤・家庭血圧・コーチング・監査とフィードバックを束ねた多面的介入であり、効果は配合剤単独ではなく診療体制の改善を含む。プライマリケアでの高血圧管理を体制ごと見直す根拠となる。"
+  },
+  {
+   "title": "Reducing Low-Value Care Through the Smarter Care Virginia Initiative",
+   "jt": "低価値医療を約1pt減らす、ただし効果は限定的",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年11月",
+   "design": "観察研究",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2856159",
+   "basis": "不明",
+   "one": "バージニア州6医療システム（約450万人）の差の差分析（quality improvement study）。ピアコンパリゾンと教育の介入で低価値サービス受療率は10.5%→8.5%となり、対照との調整差は−1.1ポイント（95%CI −2.1〜−0.1）、相対10.4%減だった。",
+   "points": "低価値医療の削減は教育と見える化だけでは効果が限定的で、支払制度改革や説明責任の仕組みが必要になる可能性を示す。有害事象や医療費への有意な影響はなかった。"
+  },
+  {
+   "title": "Equity and impact of social prescribing in type 2 diabetes prevention: cross-sectional and cohort study using national primary care data",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年10月",
+   "design": "コホート",
+   "url": "https://bjgp.org/content/early/2026/10/16/BJGP.2025.0748",
+   "basis": "不明",
+   "one": "英国の高リスク成人232万人の観察研究。社会的処方の紹介は9.5倍に増え、貧困地域・うつ不安・多疾患で紹介されやすかった。T2D発症のaHRは2019年1.67から2023年0.84へ変化し、3年以上でaHR 0.88と関連は一定しなかった。",
+   "points": "社会的処方が公平に届いているかを示しつつ、T2D予防効果は因果とは言えない。紹介の偏りと時期による結果の変動から、効果の解釈は慎重に行う必要がある。"
+  },
+  {
+   "title": "Non-antibiotic interventions to prevent recurrent urinary tract infections in women: overview of systematic reviews of randomised controlled trials",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年10月",
+   "design": "SR/メタ解析",
+   "url": "https://bjgp.org/content/early/2026/10/16/BJGP.2026.0055",
+   "basis": "不明",
+   "one": "再発性UTIの非抗菌薬予防に関するRCTのSR27本を対象としたoverview。クランベリー、メテナミン、閉経後女性の腟エストロゲンは支持され、プロバイオティクスやD-マンノースなどは根拠不足。中等度〜高品質（AMSTAR 2）のレビューは7本のみ。",
+   "points": "再発性UTIの予防で非抗菌薬の選択肢を整理でき、外来での抗菌薬使用を減らす議論に使える。レビューの質が低いものが多く、効果の過大評価には注意が必要である。"
+  },
+  {
+   "title": "Nonreceipt of Newborn Vitamin K and Risk of Bleeding",
+   "journal": "JAMA",
+   "ym": "2026年11月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2856300",
+   "basis": "不明",
+   "one": "米国の新生児524万人の後ろ向きコホート。ビタミンK非投与は3.1%（2017年）から6.8%（2025年）に増加し、6か月までの出血は288.0 vs 185.9/1万（調整RR 1.47）、頭蓋内出血は33.0 vs 13.2/1万だった。",
+   "points": "新生児へのビタミンK予防投与を拒否する保護者への説明に使える大規模データである。調整後NNHは114で、拒否の背景にある不安への丁寧な対話が求められる。"
+  },
+  {
+   "title": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND",
+   "journal": "JAMA",
+   "ym": "2026年11月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2856396",
+   "basis": "不明",
+   "one": "ISCHEMIA試験の長期フォローアップ（5,179名、中央値9年）。11年全死亡は侵襲的戦略25.8% vs 保存的戦略26.9%（調整HR 0.97、95%CI 0.86〜1.09）で有意差なし。心血管死は15.8% vs 17.1%（HR 0.88、0.75〜1.02）。",
+   "points": "安定冠動脈疾患で中等度以上の虚血があっても、初期の侵襲的戦略が長期生存を明確に改善するとは言えず、薬物療法を軸にした共有意思決定を支持する。左主幹部病変や低心機能は除外されている。"
+  },
+  {
+   "title": "Surveillance Mammography and Second Primary Breast Cancer Diagnosis Among Older Women With a History of Breast Cancer",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年11月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2855517",
+   "basis": "不明",
+   "one": "SEER-Medicareの高齢乳がん既往女性9,888名のコホート。診断5年超の監視マンモグラフィ継続は、進行した第二原発乳がんの累積発生率1.65% vs 2.15%で差は有意でなかった（HR 0.76、95%CI 0.46〜1.26）。",
+   "points": "高齢の乳がん既往者で5年以降の監視マンモグラフィを漫然と続ける根拠は乏しい可能性があり、余命や意向を踏まえた中止の相談に使える。観察研究であり、因果は断定できない。"
+  },
+  {
+   "title": "Treat-to-target urate-lowering therapy for gout (Moses A et al., Lancet Rheumatol 2026)",
+   "journal": "The Lancet Rheumatology",
+   "ym": "2026年",
+   "design": "その他",
+   "url": "https://www.thelancet.com/journals/lanrhe/article/PIIS2665-9913(26)00034-2/abstract",
+   "basis": "不明",
+   "one": "Healioの二次報道によると、尿酸値6mg/dL未満を目標にしたアロプリノール治療は24か月で痛風発作を減らし、NNTは約7（2年治療）。正式なタイトル・デザイン・数値は未確認で、原文での確認が必要である。",
+   "points": "プライマリケアでの痛風管理で、発作時の対症療法のみでなく治療目標（尿酸値6mg/dL未満）を設定する根拠となりうる。導入初期は発作が続くことがあり、患者への事前説明が要る。"
+  },
+  {
+   "title": "Short vs longer antibiotic duration for community-acquired pneumonia in patients clinically stable by day 3 (Doumat G et al., Ann Intern Med 2026)",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年",
+   "design": "その他",
+   "url": "https://www.acpjournals.org/doi/10.7326/ANNALS-25-03538",
+   "basis": "不明",
+   "one": "Healioの二次報道によると、3日目に臨床的に安定した市中肺炎で3〜4日の抗菌薬は5〜7日以上と比べ、30日死亡、再入院、C. difficile感染が同程度だった。正式なタイトルと数値は未確認で、原文での確認が必要である。",
+   "points": "安定した市中肺炎で抗菌薬を短縮できる可能性を示すが、デザインと数値が未確認のため実践への反映は原文確認後とする。"
+  }
+ ]
+}

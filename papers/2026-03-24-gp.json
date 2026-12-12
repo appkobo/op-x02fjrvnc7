@@ -1,0 +1,92 @@
+{
+ "field": "gp",
+ "week": "2026-03-24",
+ "items": [
+  {
+   "title": "Bleeding Risk with Apixaban vs. Rivaroxaban in Acute Venous Thromboembolism",
+   "jt": "アピキサバンはリバーロキサバンより出血リスクが低い：VTEに対するDOACの初の直接比較RCT（COBRRA試験）",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年3月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "VTEに対してアピキサバンはリバーロキサバンより出血リスクが54%低い。",
+   "points": "DOACの選択に初のRCTエビデンス。出血リスク重視ならアピキサバン。"
+  },
+  {
+   "title": "Evolocumab in Patients without a Previous Myocardial Infarction or Stroke",
+   "jt": "PCSK9阻害薬は心筋梗塞・脳卒中の一次予防にも有効：VESALIUS-CV試験",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年1月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "エボロクマブが一次予防で心血管イベントを25%低減。",
+   "points": "スタチン不十分な高リスク患者への積極的脂質管理の根拠が強化。"
+  },
+  {
+   "title": "The Prevalence and Characteristics of Difficult Patient Encounters: A Systematic Review and Meta-analysis",
+   "jt": "「困難な患者」は外来患者の17%：系統的レビュー＆メタアナリシス",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年1月",
+   "design": "SR/メタ解析",
+   "basis": "不明",
+   "one": "外来患者の17%が「困難」。背景にうつ病、不安、慢性疼痛。",
+   "points": "困難さを患者の未対処ニーズのシグナルとして捉え直す視点。"
+  },
+  {
+   "title": "Reduction of Antihypertensive Treatment in Nursing Home Residents (RETREAT-FRAIL)",
+   "journal": "New England Journal of Medicine",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "フレイルを有する施設入所高齢者（収縮期血圧130mmHg未満）において、降圧薬の段階的減量は、通常ケアと比較して4年間の全死亡率を低下させなかった。",
+   "points": "フレイル高齢者の降圧薬減量は安全かもしれないが、明確な死亡率改善は示されず。「減らすことの害はない」が「減らすことの利益も不明」という結果は、個別化の議論を促す。"
+  },
+  {
+   "title": "Polymyalgia Rheumatica (Clinical Practice Review)",
+   "journal": "New England Journal of Medicine",
+   "design": "その他",
+   "basis": "不明",
+   "one": "リウマチ性多発筋痛症の診断・治療を包括的にレビュー。ステロイド初期量12.5-25mg、12ヶ月以内の漸減を推奨し、再燃時にはIL-6受容体阻害薬やメトトレキサートの使用を検討する。",
+   "points": "プライマリケアで頻繁に遭遇する疾患のup-to-date。ステロイド節約戦略に注目。"
+  },
+  {
+   "title": "EHR-Integrated Social Risk Alerts and Blood Pressure Control: A Cluster-Randomized Trial",
+   "journal": "Annals of Family Medicine",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "電子カルテに社会的リスク（食料不安、住居不安等）のアラートを統合したクリニックでは、対照群と比較して血圧コントロールの改善率が9%上昇した。",
+   "points": "社会的決定要因を臨床ワークフローに組み込むことで、慢性疾患管理が改善しうることを示す実践的なエビデンス。"
+  },
+  {
+   "title": "Incentivizing Deprescribing for Health Care Quality Not Quantity",
+   "journal": "Annals of Internal Medicine",
+   "design": "その他",
+   "basis": "不明",
+   "one": "減薬を医療の質の指標として位置づけ、金銭的インセンティブを含むシステムレベルの支援が必要であると主張。低価値ケアの削減と薬剤関連有害事象の減少を目指す。",
+   "points": "減薬を「やるべきだが誰もやらない」状態から脱却するため、制度的な後押しが不可欠であることを提言。"
+  },
+  {
+   "title": "Underlying disease risk among patients with fatigue: a population-based cohort study in primary care",
+   "journal": "British Journal of General Practice",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "英国プライマリケアで倦怠感を主訴に受診した約30万人を解析し、127〜151の疾患が非倦怠感群より高頻度であった。うつ病、呼吸器感染症、甲状腺疾患が上位。",
+   "points": "倦怠感という漠然とした主訴に対する疾患の優先順位づけに役立つデータ。年齢によりがんリスクの集中度が異なる点は検査戦略の個別化に有用。"
+  },
+  {
+   "title": "Healthcare use before lung cancer diagnosis: emergency versus GP referral routes",
+   "journal": "British Journal of General Practice",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "肺がん患者の33%が救急経由で診断されており、そのほぼ全員が前年にプライマリケアを受診していた。紹介経路の患者は咳の受診や胸部X線の実施率が高かった。",
+   "points": "救急経由の肺がん診断を減らすには、プライマリケアでの閾値を下げた早期検査が重要。「1年以内に受診歴がある」点は見逃しの可能性を示唆。"
+  },
+  {
+   "title": "Artificial intelligence in primary care: innovation at a crossroads",
+   "journal": "The Lancet Primary Care",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "プライマリケアにおけるAIの応用を包括的にレビュー。英国GPの5人に1人が生成AIを臨床使用。エビデンスに基づく評価は不十分と指摘。",
+   "points": "AIの急速な普及に対し評価・規制が追いついていない現状を整理。プライマリケアの中核的価値を守るAI導入のあり方を考える必読文献。"
+  }
+ ]
+}

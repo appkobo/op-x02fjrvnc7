@@ -1,0 +1,48 @@
+{
+ "field": "gp",
+ "week": "2026-04-28",
+ "items": [
+  {
+   "title": "Screening for Breast Cancer in Asymptomatic, Average-Risk Adult Females: A Guidance Statement From the American College of Physicians (Version 2)",
+   "jt": "ACPが平均リスク女性の乳がん検診ガイダンスを改訂：50–74歳に2年毎マンモグラフィを推奨",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年4月",
+   "design": "ガイドライン",
+   "basis": "不明",
+   "one": "50–74歳に2年毎マンモ、40–49歳はSDM、75歳以上は中止検討。",
+   "points": "過剰診断・心理的負担を踏まえた個別検診戦略を推進。"
+  },
+  {
+   "title": "Incretin Weight Loss & Body Composition SR",
+   "journal": "Ann Intern Med",
+   "design": "SR/メタ解析",
+   "basis": "不明",
+   "one": "GLP-1RAでも生活療法でも筋量損失が予想以上の症例あり。",
+   "points": "肥満治療時に筋量保持戦略を必ず併用する根拠。"
+  },
+  {
+   "title": "Person-Centered Multimorbidity Care",
+   "journal": "Ann Fam Med",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "multimorbidityのテーラードケアに必要な3要素を同定。",
+   "points": "単疾患モデルからの脱却と疾患横断的スキル育成の指針。"
+  },
+  {
+   "title": "Chaplaincy for OUD",
+   "journal": "Ann Fam Med",
+   "design": "その他",
+   "basis": "不明",
+   "one": "ブプレノルフィン外来にチャプレンを統合し12ヶ月断薬例を実現。",
+   "points": "OUDケアの全人的アプローチと多職種連携モデル。"
+  },
+  {
+   "title": "Interim Diagnoses & Missed Cancer Opportunities",
+   "journal": "BJGP",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "初期診断を覆す難しさが見逃しの主因と同定。",
+   "points": "診断推論教育における意図的再評価行動の組み込みが必要。"
+  }
+ ]
+}

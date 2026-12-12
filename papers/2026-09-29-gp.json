@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-09-29",
+ "items": [
+  {
+   "title": "Respiratory Outbreak Mitigation With Point-of-Care Testing in Long-Term Care: A Randomized Clinical Trial",
+   "jt": "施設内POC-PCRは集団発生を減らさないが救急搬送を減らす",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年9月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2850884",
+   "basis": "不明",
+   "one": "トロントの介護施設20施設のクラスターRCT。施設内に呼吸器マルチプレックスPCR（POC-RMPCR）を置いても、COVID-19・インフルエンザ・RSVの集団発生の数と規模は減らなかった。一方、検査数・確定診断率が上がり、インフルエンザの抗ウイルス薬開始が約2.5日早まり、救急搬送は減少した。",
+   "points": "施設の感染対策そのもの（集団発生抑制）には効かないが、診断の迅速化によって個々の入所者の救急搬送を減らしうる。施設嘱託医・訪問診療医にとって、迅速診断と早期抗ウイルス薬の運用体制づくりの根拠になる。"
+  },
+  {
+   "title": "Assessing 5-Year Outcomes of a Teamlet Care Model in Singapore Polyclinics: A Matched Difference-in-Difference Analysis",
+   "jt": "大規模診療所を小チーム（teamlet）に再編すると慢性疾患医療費が下がる",
+   "journal": "The Annals of Family Medicine",
+   "ym": "2026年9月",
+   "design": "コホート",
+   "url": "https://www.annfammed.org/content/24/5/405",
+   "basis": "不明",
+   "one": "シンガポールのポリクリニックで家庭医2名・看護師・ケアコーディネーターによる小チーム（teamlet）制を導入した患者22,632人と通常ケア163,055人を比較。臨床指標の改善はわずかだが、糖尿病フット・眼科スクリーニングが増え、入院・専門外来・救急の減少で1人あたり約2,186シンガポールドルの医療費削減が見られた。",
+   "points": "既存の人員を「担当チーム」に再編し、患者を特定のチームに登録（empanelment）するだけで、ケアのプロセスと高コストな医療利用が改善しうる。継続性とチーム医療の価値を医療システムレベルで示す。"
+  },
+  {
+   "title": "High-Efficiency Particulate Air Filters to Prevent Winter Respiratory Infections in Care Homes: The AFRI-c Cluster Randomized Clinical Trial",
+   "jt": "介護施設へのHEPAフィルター設置は冬季の呼吸器感染を減らさない",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年9月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2852235",
+   "basis": "不明",
+   "one": "英国の介護施設91施設のクラスターRCT。共用室と個室にポータブルHEPAフィルターを設置しても、入所者1人あたり冬季の呼吸器感染エピソード数（0.99 vs 1.04、aIRR 0.92、95%CI 0.64〜1.33）、職員の欠勤率に差はなかった。",
+   "points": "空気清浄機（HEPA）の追加設置は、介護施設の呼吸器感染予防策として単独では効果が示されなかった。既存の推奨感染対策（ワクチン、手指衛生、換気、隔離）を優先すべきという根拠になる。"
+  },
+  {
+   "title": "Identifying Hazardous Alcohol Use in Primary Care: Concordance Between Phosphatidylethanol and Self-Reports",
+   "journal": "The Annals of Family Medicine",
+   "ym": "2026年9月",
+   "design": "観察研究",
+   "url": "https://www.annfammed.org/content/24/5/413",
+   "basis": "不明",
+   "one": "スウェーデンのプライマリケア記録（2013〜2023年）で、血中アルコールバイオマーカーPEthとAUDIT・週飲酒量の自己申告の一致度を検討。AUDIT 8点未満の患者の5.8%がPEthでは有害飲酒レベルであった。有害飲酒と判定される割合はAUDIT 26.5%、PEth 15〜18%、週飲酒量8.5%と測定法で大きく異なった。",
+   "points": "単一の指標では飲酒の実態を捉えきれず、質問票とバイオマーカーは代替ではなく補完関係にある。日本ではPEthは一般的でないが、AUDITのみに頼らず、γ-GTPやMCVなども含めた多面的評価を意識すべきである。"
+  },
+  {
+   "title": "Diagnostic models for male lower urinary tract symptom management in primary care",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年9月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/09/06/BJGP.2025.0513",
+   "basis": "不明",
+   "one": "英国67診療所の男性LUTS患者601人（PriMUS研究）で、症状評価・排尿日誌・PSA・尿流測定・残尿測定など非侵襲的検査の組み合わせから、尿流動態検査による診断を予測するモデルを開発・独立検証した。膀胱出口部閉塞のモデルはc-index 0.80〜0.82と良好、排尿筋低活動・過活動は0.62〜0.67と中等度であった。",
+   "points": "プライマリケアでの簡便な検査の組み合わせで、前立腺による閉塞の可能性をある程度予測でき、泌尿器科紹介前の初期治療選択に役立ちうる。ただし排尿筋機能の予測精度は限定的である。"
+  },
+  {
+   "title": "Management of Shoulder Pain in Primary Care: A Review",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年8月",
+   "design": "その他",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2852502",
+   "basis": "不明",
+   "one": "モナシュ大学のHaasらによる、プライマリケアにおける肩痛の診断・管理のエビデンスレビュー。重大な疾患を除外したうえで、安心の提供・症状管理・自然経過を待つことを基本とし、ルーチンの画像検査（X線、超音波、MRI）は画像所見が痛みを説明しないことが多いため推奨しない。",
+   "points": "肩痛はプライマリケアで3番目に多い筋骨格系の訴えである。画像検査や侵襲的処置を減らし、レッドフラッグの確認、説明、運動療法・鎮痛を中心とする管理に切り替える根拠となる（Less is More）。"
+  },
+  {
+   "title": "Influence of Physician Behaviors on How Patients Interpret Normal Test Results",
+   "journal": "The Annals of Family Medicine",
+   "ym": "2026年9月",
+   "design": "RCT",
+   "url": "https://www.annfammed.org/content/24/5/391",
+   "basis": "不明",
+   "one": "349人の参加者に、消化器症状と家族の大腸がん歴を想定させ、同一の正常検査結果を伝える医師の動画（温かさ高/低×有能さ高/低の4条件）を無作為に視聴させた実験研究。有能さが高い医師の説明では重篤疾患の見積もり、不安、セカンドオピニオンや大腸内視鏡の希望が低下し、温かさも一定程度影響した。",
+   "points": "「異常なし」の説明の効果は内容だけでなく伝え方（姿勢、明確な説明、アイコンタクト、協働的な言葉）に左右される。過剰な追加検査や医療機関の渡り歩きを減らすための具体的なコミュニケーション指針となる。ただしビネット実験であり実臨床での効果は未検証である。"
+  },
+  {
+   "title": "Glucagon-like Peptide-1 Receptor Agonists and Risk for Ischemic Optic Neuropathy: A Target Trial Emulation",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年7月",
+   "design": "コホート",
+   "url": "https://doi.org/10.7326/annals-25-00860",
+   "basis": "不明",
+   "one": "米国の保険請求データ（2017〜2022年、18〜65歳の2型糖尿病）でのターゲットトライアル・エミュレーション。GLP-1受容体作動薬開始者は、SGLT2阻害薬・DPP-4阻害薬開始者と比べ虚血性視神経症のリスクがわずかに高かったが、18か月で1,000人に1人未満と絶対リスクは非常に低かった。同号のスウェーデン全国コホートも同様の結果であった。",
+   "points": "GLP-1RA処方時に、突然の片眼視力低下があれば速やかに受診するよう説明する根拠となる。一方、絶対リスクは極めて低く残余交絡も否定できないため、適応のある患者で処方を控える理由にはならない。"
+  },
+  {
+   "title": "Continuous Glucose Monitoring in Type 2 Diabetes and Beyond: A Review",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年9月",
+   "design": "その他",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2851941",
+   "basis": "不明",
+   "one": "Less is Moreシリーズとして、1型糖尿病・妊娠以外（インスリン非使用の2型糖尿病、前糖尿病、非糖尿病者）での持続血糖モニタリング（CGM）のエビデンスを批判的に検討したレビュー。行動変容の補助としての有用性と、適応拡大に伴う過剰医療化のリスクを論じている。",
+   "points": "市販CGMの普及で非糖尿病者やインスリン非使用者からの相談が増えている。エビデンスが乏しい領域での使用を患者と共有意思決定するための整理として有用である。"
+  },
+  {
+   "title": "Comparative Effectiveness of Glucagon-like Peptide-1 Receptor Agonists Versus Oral Agents for Insulin Discontinuation in Type 2 Diabetes: A Target Trial Emulation",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年7月",
+   "design": "コホート",
+   "url": "https://doi.org/10.7326/annals-25-05216",
+   "basis": "不明",
+   "one": "米国退役軍人医療のEHRで、基礎インスリン使用中の2型糖尿病患者にGLP-1RA、SGLT2阻害薬、DPP-4阻害薬を追加した8,869マッチドセットを比較。3年間のインスリン中止率は16.7%、17.9%、17.1%で、GLP-1RA追加でインスリン離脱が増えることは示されなかった。",
+   "points": "「GLP-1RAを追加すればインスリンをやめられる」という期待は、日常診療では必ずしも当てはまらない。インスリンの減量・中止（deprescribing）を目指す場合は、薬剤選択だけでなく計画的な減量プロセスが必要である。"
+  }
+ ]
+}

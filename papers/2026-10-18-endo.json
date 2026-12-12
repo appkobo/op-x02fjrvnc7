@@ -1,0 +1,163 @@
+{
+ "field": "endo",
+ "week": "2026-10-18",
+ "items": [
+  {
+   "title": "Weight regain after cessation of medication for weight management: systematic review and meta-analysis",
+   "journal": "BMJ",
+   "ym": "2026年1月（BMJ 2026;392:e085304）",
+   "design": "系統的レビュー/メタ解析（RCTと観察研究を含む）",
+   "authors": "West S, Scragg J, Aveyard P, Oke JL, Willis L, Haffner SJP, Knight H, Wang D, Morrow S, Heath L, Jebb SA, Koutoukidis DA",
+   "url": "https://sciencedaily.com/releases/2026/01/260128075359.htm",
+   "basis": "不明",
+   "one": "肥満症薬を中止すると、体重は平均して月0.4 kgほど戻り、約1.7年でほぼ治療前の体重に戻ると推定された。心血管代謝マーカーも約1.4年で治療前に戻る見込みであり、薬は中止後の再増加が早いことを前提に使う必要がある。",
+   "sum": [
+    [
+     "研究背景",
+     "GLP-1受容体作動薬などの肥満症薬は中止率が高い（1年で約半数が中止するとされる）が、中止後の体重と代謝指標の推移は十分に整理されていなかった。"
+    ],
+    [
+     "デザイン",
+     "2025年2月までの37研究を対象とした系統的レビューとメタ解析。3種類の解析手法で結果を確認している。"
+    ],
+    [
+     "対象患者",
+     "肥満症・過体重の成人（37研究、約9,300名）。薬剤はオルリスタット、セマグルチド、チルゼパチドなど。"
+    ],
+    [
+     "介入/比較",
+     "平均約39週の薬物治療後に中止し、中止後の追跡は平均約32週。行動療法プログラム後の再増加と比較。"
+    ],
+    [
+     "主要評価項目",
+     "中止後の体重再増加、および血糖・血圧・脂質などの心血管代謝マーカーの変化。"
+    ],
+    [
+     "主な結果",
+     "再増加は約0.4 kg/月で、体重は約1.7年で治療前に戻ると推定された。行動療法後と比べ再増加は約0.3 kg/月速く、減量幅によらず同様であった。"
+    ]
+   ],
+   "points": "肥満症は慢性疾患であり、薬は「期間限定の治療」ではなく「継続前提の治療」として説明する根拠になる。中止を検討する際は、再増加の速度と代謝指標の悪化を事前に患者へ共有し、生活習慣介入の継続や段階的な減量を併せて計画する必要がある。",
+   "limits": "・新しいGLP-1系薬を評価した研究は8本にとどまり、現在主流のチルゼパチドやセマグルチド高用量の再増加を直接反映しているとは限らない。 ・中止後の追跡は最長でも12か月以内であり、1.7年という値は外挿である。 ・バイアスリスクが低い研究は多くなく、研究間の異質性が大きい。GRADEによる確実性評価や異質性の統計量は確認できていない。 ・本項は抄録・二次報道に基づく。全文は未確認である。",
+   "memo": "・明日からの診療で: 肥満症薬の導入時に「中止すると1〜2年でほぼ元に戻りうる」ことを最初に説明する。中止時は体重、HbA1c、血圧、脂質を3〜6か月ごとに確認する。 ・カンファレンスで: 中止後の再増加が行動療法後より速い点を、治療継続の期間設定や医療費の議論につなげる。SURMOUNT-4の事後解析（既出）と併せて検討する。 ・患者説明: 「薬をやめると体重はゆっくり元に戻りやすい。やめる時は計画を立て、食事と運動を続けながら経過を見ていく」",
+   "why": "肥満症薬の処方が急増する中で、中止時の対応は日常診療で頻繁に問われる。BMJの系統的レビューであり、治療期間の考え方を説明する根拠として実臨床への影響が大きいため選定した。"
+  },
+  {
+   "title": "CGM for Adults with Type 2 Diabetes Not on Insulin Therapy: The CONNECT Randomized Controlled Trial（正式タイトルは全文で要確認）",
+   "jt": "CGM for Adults with Type 2 Diabetes Not on Insulin Therapy: The CONNECT Randomized Controlled Trial（NEJM掲載版）",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年10月（企業プレスリリースは10月14日、学会発表はADA 2026 2026年6月）",
+   "design": "多施設ランダム化比較試験（プライマリケア実装型）",
+   "authors": "Oser T, ほか（上級著者 Beck RW, JAEB Center for Health Research）、CONNECT Study Group",
+   "url": "https://investors.dexcom.com/news/news-details/2026/Landmark-Dexcom-CONNECT-Study-Published-in-The-New-England-Journal-of-Medicine-Redefining-the-Standard-of-Care-for-People-with-Type-2-Diabetes-Not-on-Insulin/default.aspx",
+   "basis": "不明",
+   "one": "インスリン非使用の2型糖尿病で、CGM（Dexcom G7）は通常診療より26週時点のHbA1cを約0.9ポイント多く低下させたと報告された。8月に学会発表として掲載した試験が、査読を経て論文化された位置づけである。",
+   "sum": [
+    [
+     "研究背景",
+     "CGMはインスリン治療例で有効性が確立しているが、インスリン非使用例での有用性は不確かであった。"
+    ],
+    [
+     "デザイン",
+     "プライマリケア施設（米国22施設）で行われた多施設ランダム化比較試験。"
+    ],
+    [
+     "対象患者",
+     "インスリン非使用の2型糖尿病成人。既掲載の学会報告では283例（平均年齢60歳）。"
+    ],
+    [
+     "介入/比較",
+     "Dexcom G7によるCGM対、血糖自己測定を含む通常診療。"
+    ],
+    [
+     "主要評価項目",
+     "26週時点のHbA1c変化。"
+    ],
+    [
+     "主な結果",
+     "ベースライン8.8%から1.6ポイント低下し、通常診療群との差は0.9ポイント。HbA1c 7.5%未満達成が68%、7.0%未満が46%。目標範囲内時間は1日あたり約5時間延長。97%が26週までCGMを継続。GLP-1受容体作動薬使用者でも追加で約0.9ポイントの低下を認めた。"
+    ]
+   ],
+   "points": "血糖値が高めの非インスリン例では、CGMが薬剤追加に先立つ（あるいは並行する）行動変容と治療調整のツールになりうることを示す。装着継続率が高い点も実装面で重要である。",
+   "limits": "・本項の数値は企業（Dexcom）のプレスリリースに基づく。NEJM全文は未確認であり、正式な主要評価項目や解析対象数は最終論文で確認が必要である。 ・機器メーカーがスポンサーでありオープンラベルのため、CGM群の受診・指導の増加（ホーソン効果）を分離できない。 ・26週と短期であり、低血糖、入院、合併症などの臨床アウトカムは評価されていない。ベースラインHbA1cが高い集団で効果が大きく出やすい可能性がある。 ・日本ではインスリン非使用例へのCGM保険適用が限られる点に注意が必要である。",
+   "memo": "・明日からの診療で: 保険適用外の患者には、FreeStyleリブレ等の自己負担での短期装着（数週間）を提案し、食事・運動の振り返りに使う選択肢を検討する。 ・カンファレンスで: 既掲載の学会報告からの変更点（査読後の数値、主要評価項目の定義）を確認し、保険適用拡大の議論材料にする。 ・患者説明: 「血糖の動きが見えると、食事や運動の効果が分かりやすい。薬を増やす前の一手として役立つ可能性がある」",
+   "why": "NEJM掲載により、インスリン非使用2型糖尿病でのCGM利用がガイドラインや保険適用の議論に直結しうるため選定した。既出の学会報告の正式論文化である点は重複として留意が必要である。"
+  },
+  {
+   "title": "Body Composition Changes After Bariatric Surgery or Treatment With GLP-1 Receptor Agonists",
+   "journal": "JAMA Network Open",
+   "ym": "2026年1月（2026;9(1):e2553323）",
+   "design": "後ろ向きコホート研究（単施設、電子カルテ、生体インピーダンス法）",
+   "authors": "Wang Z, Wang L, Zhang X, ..., Yu D（Vanderbilt University Medical Center）",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2843518",
+   "basis": "不明",
+   "one": "減量手術でもGLP-1受容体作動薬でも脂肪量は大きく減り、除脂肪量も一定割合で減少したが、除脂肪量/脂肪量比は両群で改善した。ただし両群を直接比較する設計ではない。",
+   "sum": [
+    [
+     "研究背景",
+     "減量薬による筋肉量減少（サルコペニア肥満）への懸念が高まっているが、実臨床の体組成データは限られる。"
+    ],
+    [
+     "デザイン",
+     "単施設の後ろ向きコホート。体組成は生体インピーダンス法（BIA）で測定。"
+    ],
+    [
+     "対象患者",
+     "初回減量手術1,257名（平均BMI 46.8）とセマグルチドまたはチルゼパチド開始1,809名（平均BMI 41.0）。"
+    ],
+    [
+     "介入/比較",
+     "減量手術群と、手術を受けていないGLP-1受容体作動薬群。"
+    ],
+    [
+     "主要評価項目",
+     "6・12・24か月の脂肪量、除脂肪量の調整後相対変化。"
+    ],
+    [
+     "主な結果",
+     "24か月で脂肪量は手術群で49.7%、薬剤群で18.0%減少。除脂肪量は手術群で11.7%、薬剤群で3.3%減少。除脂肪量/脂肪量比は24か月で手術群2.0、薬剤群1.5。"
+    ]
+   ],
+   "points": "薬物療法でも除脂肪量は減るが、減少の割合は総体重減少に見合った範囲に見える。体組成が改善する方向である一方、除脂肪量の維持にはたんぱく質摂取とレジスタンス運動の併用が望ましいと考えられる。",
+   "limits": "・後ろ向き研究で選択バイアスと残存交絡があり、両群はBMIなど背景が異なるため優劣は比較できない。 ・BIAはDXAより精度が低く、水分状態の影響を受ける。除脂肪量の内訳（筋肉・骨）は分からない。 ・薬剤の用量・アドヒアランス、食事・運動が考慮されていない。機能的アウトカムも評価されていない。 ・単施設であり、男性・黒人などのサブグループは小さい。",
+   "memo": "・明日からの診療で: 減量薬使用中の高齢者・低体重傾向の患者では、体重だけでなく握力や歩行速度を確認し、たんぱく質摂取とレジスタンス運動を指導する。 ・カンファレンスで: BIA/DXAによる体組成評価を治療モニタリングに入れるかを議論する。 ・患者説明: 「体重が減る時に筋肉も少し減りやすいので、食事でたんぱく質を意識し、筋トレを続けよう」",
+   "why": "肥満症薬の筋肉量への影響は現場の関心が高く、実臨床データとして参考になるため選定した。観察研究のため優先度は中程度である。"
+  },
+  {
+   "title": "Neurodegeneration and Stroke After Semaglutide and Tirzepatide in Patients With Diabetes and Obesity",
+   "journal": "JAMA Network Open（2025年7月）",
+   "design": "後ろ向きコホート（TriNetX、傾向スコアマッチング）",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2836412",
+   "basis": "不明",
+   "one": "2型糖尿病・肥満の成人約3万例ずつの比較で、GLP-1RA群は認知症HR 0.63、虚血性脳卒中HR 0.81、複合HR 0.83。パーキンソン病、軽度認知障害は有意差なし。",
+   "points": "観察研究で平均追跡1.77年と短く、因果は言えない。仮説生成的。"
+  },
+  {
+   "title": "Semaglutide and Tirzepatide in Patients With Heart Failure With Preserved Ejection Fraction（Krüger N, et al.）",
+   "journal": "JAMA（2025年10月号）",
+   "design": "active-comparator new-user cohort（トライアルエミュレーション）",
+   "url": "https://jamanetwork.com/journals/jama/article-abstract/2838293",
+   "basis": "不明",
+   "one": "HFpEF+肥満+2型糖尿病で、HF入院/死亡の複合はセマグルチドvsシタグリプチンHR 0.58、チルゼパチドvsシタグリプチンHR 0.42、チルゼパチドvsセマグルチドHR 0.86（0.70-1.06）。",
+   "points": "薬剤間の優劣は示せていない。観察研究でシタグリプチンはプラセボの代用にすぎない。HFpEF関連は既出論文と重なる。"
+  },
+  {
+   "title": "FDA approval of once-weekly insulin efsitora alfa（Onswik）with QWINT-1〜4 / 週1回基礎インスリン efsitora のメタ解析",
+   "journal": "FDA承認（2026年9月24日）、Diabetes Care系メタ解析",
+   "design": "承認情報＋RCTメタ解析",
+   "url": "https://www.pharmacytimes.com/view/fda-approves-insulin-efsitora-once-weekly-basal-insulin-injection-for-adults-with-t2d",
+   "basis": "不明",
+   "one": "QWINT試験でHbA1c低下は連日基礎インスリンと同等〜わずかに良好（メタ解析で−0.12%）。QWINT-2では重症低血糖がefsitora 0件、デグルデク6件。",
+   "points": "承認情報の二次報道に基づき、論文自体ではない。半減期約17日で用量調整に時間がかかる。国内承認は別途確認が必要。"
+  },
+  {
+   "title": "REMAIN-1（Revita処置とGLP-1中止後の体重再増加）",
+   "journal": "学会/ニュース報道",
+   "design": "ピボタル・コホート",
+   "url": "https://www.hcplive.com/view/revita-reduces-weight-regain-after-glp-1-discontinuation-in-remain-1",
+   "basis": "不明",
+   "one": "チルゼパチド中止後、Revita処置1回で6か月時点に減量の約80%が維持されたと報告。",
+   "points": "ニュース見出しレベルで査読論文は未確認。効果は参考程度にとどめる。"
+  }
+ ]
+}

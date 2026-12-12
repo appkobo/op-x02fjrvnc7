@@ -2,17 +2,108 @@
  "field": "gp",
  "week": "2026-12-01",
  "items": [
-  {"title": "Blood-Pressure–Lowering Treatment across the Cardiovascular Risk Spectrum", "jt": "低リスク層でも降圧の相対効果は同じ、ただし絶対利益と害のバランスは要相談", "journal": "The New England Journal of Medicine", "ym": "2026年11月", "design": "SR/メタ解析", "basis": "不明",
+  {
+   "title": "Blood-Pressure–Lowering Treatment across the Cardiovascular Risk Spectrum",
+   "jt": "低リスク層でも降圧の相対効果は同じ、ただし絶対利益と害のバランスは要相談",
+   "journal": "The New England Journal of Medicine",
+   "ym": "2026年11月",
+   "design": "SR/メタ解析",
    "url": "https://doi.org/10.1056/NEJMoa2607848",
+   "basis": "不明",
    "one": "BPLTTCによる51RCT・35.7万人のIPDメタ解析。収縮期血圧5mmHg低下あたり主要心血管イベントはHR 0.90で、予測5年リスク4%未満の最低リスク層を含め相対効果は全リスク層で一定だった。一方、絶対リスク減少は最低リスク層0.4%（NNT 255）、最高リスク層2.6%（NNT 38）と大きく異なり、低血圧関連・腎・転倒関連の有害事象も全層で増加した。",
-   "points": "「低リスクだから降圧不要」とは言えないが、低リスク層ではNNTが大きく有害事象との兼ね合いが重要になる。絶対リスクに基づく共有意思決定（リスク計算→NNT/NNHの提示）をプライマリケアで行う根拠となる。"},
-  {"title": "Intensive Blood-Pressure Control in Patients with Previous Ischemic Stroke", "jt": "脳梗塞既往では収縮期120mmHg未満の強化降圧で心血管イベント減少", "journal": "The New England Journal of Medicine", "ym": "2026年11月", "design": "RCT", "basis": "不明",
+   "points": "「低リスクだから降圧不要」とは言えないが、低リスク層ではNNTが大きく有害事象との兼ね合いが重要になる。絶対リスクに基づく共有意思決定（リスク計算→NNT/NNHの提示）をプライマリケアで行う根拠となる。"
+  },
+  {
+   "title": "Intensive Blood-Pressure Control in Patients with Previous Ischemic Stroke",
+   "jt": "脳梗塞既往では収縮期120mmHg未満の強化降圧で心血管イベント減少",
+   "journal": "The New England Journal of Medicine",
+   "ym": "2026年11月",
+   "design": "RCT",
    "url": "https://doi.org/10.1056/NEJMoa2612924",
+   "basis": "不明",
    "one": "虚血性脳卒中/TIA既往の安定患者4,368人で、収縮期血圧目標120mmHg未満は140mmHg未満と比べて、中央値3.9年で心血管複合エンドポイントを減少させた（10.9% vs 13.5%、HR 0.79）。一方、腎複合エンドポイント（主に持続的eGFR低下）は増加した（3.9% vs 2.2%）。",
-   "points": "脳卒中二次予防で「より低い目標」を支持するRCTエビデンスである。ただし腎機能低下が増えるため、eGFR・電解質のモニタリングと、フレイル・起立性低血圧のある患者での個別化が前提となる。同時発表のOPTIMAL-DIABETES（糖尿病では有意差なし）との対比も重要である。"},
-  {"title": "Time Since Last Denosumab Dose and Jaw Osteonecrosis Risk After Tooth Extraction in Osteoporosis", "jt": "抜歯はデノスマブ最終投与から5〜7か月以降で顎骨壊死リスク低下", "journal": "JAMA Internal Medicine", "ym": "2026年11月", "design": "コホート", "basis": "不明",
+   "points": "脳卒中二次予防で「より低い目標」を支持するRCTエビデンスである。ただし腎機能低下が増えるため、eGFR・電解質のモニタリングと、フレイル・起立性低血圧のある患者での個別化が前提となる。同時発表のOPTIMAL-DIABETES（糖尿病では有意差なし）との対比も重要である。"
+  },
+  {
+   "title": "Time Since Last Denosumab Dose and Jaw Osteonecrosis Risk After Tooth Extraction in Osteoporosis",
+   "jt": "抜歯はデノスマブ最終投与から5〜7か月以降で顎骨壊死リスク低下",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年11月",
+   "design": "コホート",
    "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2857048",
+   "basis": "不明",
    "one": "韓国国民健康保険データで、デノスマブ使用中に抜歯を受けた65歳以上の骨粗鬆症患者42,403人を解析。最終投与から90日以内に比べ、151〜210日でHR 0.71、211〜270日で0.41、270日超で0.28と顎骨壊死リスクが低下し、9か月までの延期で骨折リスクの増加はみられなかった。",
-   "points": "デノスマブは休薬でリバウンド骨折の懸念があるため、抜歯時の対応が難しかった。待機的抜歯であれば最終投与から5〜7か月以降に予定し、次回投与はなるべく遅らせすぎずに再開するという歯科との調整に使える実用的データである。"}
+   "points": "デノスマブは休薬でリバウンド骨折の懸念があるため、抜歯時の対応が難しかった。待機的抜歯であれば最終投与から5〜7か月以降に予定し、次回投与はなるべく遅らせすぎずに再開するという歯科との調整に使える実用的データである。"
+  },
+  {
+   "title": "Effect of Ambulatory Antimicrobial Stewardship Intervention on Respiratory Antibiotic Prescribing in Primary Care Clinics",
+   "journal": "Annals of Family Medicine",
+   "ym": "2026年11月",
+   "design": "実装研究",
+   "url": "https://www.annfammed.org/content/24/6/472",
+   "basis": "不明",
+   "one": "米国Prisma Healthの介入20診療所と比較54診療所（2023年1月〜2025年3月）で、外来抗菌薬適正使用プログラムを実施。抗菌薬が不要な呼吸器診断での処方割合は介入群で28%→14%に半減し、比較群は32%→34%とわずかに増加した。抗菌薬が必要な診断での処方は変化しなかった。",
+   "points": "診療所単位のスチュワードシップ介入で、必要な処方を減らさずに不要な呼吸器感染症への抗菌薬を大きく減らせることを示す。非ランダム化であり効果の大きさは割り引いて読む必要があるが、日本の外来・診療所での抗菌薬適正使用の取り組みの参考となる。"
+  },
+  {
+   "title": "Population-Based Evaluation of a Multidimensional Diagnostic Schema for Chronic Obstructive Pulmonary Disease",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年11月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2856745",
+   "basis": "不明",
+   "one": "スウェーデンSCAPIS（50〜64歳29,281人）で、症状・スパイロメトリー・胸部CTを組み合わせた多次元COPD診断基準を従来のGOLD定義と比較。有病率は同程度（15.1% vs 14.2%）だが、多次元基準例の約3割はGOLDを満たさず、その群の死亡リスクは高かった（HR 2.58）。一方、GOLDのみ該当群の死亡リスク上昇はみられなかった。",
+   "points": "スパイロメトリーの閉塞性障害だけではCOPD様の予後不良群を見逃しうる。症状とCT所見（肺気腫・気道病変）を合わせた診断推論の重要性を示し、「スパイロ正常だが症状がある喫煙者」への対応を考え直す材料となる。"
+  },
+  {
+   "title": "Development of a Clinician-Level Measure of Comprehensiveness and Its Associations With Primary Care Quality",
+   "journal": "Annals of Family Medicine",
+   "ym": "2026年11月",
+   "design": "観察研究",
+   "url": "https://www.annfammed.org/content/24/6/515",
+   "basis": "不明",
+   "one": "2018〜2019年の診療記録から、1,000以上の診療所の臨床医2,117人について診療の包括性（comprehensiveness）を0〜1で測る指標を開発（平均0.51）。包括性が10ポイント高いと、がん検診が4.2〜5.2%、うつ病スクリーニングが14.3%高く、コントロール不良糖尿病が11.8%少なかった。",
+   "points": "幅広い問題を自ら扱う総合診療医ほどケアの質が高いという関連を、臨床医単位で定量化した。総合診療の専門性（包括性）の価値を示す根拠になるが、横断的な関連であり因果関係は言えない。"
+  },
+  {
+   "title": "The Mediating Effect of Quality of Care on the Association Between Interprofessional Primary Care Teams and Health Service Use",
+   "journal": "Annals of Family Medicine",
+   "ym": "2026年11月",
+   "design": "観察研究",
+   "url": "https://www.annfammed.org/content/24/6/506",
+   "basis": "不明",
+   "one": "成人5,480人の調査回答と医療記録を連結。多職種チームケア単独では救急受診・入院との有意な関連はなかったが、チームとタイムリーなアクセスがそろうと非緊急救急受診が約8%、救急受診全体が約7%少なかった。継続的アクセスやケア調整では説明されなかった。",
+   "points": "多職種化するだけでは救急利用は減らず、「すぐ受診できる」アクセスと組み合わさって初めて効果が出る可能性を示す。診療所の体制づくり（予約枠・当日受診）を考えるうえで示唆的である。"
+  },
+  {
+   "title": "Prehospital Antibiotics for Patients With Suspected Sepsis: The PITSTOP-Antibiotics Factorial Randomized Clinical Trial",
+   "journal": "JAMA",
+   "ym": "2026年11月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2857281",
+   "basis": "不明",
+   "one": "カナダ・オンタリオ州の救急隊で、敗血症疑い患者2,091人を救急車内でのセフトリアキソン1g筋注とプラセボに無作為化（2×2要因デザイン）。報告では院内死亡18.0% vs 18.4%（RR 0.97）、90日死亡27.1% vs 25.2%で、病院前抗菌薬投与による死亡率低下は認められなかった。",
+   "points": "「とにかく早く抗菌薬」を病院前まで前倒ししても予後は改善しなかった。往診・在宅や診療所から搬送する場面で、搬送を遅らせてまで抗菌薬を先行投与する必要性は乏しい可能性を示す（ただし本試験は救急隊の状況であり、搬送遅延が長い地域への外挿には注意）。"
+  },
+  {
+   "title": "Primary Care Clinicians' Perspectives on Treatment for Alcohol Use Disorder: A Qualitative Study",
+   "journal": "Annals of Family Medicine",
+   "ym": "2026年11月",
+   "design": "横断/質的",
+   "url": "https://www.annfammed.org/content/24/6/531",
+   "basis": "不明",
+   "one": "米国ベイエリアの都市部・医療資源の乏しい集団でアルコール使用障害（AUD）を診療する家庭医・内科医13人へのインタビュー。断酒一辺倒よりハームリダクションを志向し、ナルトレキソンが最も言及された一方、月1回注射製剤は費用・調整の負担で使いにくく、薬物療法の知識・経験不足を挙げる医師もいた。",
+   "points": "AUD薬物療法はプライマリケアで十分活用されていない。減酒を含むハームリダクションの枠組みと薬物療法の知識（日本ではナルメフェン・アカンプロサート等）を整えることが課題であることを再確認させる。"
+  },
+  {
+   "title": "Telehealth Use by Ethnicity and Language Across Levels of Neighborhood Internet Access: Assessment of Community Health Center Patients With Diabetes",
+   "journal": "Annals of Family Medicine",
+   "ym": "2026年11月",
+   "design": "観察研究",
+   "url": "https://www.annfammed.org/content/24/6/523",
+   "basis": "不明",
+   "one": "米国30州929のコミュニティヘルスセンターの2型糖尿病成人123,541人のEHR解析（2020年4月〜2024年1月）。どの集団でも地域のインターネット環境が良いほど遠隔診療の利用が多く、スペイン語を優先する患者では高アクセス地域5.9回/年、低アクセス地域5.1回/年と、非ヒスパニック白人（7回超/年）より少なかった。",
+   "points": "遠隔診療は通信環境と言語の壁により、慢性疾患管理の格差を広げうる。オンライン診療を導入する際は、通信環境・言語・デジタルリテラシーへの配慮と対面の選択肢の確保が必要である。"
+  }
  ]
 }

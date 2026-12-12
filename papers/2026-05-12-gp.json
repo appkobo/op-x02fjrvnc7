@@ -1,0 +1,92 @@
+{
+ "field": "gp",
+ "week": "2026-05-12",
+ "items": [
+  {
+   "title": "Intensive LDL Cholesterol Targeting in Atherosclerotic Cardiovascular Disease",
+   "jt": "ASCVD患者でLDL-C<55mg/dL目標は<70mg/dL目標よりも心血管イベントを33%低減：韓国Ez-PAVE試験",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年3月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "ASCVD既往でLDL<55mg/dL目標は<70mg/dL目標より心血管イベントを33%低減。",
+   "points": "二次予防の脂質目標を<55mg/dLへ強化する根拠。"
+  },
+  {
+   "title": "Underuse of Pharmacologic Therapies for Myalgic Encephalomyelitis/Chronic Fatigue Syndrome Before Specialist Evaluation",
+   "jt": "ME/CFS患者は専門医療前に薬物療法を過少利用：Mayo Clinic 571名後ろ向き分析",
+   "journal": "Annals of Family Medicine",
+   "ym": "2026年4月",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "ME/CFS・long COVID症状管理薬は専門評価前に過少利用、患者はサプリに依存。",
+   "points": "プライマリケアでの症状ごとの合理的薬物療法と教育の必要性。"
+  },
+  {
+   "title": "Impact of Treatment Duration on the Effectiveness of Opioid Analgesia: A Systematic Review and Meta-Analysis",
+   "jt": "オピオイドの慢性投与は1-2週で鎮痛効果を失う：39 RCTシステマティックレビュー＆メタ解析",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年5月",
+   "design": "SR/メタ解析",
+   "basis": "不明",
+   "one": "オピオイドの鎮痛効果は1-2週で減弱し、4週以降は害が優位。",
+   "points": "慢性疼痛へのオピオイド処方は時限付きとし、初期からexit planを設定すべき。"
+  },
+  {
+   "title": "Investigating the conditions in which women GPs thrive in General Practice: A Realist Review",
+   "journal": "British Journal of General Practice",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "女性GPが活躍できる条件として、患者対応、競合する役割の調整、持続可能なキャリア・リーダーシップの3概念で16の設定を同定。",
+   "points": "女性医師のバーンアウト・離職を防ぐための職場環境設計の指針。総合診療科の人材確保とジェンダー平等の議論に直結。"
+  },
+  {
+   "title": "Implementation of a comprehensive template to support personalised care for people with multiple long-term conditions (PP4M)",
+   "journal": "BMJ Open",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "多疾患併存患者の個別化レビューを支援する電子テンプレートは患者中心性を高めるが、実装には文化的・組織的調整が必要。",
+   "points": "multimorbidityの構造化レビューを電子カルテに組み込む際の現実的な課題と成功要因を提示。"
+  },
+  {
+   "title": "Primary Care Practitioners' Experiences Managing Urinary Tract Infections: A Qualitative Evidence Synthesis",
+   "journal": "British Journal of General Practice",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "GPのUTI診療は「症状の典型性」より「患者背景・抗菌薬適正使用への配慮」に左右され、ガイドラインと実臨床のギャップが残る。",
+   "points": "UTI診療における意思決定の複雑性を可視化し、抗菌薬適正使用と患者中心ケアの両立に向けた介入設計の基礎資料となる。"
+  },
+  {
+   "title": "The role of GP empathy on patient-reported outcomes in telephone consultations: validation of CARE Measure",
+   "journal": "British Journal of General Practice",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "電話診察でも高CAREスコア（高共感）は患者の理解促進（aOR 6.4）・症状改善（aOR 5.7）・満足度（aOR 20.1）と強く関連。",
+   "points": "電話診療が普及する中、共感的コミュニケーションのスキル教育とCARE Measureを用いた質評価の重要性を示す。"
+  },
+  {
+   "title": "Teamwork and relational infrastructure: a qualitative study of modern UK general practice",
+   "journal": "British Journal of General Practice",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "現代英国GP診療所のチームワークは多職種化・分業化で複雑化し、「関係性インフラ」が機能のカギとなっている。",
+   "points": "多職種化が進む日本のプライマリケアでも、明示的なコミュニケーションと関係性構築への投資が組織機能を支える示唆。"
+  },
+  {
+   "title": "Financial incentives and information provision for post-pandemic primary care quality recovery in Catalonia",
+   "journal": "British Journal of General Practice",
+   "design": "その他",
+   "basis": "不明",
+   "one": "COVID-19後のスペイン・カタルーニャでP4P＋情報提供を組み合わせた介入が、慢性疾患の質指標を有意に改善した。",
+   "points": "パンデミック後のプライマリケア質低下に対し、財政的インセンティブと情報フィードバックを組み合わせる実装モデル。"
+  },
+  {
+   "title": "Identification of increased risk of perinatal anxiety: a multi-perspective qualitative study",
+   "journal": "British Journal of General Practice",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "周産期不安のリスク評価は産科とGPで断片化しており、女性自身も助けを求めにくい構造がある。継続性とプロアクティブな問いかけが鍵。",
+   "points": "周産期メンタルヘルスをGPがどう拾い上げるか、産科との連携と継続性を高める介入の基盤となる質的研究。"
+  }
+ ]
+}

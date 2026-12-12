@@ -1,0 +1,124 @@
+{
+ "field": "endo",
+ "week": "2026-05-04",
+ "items": [
+  {
+   "title": "A Randomized Trial of Automated Insulin Delivery in Type 2 Diabetes",
+   "jt": "2型糖尿病へのオートメイテッドインスリンデリバリー（2IQP）",
+   "journal": "New England Journal of Medicine",
+   "ym": "2025年（2026年も継続的に長期成績が報告）",
+   "design": "多施設、無作為化対照試験（13週間、2:1割り付け）",
+   "authors": "Beck RW, Bergenstal RM, Kruger DF, et al. (2IQP Study Group)",
+   "url": "https://www.nejm.org/doi/10.1056/NEJMoa2415948",
+   "basis": "不明",
+   "one": "インスリン治療中の2型糖尿病成人において、オートメイテッドインスリンデリバリー（AID）はCGM併用の従来注射/ポンプ治療と比較してHbA1cと血糖変動を有意に改善した。ADA Standards of Care 2026でAIDがT2D向けに史上最高ランクで推奨される根拠となった試験である。",
+   "sum": [
+    [
+     "概要",
+     "背景として、AIDは1型糖尿病で標準治療となりつつあるが、インスリン治療を要する2型糖尿病における無作為化エビデンスは限られていた。デザインは多施設前向きオープンラベルRCT、対象はインスリン治療中の成人2型糖尿病患者であり、2:1割り付けでAID群と対照群（治療継続＋CGM）に分けた。13週時点での主要評価項目はHbA1cの変化と血糖目標範囲内時間（TIR）である。結果として、AID群はHbA1cが平均8.2%から7.4%へ低下（−0.8〜0.9ポイント）、対照群は−0.3ポイントにとどまった。TIR（70−180 mg/dL）は45%から66%へと有意に上昇した。年齢、性別、人種、保険種別、GLP-1RA・SGLT2iの併用有無、食前インスリンレジメンの種類によらず一貫した効果が示された。"
+    ]
+   ],
+   "points": "2型糖尿病のインスリン治療例においてもAIDは血糖管理を有意に改善する。食前インスリンを使用していない症例（基礎インスリンのみ）でも改善効果が認められた点は、プライマリケアレベルの実装にも示唆を与える。重症低血糖や糖尿病性ケトアシドーシスといった重篤な有害事象は両群とも稀であった。",
+   "limits": "追跡期間が13週と短く、長期的な合併症抑制効果や費用対効果は未確定である。妊娠例や高齢者・認知機能低下例は対象になっていないため、これらの集団への一般化は慎重を要する。デバイス費用と保険償還の問題も実装上の障壁となる。",
+   "memo": "明日からの診療では、複数回注射でHbA1c目標未達のT2D症例においてAID導入を選択肢として検討する。カンファレンスでは「2型糖尿病でもAIDがエビデンスを持つ治療となった」点を共有し、ADA 2026推奨と合わせて治療アルゴリズムをアップデートする。患者説明では、CGM単独でも改善するが、ポンプ機能と組み合わせることでさらにTIRが向上することを伝える。",
+   "why": "T2DにおけるAIDのRCTエビデンスは初の大規模なものであり、ADA 2026 Standards of Careで「AIDをT2Dにも強く推奨」する根拠となった画期的研究である。プライマリケアから専門医まで影響範囲が広い。"
+  },
+  {
+   "title": "Continuous glucose monitoring versus self-monitoring of blood glucose in individuals with type 2 diabetes: a randomised, multicentre, open-label, superiority trial (FreeDM2)",
+   "jt": "FreeDM2: 基礎インスリン治療中の2型糖尿病における持続血糖モニタリング",
+   "journal": "The Lancet Diabetes & Endocrinology",
+   "ym": "2026年4–5月",
+   "design": "多施設、オープンラベル、優越性RCT",
+   "authors": "Wilmot EG, Leelarathna L, et al.",
+   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00076-8/fulltext",
+   "basis": "不明",
+   "one": "基礎インスリン＋SGLT2iまたはGLP-1RA/GIP/GLP-1で治療中の2型糖尿病成人において、リアルタイムCGMは指先穿刺による自己血糖測定（SMBG）と比較してHbA1cを16週・32週ともに有意に改善した。",
+   "sum": [
+    [
+     "概要",
+     "背景として、CGMの効果は1型糖尿病や強化インスリン療法のT2Dで確立しているが、基礎インスリン+非インスリン療法併用例での効果は十分検討されていなかった。デザインは英国主導の多施設・オープンラベル優越性RCT、対象は基礎インスリン+SGLT2iまたはGLP-1RAまたはGIP/GLP-1（チルゼパチド）で治療中、HbA1c 7.5–11.0%の成人2型糖尿病303例である。介入はリアルタイムCGM（FreeStyle Libre）、対照はSMBG（指先穿刺）で、最初の16週は患者自己管理期、続く16週は医療者支援期として32週フォローアップした。主要評価項目はHbA1cの変化である。結果として、CGM群はSMBG群と比較して16週・32週いずれの時点でもHbA1c低下が有意に大きかった。自己管理期と医療者支援期のいずれでも効果が一貫していた。"
+    ]
+   ],
+   "points": "基礎インスリン療法で広く使用される強化療法以外のインスリンレジメンでも、CGMの追加は血糖管理を改善する。GLP-1RAやSGLT2iと併用していてもCGMの恩恵があるため、CGMの適応拡大の根拠となる。日本においても基礎インスリン使用例へのCGM保険適用拡大の議論を後押しするデータである。",
+   "limits": "盲検化が困難なオープンラベル試験であり、行動変容バイアスを除外できない。多施設だが地域分布は限定的であり、医療提供体制の異なる集団への一般化には注意が必要である。32週時点のHbA1c差は時間とともに減少する可能性があり、長期的な耐久性は未確定である。費用対効果評価は今後の課題となる。",
+   "memo": "明日からの診療では、基礎インスリン＋SGLT2iやGLP-1RAでHbA1c 7.5%以上のT2D症例でCGMの導入を検討する。カンファレンスでは「強化インスリン療法に至っていない基礎インスリン例にもCGMの恩恵がある」と共有する。患者説明では「指先穿刺の代わりに装着型のセンサーで血糖の傾向が把握できる」「医療者と離れた自己管理期間でも改善効果が継続する」点を伝える。",
+   "why": "2026年5月公表の最新試験である。日本で広く処方される基礎インスリン＋経口薬・GLP-1RA併用例にCGMの恩恵を示した点で、明日からの診療と保険適用議論に直結する。FreeStyle Libreなどのフラッシュグルコースモニタリングの臨床位置づけを後押しする。"
+  },
+  {
+   "title": "Discontinuation of Levothyroxine in Adults Aged 60 Years or Older",
+   "jt": "60歳以上におけるレボチロキシン中止の前向き研究",
+   "journal": "JAMA",
+   "ym": "2026年4月（オンライン公開）",
+   "design": "多施設、前向き、オープンラベル観察研究",
+   "authors": "Burgers TA, Brouwer A, Mooijaart SP, et al.",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2847282",
+   "basis": "不明",
+   "one": "60歳以上で長期にレボチロキシンを服用している成人において、段階的減量プロトコルにより約4分の1（25.7%）が安全に中止可能であり、特に50µg/日以下の症例では63.6%が中止できた。",
+   "sum": [
+    [
+     "概要",
+     "背景として、加齢に伴いTSH参照範囲が上昇すること、軽度の甲状腺機能低下症が高齢者で過剰治療される懸念がある中、レボチロキシン中止の安全性と成功率に関する前向きデータは不足していた。デザインはオランダのプライマリケア施設におけるオープンラベル前向き研究、対象は60歳以上、レボチロキシン用量150µg/日以下、TSH<10 mIU/Lで1年以上安定している地域在住成人370例（年齢中央値70.5歳、79.5%が女性）である。介入は段階的な用量減量と中止プロトコルで、主要評価項目は中止成功（TSH<10 mIU/L、free T4が参照範囲内維持）である。結果として、25.7%が中止に成功し、用量50µg/日以下の症例では63.6%が成功した。甲状腺関連QOLは中止成功群と非成功群で有意差はなかった。"
+    ]
+   ],
+   "points": "高齢者の軽度甲状腺機能低下症や境界域TSHに対するレボチロキシン処方は過剰になりがちである。本研究は、特に低用量症例で中止トライアルが現実的選択肢になることを示した。中止プロトコルを「いきなり中止」ではなく段階的減量とすることで安全性が確保された点も実装上重要である。",
+   "limits": "オランダ単一国の集団に限定されたデータであり、ヨウ素摂取量の異なる日本集団への直接外挿には注意が必要である。中止後の追跡期間が比較的短く、長期の臨床アウトカム（心血管・骨折・QOL）に対する影響は未検討である。観察研究のため対照群が設定されていない。原疾患（橋本病、甲状腺術後、放射性ヨード後など）別のサブ解析が限定的である。",
+   "memo": "明日からの診療では、60歳以上で長期間レボチロキシン25–50µg/日を服用しているがTSH抑制が続く症例では、計画的な減量・中止トライアルを検討する。橋本病で抗TPO抗体高値の症例や甲状腺術後・放射性ヨード後例は再上昇しやすいため対象から外す。カンファレンスでは「高齢者の甲状腺機能低下症の過剰治療を見直す機会」として共有する。患者説明では「年齢とともに必要量が減ることがあり、定期的な見直しが推奨される」と伝え、中止後はTSHを6–12週、その後3–6か月ごとにモニタリングする方針を共有する。",
+   "why": "2026年4月公表のJAMA論文で、内分泌診療で頻繁に遭遇する課題（高齢者のレボチロキシン継続妥当性）に直接答えるものである。低用量例の高い中止成功率は明日からの処方判断に応用可能で、deprescribing（処方解除）の議論を後押しする。"
+  },
+  {
+   "title": "Retatrutide in Obesity and Knee Osteoarthritis (TRIUMPH-4)",
+   "journal": "Eli Lilly Press（NEJM/Lancet掲載予定）",
+   "design": "Phase 3 RCT",
+   "basis": "不明",
+   "one": "GLP-1/GIP/グルカゴン3重作動薬レタトルチドが12mgで68週時に体重平均−28.7%、WOMAC疼痛スコアを最大75.8%改善した。肥満＋膝関節症の併存例における新たな治療選択肢となる。"
+  },
+  {
+   "title": "Tirzepatide for Obesity Treatment and Diabetes Prevention (SURMOUNT-1 long-term)",
+   "journal": "NEJM",
+   "design": "Phase 3 RCT",
+   "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2410819",
+   "basis": "不明",
+   "one": "肥満＋前糖尿病でチルゼパチドを176週投与、糖尿病発症率1.3% vs プラセボ13.3%（HR 0.07）。中止17週後でも2.4% vs 13.7%（HR 0.12）と効果が持続した。糖尿病一次予防のための薬物療法の根拠を提供。"
+  },
+  {
+   "title": "Once-Monthly Maridebart Cafraglutide for Obesity (MariTide Phase 2)",
+   "journal": "NEJM",
+   "design": "Phase 2 RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2504214",
+   "basis": "不明",
+   "one": "月1回投与のGLP-1作動/GIP拮抗ペプチド−抗体結合薬MariTide（140/280/420mg）で52週時に体重−12.3%〜−16.2%、糖尿病合併群では−8.4%〜−12.3%、HbA1c −1.2〜−1.6%を達成した。注射頻度低減による服薬負担軽減の可能性。"
+  },
+  {
+   "title": "Efruxifermin in Compensated Liver Cirrhosis Caused by MASH (SYMMETRY)",
+   "journal": "NEJM",
+   "design": "Phase 2b RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2502242",
+   "basis": "不明",
+   "one": "FGF21アナログ・エフルキシフェルミン50mgがMASH代償性肝硬変例で96週時に29%が線維化改善（プラセボ11%）、39%で肝硬変の逆転が認められた。36週時の主要評価項目は未達だが96週時の結果は今後の治療開発に重要な示唆を与える。"
+  },
+  {
+   "title": "Lepodisiran for Lipoprotein(a) Reduction (ALPACA)",
+   "journal": "NEJM",
+   "design": "Phase 2 RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2415818",
+   "basis": "不明",
+   "one": "長時間作用型siRNAレポジシランの単回400mg投与でLp(a)が180日時94%減少、360日時でも90%以上の減少を維持した。Lp(a)関連心血管リスクへの新規アプローチとしてACCLAIM-Lp(a) Phase 3 CVOT進行中である。"
+  },
+  {
+   "title": "Phase 2a Study of Baxdrostat in Primary Aldosteronism (SPARK)",
+   "journal": "NEJM (Letter)",
+   "design": "Phase 2a",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2508629",
+   "basis": "不明",
+   "one": "原発性アルドステロン症15例にアルドステロン合成酵素阻害薬バクスドロスタットを投与、高血圧・アルドステロン過剰・低カリウム血症が改善したが15例中5例が高カリウム血症・腎機能障害で中止した。片側/両側病変の鑑別不足や腎安全性に関する課題が指摘されている。"
+  },
+  {
+   "title": "Future of once-weekly insulins in type 2 diabetes: efficacy and safety (Review)",
+   "journal": "The Lancet",
+   "design": "Review",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)01098-0/abstract",
+   "basis": "不明",
+   "one": "週1回インスリン（イコデック、エフシトラ）の主要試験（ONWARDS、QWINTプログラム）の有効性・低血糖リスクを総括し、今後の臨床実装の課題と展望を整理した。インスリン導入の障壁低減に向けた知見をまとめる。"
+  }
+ ]
+}

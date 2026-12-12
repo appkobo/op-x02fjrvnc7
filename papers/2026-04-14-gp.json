@@ -1,0 +1,48 @@
+{
+ "field": "gp",
+ "week": "2026-04-14",
+ "items": [
+  {
+   "title": "Electronic Health Record Intervention and Deprescribing for Older Adults: A Randomized Clinical Trial",
+   "jt": "EHR介入は高齢者の不適切処方を減らせるか",
+   "journal": "JAMA",
+   "ym": "2026年初頭",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "EHRナッジ介入で高齢者のPIM中止が促進。",
+   "points": "システム的減薬推進の実装モデル。"
+  },
+  {
+   "title": "INTE-COMM",
+   "journal": "Lancet",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "HIV・DM・HTN統合コミュニティケアは施設ケアと同等。",
+   "points": "慢性疾患統合管理の地域モデル。"
+  },
+  {
+   "title": "SDH-EHR Tool",
+   "journal": "Ann Fam Med",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "EHR統合社会的リスクツールで血圧コントロール改善。",
+   "points": "SDH介入を診療フローに組み込むモデル。"
+  },
+  {
+   "title": "Calprotectin Pediatric Referral",
+   "journal": "BJGP",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "糞便カルプロテクチンで小児紹介を最適化。",
+   "points": "非侵襲的バイオマーカーによる振り分け。"
+  },
+  {
+   "title": "Skill-mix & Trust",
+   "journal": "BJGP",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "役職不明な診察は信頼を最大80%低下させる。",
+   "points": "多職種診療では役割明示が必須。"
+  }
+ ]
+}

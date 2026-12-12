@@ -1,0 +1,92 @@
+{
+ "field": "gp",
+ "week": "2026-07-14",
+ "items": [
+  {
+   "title": "Effectiveness of Nonpharmacologic Treatments for Chronic Low Back Pain: A Sequential, Multiple-Assignment, Randomized Trial",
+   "jt": "慢性腰痛、まず理学療法から始めても差はわずか",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年4月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "PT先行はCBT先行より機能がわずか良好だがMCID未満、切替・追加の上乗せも乏しい",
+   "points": "患者の好みで開始してよい。過度な期待を避ける説明に活用"
+  },
+  {
+   "title": "Expanding Technology-Enabled, Nurse-Delivered Chronic Disease Care: A Pragmatic, Randomized, Effectiveness-Implementation Trial（EXTEND）",
+   "jt": "看護師主導の包括的遠隔医療、自己モニタリングを大きく上回らず",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年6月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "包括的遠隔医療は自己モニタリングを有意に上回らず",
+   "points": "手厚い介入＝上乗せとは限らない。実装文脈を重視"
+  },
+  {
+   "title": "Rapid Evaluation of Artificial Intelligence Technology Used for Ambient Dictation in Primary Care: Comparing the Quality of Documentation of Artificial Intelligence–Generated and Human-Produced Clinical Notes",
+   "jt": "AIスクライブの診療記録、現状では人間に及ばず",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年4月",
+   "design": "その他",
+   "basis": "不明",
+   "one": "全指標で人間が上回り、AIは下書き止まり",
+   "points": "AI記録は必ずレビュー・修正前提で運用"
+  },
+  {
+   "title": "GP-患者関係の継続性と緊急入院・医療費（オランダ48診療所・10万450名の解析）",
+   "journal": "Annals of Family Medicine",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "同一診療所への5年超の登録は緊急入院のオッズが9〜21%低く、医療費も17〜28%低い",
+   "points": "関係の「継続期間」自体が転帰改善と関連。かかりつけ機能の価値を定量的に裏づける"
+  },
+  {
+   "title": "Effect of Continuity of Care on Emergency Care and Hospital Admissions Among Patients Receiving Home-Based Care: A Population-Based Cohort Study",
+   "journal": "Annals of Family Medicine 24(1)",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "在宅療養（平均88.5歳）で4回中3回以上同一GPが診ると救急受診が約39%低い",
+   "points": "フレイルな在宅高齢者でも継続性が救急・入院抑制と関連。訪問診療の主治医制の意義を支持"
+  },
+  {
+   "title": "Genotype-Guided Antidepressant Prescribing for Patients With Depression: A Randomized Clinical Trial（ADOPT-PGx）",
+   "journal": "JAMA Network Open",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "遺伝子型ガイド下のSSRI処方は3か月時の症状改善では差がないが、6か月の寛解率は高かった",
+   "points": "薬理遺伝学的処方の効果は限定的かつ遅発的。ルーチン導入を推奨するには時期尚早"
+  },
+  {
+   "title": "Comparative Effectiveness of Tirzepatide vs Dulaglutide or Semaglutide on Major Cardiovascular Events in Type 2 Diabetes and CVD",
+   "journal": "Diabetes Care 49(5)",
+   "design": "観察研究",
+   "basis": "不明",
+   "one": "T2D＋ASCVD患者でチルゼパチドは主要心血管イベントがGLP-1受容体作動薬と同等〜良好の傾向",
+   "points": "心血管高リスク例での薬剤選択の参考。ただし観察研究であり残余交絡に注意"
+  },
+  {
+   "title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
+   "journal": "CA: A Cancer Journal for Clinicians",
+   "design": "ガイドライン",
+   "basis": "不明",
+   "one": "血液検査を含む複数の選択肢提示で受診率向上。未受診者への代替手段として位置づけ",
+   "points": "選択肢を広げることが受診率改善の鍵。検診の入り口を増やす実務的示唆"
+  },
+  {
+   "title": "Association Between Loneliness and Patient Experience in a Primary Health Care Setting",
+   "journal": "Annals of Family Medicine 24(2)",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "孤独感は患者体験の悪化と関連（オンタリオ州2,673名）。3項目UCLA尺度でのスクリーニングを提案",
+   "points": "孤独を「臨床的優先課題」として捉える契機。簡便な尺度で拾い上げが可能"
+  },
+  {
+   "title": "Fast Antimicrobial Susceptibility Testing for Gram-Negative Bacteremia（FAST試験）",
+   "journal": "JAMA",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "迅速薬剤感受性検査で適正抗菌薬への到達を早める戦略を検証",
+   "points": "抗菌薬適正使用（AST）に資する。入院診療での早期de-escalationに示唆（PCへの直接性は限定的）"
+  }
+ ]
+}

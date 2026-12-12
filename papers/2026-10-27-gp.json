@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-10-27",
+ "items": [
+  {
+   "title": "A Pharmacist Consultant Service for Deprescribing Opioids and Benzodiazepines in Older Adults: A Cluster Randomized Trial",
+   "jt": "薬剤師の助言送付だけでは減薬は進まない",
+   "journal": "JAMA Network Open",
+   "ym": "2026年2月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2845574",
+   "basis": "不明",
+   "one": "高齢者の長期オピオイド・ベンゾジアゼピン処方に対し、中央の薬剤師が減量助言を処方医へ送るクラスターRCT。主要評価項目の用量減少は対照と有意差なし。",
+   "points": "処方医への助言送付のみでは減薬が進みにくいことを示す。患者への働きかけや継続的な支援を組み合わせた介入設計が必要である。"
+  },
+  {
+   "title": "Medicare Advantage and Type 2 Diabetes Outcomes",
+   "jt": "メディケア・アドバンテージは糖尿病転帰を改善せず",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年10月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2852477",
+   "basis": "不明",
+   "one": "保健センターの2型糖尿病患者34,648人で、Medicare AdvantageとOriginal Medicareを標的試験模倣で比較。HbA1c、血圧、LDL、社会的ニーズのいずれも差がなかった。",
+   "points": "保険設計の違いが糖尿病の臨床転帰に直結しないことを示す。医療費の増加に見合う成果を、制度側が検証する必要がある。"
+  },
+  {
+   "title": "A Conversation Tool to Enhance Care for People With Type 2 Diabetes: The QBSafe Cluster Randomized Clinical Trial",
+   "jt": "会話カードは血糖を変えず、服薬継続だけが改善",
+   "journal": "JAMA Network Open",
+   "ym": "2026年10月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855477",
+   "basis": "不明",
+   "one": "HbA1c 8%超の2型糖尿病患者に、患者の関心事を引き出す14枚の会話カードを使うクラスターRCT。病気の生活への影響もHbA1cも有意差なし、服薬継続率のみ改善した。",
+   "points": "患者の優先事項を聞くツールだけでは転帰は変わらず、臨床医への支援や診療の仕組みとの組み合わせが必要である。診察の満足度は臨床医側で上がった。"
+  },
+  {
+   "title": "Dual Health and Economic Burden of Multimorbidity in Aging Populations",
+   "journal": "JAMA Network Open",
+   "ym": "2026年10月",
+   "design": "観察研究",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855576",
+   "basis": "不明",
+   "one": "60歳以上の多疾患併存の障害負担と経済損失を204か国で推定。2023年の損失は約3,633億ドルで、障害負担の伸びより経済損失の伸びが大きかった。",
+   "points": "変形性関節症と認知症・不安などの組み合わせが負担の大きい。併存疾患の組み合わせで優先順位を考える根拠になるが、モデル推定である点に注意する。"
+  },
+  {
+   "title": "Anticoagulation Outcomes in Nursing Home Residents With Atrial Fibrillation and ADL Disability",
+   "journal": "JAMA Network Open",
+   "ym": "2026年10月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854830",
+   "basis": "不明",
+   "one": "ADL障害のある施設入所者の心房細動26,940人で、抗凝固薬は脳梗塞を約半減させる一方、大出血は増えた。アピキサバンのみ脳卒中と大出血の複合が非有意であった。",
+   "points": "高齢で要介護の患者では抗凝固療法の利益と出血リスクが拮抗する。使う場合はアピキサバンが相対的に有利で、共有意思決定が重要である。"
+  },
+  {
+   "title": "Fecal Immunochemical Test Outreach for Colorectal Cancer Screening in Community Health Centers: A Randomized Clinical Trial",
+   "journal": "JAMA Network Open",
+   "ym": "2026年10月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855574",
+   "basis": "不明",
+   "one": "FQHC 16施設で郵送FIT勧奨のクラスターRCT。2年目までは受診率が高かったが、3年目の主要評価項目は2.9ポイント差で有意差なし。",
+   "points": "郵送FITは短期的な受診率を上げるが、効果の持続には繰り返しの勧奨と主治医との連携が必要である。"
+  },
+  {
+   "title": "Continuous Glucose Monitoring and Long-Term Glycemic and Kidney Outcomes",
+   "journal": "JAMA Network Open",
+   "ym": "2026年10月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854930",
+   "basis": "不明",
+   "one": "2型糖尿病でCGMを開始した人は3年後のHbA1cが0.75ポイント低く、UACRも低かった。標的試験模倣の観察研究で、脱落が多い。",
+   "points": "CGMの長期的な血糖・腎アウトカム改善を示唆するが、観察研究でありRCTでの確認が必要である。HbA1c高値や低血糖歴のある患者での検討に使える。"
+  },
+  {
+   "title": "Smoking Cessation Duration and Diabetic Microvascular Complications",
+   "journal": "JAMA Network Open",
+   "ym": "2026年10月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854759",
+   "basis": "不明",
+   "one": "新規2型糖尿病209,698人の韓国全国コホート。禁煙6〜7年以上で細小血管合併症のリスクが低下し、短期の禁煙では差が乏しかった。",
+   "points": "禁煙の効果は時間をかけて現れるため、糖尿病患者には短期で効果が出ないことを伝えて継続を支える。女性での推定は不安定である。"
+  },
+  {
+   "title": "Out-of-Pocket Costs for Chronic Illness Management in High-Deductible Health Plans",
+   "journal": "JAMA Network Open",
+   "ym": "2026年10月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855261",
+   "basis": "不明",
+   "one": "糖尿病・高血圧の推奨診療を受けた539,590人で、高自己負担型保険の年間自己負担額は非加入型の約1.6〜2.4倍（約64〜86ドル高い）であった。",
+   "points": "自己負担の増加は受診や服薬の抑制につながりうる。日本の高額療養費や負担割合の議論でも、慢性疾患の継続診療への影響を考える材料になる。"
+  },
+  {
+   "title": "Low Daily Protein Intake and Risk of Kidney Failure and Mortality in Chronic Kidney Disease",
+   "journal": "JAMA Network Open",
+   "ym": "2026年10月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2855702",
+   "basis": "不明",
+   "one": "KNOW-CKD（1,861人）で、1日蛋白摂取0.6 g/kg未満は1.2 g/kg以上に比べ腎代替療法導入が1.42倍、死亡が2.17倍であった。",
+   "points": "過度な蛋白制限が転帰を悪化させうることを示唆する。低蛋白食を指導する際は栄養状態の評価が必要だが、観察研究で因果は断定できない。"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "field": "endo",
+ "week": "2026-07-27",
+ "items": [
+  {
+   "title": "Efficacy and safety of retatrutide, a GIP, GLP-1, and glucagon receptor agonist, in people with type 2 diabetes and inadequate glycaemic control with diet and exercise (TRANSCEND-T2D-1): a double-blind, randomised, phase 3 trial",
+   "journal": "The Lancet",
+   "ym": "2026年",
+   "design": "第3相 二重盲検ランダム化比較試験（RCT）",
+   "authors": "Bajaj HS, ほか",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00967-0/abstract",
+   "basis": "不明",
+   "one": "GIP・GLP-1・グルカゴンの3受容体に作用するretatrutideが、食事・運動療法のみでコントロール不良の2型糖尿病で、HbA1cを最大約2.0%低下させ、体重も最大約15%減少させた。単剤としては非常に強力な血糖・体重改善効果である。",
+   "sum": [
+    [
+     "研究背景",
+     "retatrutideはGIP/GLP-1/グルカゴンの3つの受容体作動薬（いわゆるトリプルアゴニスト）であり、第2相までに強力な減量効果が示されていたが、2型糖尿病を対象とした第3相の血糖アウトカムは未確立であった。"
+    ],
+    [
+     "デザイン",
+     "40週間の二重盲検プラセボ対照RCT。"
+    ],
+    [
+     "対象患者",
+     "食事・運動療法のみで血糖コントロール不良の2型糖尿病患者537例。"
+    ],
+    [
+     "介入／比較",
+     "週1回のretatrutide 4mg・9mg・12mg、またはプラセボに1:1:1:1で割付。"
+    ],
+    [
+     "主要評価項目",
+     "40週時のHbA1c変化。"
+    ],
+    [
+     "主な結果",
+     "HbA1cは4/9/12mgでそれぞれ約−1.7／−2.0／−1.9%、プラセボは−0.8%で、全用量が優越性を達成した。体重は約−11.5〜−15.3%（プラセボ−2.6%）。有害事象は悪心（16〜27%）、下痢（19〜26%）、嘔吐（15〜18%）と、消化器症状が用量依存性に多かった。"
+    ]
+   ],
+   "points": "・単剤で1回の介入としては最大級の血糖低下と減量を同時に達成しており、肥満合併2型糖尿病の治療選択肢を広げうる。 ・グルカゴン受容体作動を併せ持つため、エネルギー消費の増加を介した減量が期待される一方、脂質・肝への影響や血糖への相反作用に注意が必要である。",
+   "limits": "・40週と比較的短期で、心血管・腎アウトカムや長期安全性は本試験では評価されていない。 ・対象が薬物治療歴のない比較的早期の患者であり、既存の多剤併用例への外挿は慎重にすべきである。 ・実薬対照（既存GLP-1やチルゼパチド）との直接比較ではない。",
+   "memo": "・明日からの診療: 現時点で本邦未承認であり日常処方には影響しないが、「トリプルアゴニストが第3相で2型糖尿病に有効」という位置づけを押さえておく。 ・カンファレンス: GLP-1／GIP-GLP-1（チルゼパチド）に続く次世代薬として、作用機序の違いと消化器有害事象の頻度を共有する価値がある。 ・患者説明: 強力な減量が見込める一方、悪心・嘔吐などの消化器症状が出やすい点を丁寧に説明する枠組みとして参考になる。",
+   "why": "肥満合併2型糖尿病という日常診療の中核テーマで、研究デザインが強く（第3相RCT）、今後の治療体系を変えうる新規クラスの重要データであるため。"
+  },
+  {
+   "title": "Once-weekly semaglutide 7·2 mg in adults with obesity (STEP UP): a randomised, controlled, phase 3b trial",
+   "journal": "The Lancet Diabetes & Endocrinology",
+   "ym": "2025〜2026年",
+   "design": "第3b相 ランダム化比較試験（実薬・プラセボ対照）",
+   "authors": "STEP UP試験グループ",
+   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(25)00226-8/abstract",
+   "basis": "不明",
+   "one": "セマグルチドの高用量7.2mgは、従来承認用量の2.4mgよりもさらに強い減量効果を示し、72週で平均約18.7%の体重減少を達成した。用量を上げることで肥満治療の到達点をさらに引き上げられる可能性を示す。",
+   "sum": [
+    [
+     "研究背景",
+     "セマグルチド2.4mgは肥満症治療の標準の一つだが、より高用量で追加のベネフィットが得られるかは不明であった。"
+    ],
+    [
+     "デザイン",
+     "11か国・95施設での72週間、実薬（2.4mg）およびプラセボ対照の第3b相RCT。"
+    ],
+    [
+     "対象患者",
+     "糖尿病を伴わないBMI 30kg/m²以上の成人。"
+    ],
+    [
+     "介入／比較",
+     "週1回セマグルチド7.2mg、2.4mg、またはプラセボ（いずれも生活習慣介入併用）。"
+    ],
+    [
+     "主要評価項目",
+     "72週時の体重変化率。"
+    ],
+    [
+     "主な結果",
+     "体重変化は7.2mgで約−18.7%、2.4mgで約−15.6%、プラセボで約−3.9%。7.2mg群の約半数が20%以上、約3分の1が25%以上の減量を達成した。腹囲・血圧・血糖・脂質も改善した。"
+    ]
+   ],
+   "points": "・GLP-1受容体作動薬の「用量を上げるほど減量が増える」という用量反応性を大規模に確認した。 ・25%以上の減量は外科手術に迫る水準であり、薬物療法単独での到達域が広がった。",
+   "limits": "・7.2mgと2.4mgの差（約3%ポイント）は統計的に有意だが、臨床的意義の大きさは個々の患者背景で評価すべきである。 ・消化器有害事象や中止率など、用量増加に伴う忍容性の詳細に留意が必要である。 ・糖尿病非合併例が対象で、心血管アウトカムは本試験では評価されていない。",
+   "memo": "・明日からの診療: 本邦の承認用量とは異なるため即時の処方変更にはつながらないが、増量による上乗せ効果の見込みを理解しておく。 ・カンファレンス: 減量目標（例:15%か20%以上か）に応じた用量戦略を議論する材料になる。 ・患者説明: 「増量でさらに減量が期待できるが、消化器症状も増えうる」というトレードオフを説明する枠組みとして有用である。",
+   "why": "最重点テーマである肥満症で、承認薬の高用量化という実装可能性の高いテーマを扱い、実臨床の減量目標設定に直結するため。"
+  },
+  {
+   "title": "Efficacy and safety of oral semaglutide 14 mg (flexible dose) in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two phase 3, randomised, placebo-controlled trials",
+   "journal": "The Lancet",
+   "ym": "2026年",
+   "design": "第3相 ランダム化プラセボ対照試験（2試験）",
+   "authors": "EVOKE／EVOKE+試験グループ",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00459-9/fulltext",
+   "basis": "不明",
+   "one": "早期アルツハイマー病に対する経口セマグルチドは、認知・機能の悪化を遅らせられなかった（主要評価項目は達成せず）。炎症マーカーは低下したが臨床的ベネフィットには結びつかず、GLP-1の抗認知症効果への期待に歯止めをかける重要な陰性試験である。",
+   "sum": [
+    [
+     "研究背景",
+     "観察研究などでGLP-1受容体作動薬使用者の認知症リスク低下が示唆され、抗炎症・神経保護作用が期待されていた。"
+    ],
+    [
+     "デザイン",
+     "2つの第3相二重盲検プラセボ対照RCT（EVOKE、EVOKE+）。"
+    ],
+    [
+     "対象患者",
+     "アミロイド陽性が確認された55〜85歳の軽度認知障害または軽度認知症のアルツハイマー病患者、合計約3808例。"
+    ],
+    [
+     "介入／比較",
+     "経口セマグルチド14mg（フレキシブル用量）またはプラセボ。"
+    ],
+    [
+     "主要評価項目",
+     "認知・機能の臨床的進行（CDR-SBなど）。"
+    ],
+    [
+     "主な結果",
+     "セマグルチド群でCRPが約30%低下するなど炎症指標は改善したものの、臨床的進行の抑制は認められなかった。安全性は他適応と同様であった。"
+    ]
+   ],
+   "points": "・「代謝改善・抗炎症＝認知症予防」という単純な図式は成立しないことを、大規模第3相で明確に示した。 ・認知症予防・治療を目的としたGLP-1受容体作動薬の適応外使用は、現時点で支持されない。",
+   "limits": "・早期症候性アルツハイマー病が対象で、無症候期や他の認知症病型への一般化はできない。 ・追跡期間内での評価であり、より長期の効果や特定サブグループでの反応は今後の検討課題である。",
+   "memo": "・明日からの診療: 糖尿病・肥満患者に「認知症予防のために」とGLP-1薬を推奨する根拠にはならない旨を、質問された際に説明できるようにしておく。 ・カンファレンス: 陽性の観察研究と陰性のRCTの乖離（交絡・逆因果）を学ぶ好例として共有する。 ・患者説明: 減量・血糖改善の効果と、認知症予防効果は別問題であることを整理して伝える。",
+   "why": "臨床的関心が高いGLP-1のプレイオトロピー（多面的効果）に関して、質の高い大規模RCTが誇大な期待を明確に否定した点で、実践への影響とエビデンス理解の両面で重要なため。"
+  },
+  {
+   "title": "Continuous glucose monitoring versus self-monitoring of blood glucose in individuals with type 2 diabetes（RCT）",
+   "journal": "Lancet Diabetes & Endocrinol",
+   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00076-8/fulltext",
+   "basis": "不明",
+   "one": "基礎インスリン使用の2型糖尿病で、リアルタイムCGMがSMBGより血糖コントロールを改善した。オープンラベルである点は割り引く必要があるが、実装可能性が高い知見。"
+  },
+  {
+   "title": "Fasting vs Nonfasting, Dose-adjusted Levothyroxine Ingestion in Hypothyroidism: A Randomized Clinical Trial",
+   "journal": "J Clin Endocrinol Metab",
+   "url": "https://academic.oup.com/jcem/article/111/4/938/8402242",
+   "basis": "不明",
+   "one": "用量調整を許せば、空腹時／非空腹時のいずれの内服でも甲状腺機能が保てることを示唆。服薬タイミングに縛られない柔軟な指導につながりうる。単施設・比較的小規模の可能性に留意。"
+  },
+  {
+   "title": "3 months vs 12 months of romosozumab for postmenopausal osteoporosis (LIDA)",
+   "journal": "The Lancet",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41621431/",
+   "basis": "不明",
+   "one": "3か月投与が12か月投与に対し1年後の股関節BMD増加で非劣性。ただし約50例と小規模・単施設・BMIサロゲート評価であり、骨折抑制の証明ではない点に注意。"
+  },
+  {
+   "title": "Retatrutide for Obesity (TRIUMPH-1)",
+   "journal": "速報／2026（査読付き本論文は未公表）",
+   "url": "https://www.hcplive.com/view/triumph-1-retatrutide-substantially-lowers-weight-bmi-in-patients-with-obesity-or-overweight",
+   "basis": "不明",
+   "one": "80週・2339例で最大約28%の減量、45%が30%以上減量。極めて強力だが、現時点はトップライン発表であり、確定的評価は本論文公表後とすべき。"
+  },
+  {
+   "title": "International real-world study on osilodrostat efficacy and safety in adrenal Cushing syndrome",
+   "journal": "J Clin Endocrinol Metab",
+   "url": "https://academic.oup.com/jcem/advance-article/doi/10.1210/clinem/dgag115/8519556",
+   "basis": "不明",
+   "one": "データの乏しかった副腎性クッシング症候群でのオシロドロスタットの有効性・安全性を実臨床で示した。観察研究であり、適応・用量調整の一般化には限界がある。"
+  },
+  {
+   "title": "Efficacy and safety of the biased GLP-1 receptor agonist ecnoglutide in adults with overweight or obesity（第3相RCT）",
+   "journal": "Lancet Diabetes & Endocrinol",
+   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(25)00141-X/abstract",
+   "basis": "不明",
+   "one": "cAMPバイアス型GLP-1類似体エクノグルチドがプラセボより有意な減量を示した。新規GLP-1薬の選択肢を増やすが、既存薬との直接比較や長期成績は今後の課題。"
+  },
+  {
+   "title": "Beyond weight loss: multisystem benefits of obesity medications（総説）",
+   "journal": "Lancet Diabetes & Endocrinol",
+   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00100-2/abstract",
+   "basis": "不明",
+   "one": "抗肥満薬の心・腎・肝・睡眠時無呼吸など多臓器ベネフィットを整理した総説。エビデンスの強弱が領域で異なる点を踏まえて読む必要がある。"
+  }
+ ]
+}

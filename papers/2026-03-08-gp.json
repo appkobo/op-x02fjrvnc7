@@ -1,0 +1,92 @@
+{
+ "field": "gp",
+ "week": "2026-03-08",
+ "items": [
+  {
+   "title": "Optimising polypharmacy management in primary care through general practitioner−pharmacist collaboration, informatics, and enhancing clinician engagement: the IMPPP cluster-randomised trial",
+   "jt": "ポリファーマシーへの複雑な介入は不適切処方を減らさない：英国プライマリケアでの大規模クラスターRCT",
+   "journal": "The Lancet Healthy Longevity",
+   "ym": "2025年10月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "ポリファーマシーへの複雑な介入はPIPを減らさなかったが、患者の治療負担感は改善した。",
+   "points": "処方数削減だけでなく、患者との対話と負担感軽減というプロセスも重要。"
+  },
+  {
+   "title": "Nudges to Clinicians and Patients for Influenza Vaccines During Visits: The BE IMMUNE Randomized Clinical Trial",
+   "jt": "受診時のナッジでインフルエンザワクチン接種率は向上する：米国プライマリケアでの大規模RCT",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年3月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "患者・臨床医への多角的ナッジで、インフルエンザワクチン接種率が5.1%向上した。",
+   "points": "システムの力（デフォルト設定など）で予防医療の質を向上できる可能性。"
+  },
+  {
+   "title": "Risk for Cancer With Glucagon-Like Peptide-1 Receptor Agonists and Dual Agonists: A Systematic Review and Meta-analysis",
+   "jt": "GLP-1受容体作動薬は、短期的ながんリスクを増加させない：システマティックレビュー＆メタアナリシス",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年2月",
+   "design": "SR/メタ解析",
+   "basis": "不明",
+   "one": "GLP-1RAは、短期的ながんリスク（甲状腺・膵臓がん等）を増加させない。",
+   "points": "患者への安全性説明の根拠となるが、長期的な安全性はまだ不明と伝える必要あり。"
+  },
+  {
+   "title": "Mobile chat messaging for smoking relapse prevention: a randomized clinical trial",
+   "journal": "JAMA Internal Medicine",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "禁煙成功者へのチャットメッセージ介入は、通常のテキストメッセージより6ヶ月後の禁煙継続率を30%向上させた。",
+   "points": "低コストでスケーラブルな禁煙維持支援策として有望。プライマリケアでのフォローアップに応用可能。"
+  },
+  {
+   "title": "How decontextualised risk information affects clinicians’ understanding of risk and uncertainty in primary care diagnosis: a qualitative study of clinical vignettes",
+   "journal": "British Journal of General Practice",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "文脈から切り離されたリスク情報（例：他科からの検査依頼）は、GPの診断思考を支配し、過剰診療や防衛的医療につながる可能性がある。",
+   "points": "診断推論において、個別の検査結果やリスクスコアに振り回されず、患者全体の文脈で判断することの重要性を再認識させる。"
+  },
+  {
+   "title": "Diagnostic Follow-up of Positive Results on Low-Dose Computed Tomography Screening in the Medicare Population",
+   "journal": "Annals of Internal Medicine",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "肺がん検診（低線量CT）で陽性所見があった高齢者のうち、ガイドライン通りのフォローアップを受けていたのは約60%に留まった。",
+   "points": "検診の有効性は適切な事後フォローアップに依存する。検診後の患者フォローのシステム構築が課題。"
+  },
+  {
+   "title": "Implementing a medication review and deprescribing intervention for older people living with frailty and polypharmacy in general practice: a feasibility study (MODIFY)",
+   "journal": "British Journal of General Practice",
+   "design": "その他",
+   "basis": "不明",
+   "one": "フレイルとポリファーマシーを抱える高齢者への多職種による薬剤レビュー介入は、実施可能で、薬剤数を微減させ、患者・医療者双方に好評だった。",
+   "points": "複雑な高齢者への薬剤調整介入の現実的なモデルを提示。本研究の成功が、より大規模な試験への道を開く。"
+  },
+  {
+   "title": "Proactive deprescribing among older adults with polypharmacy: barriers and enablers",
+   "journal": "Annals of Family Medicine",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "高齢患者の減薬への態度は、薬への価値観や意思決定への参加意欲によって5つのタイプに分類できた。減薬への積極性は信頼関係に依存する。",
+   "points": "患者中心の減薬を進めるには、画一的なアプローチではなく、患者のタイプに応じた対話と関係構築が不可欠であることを示唆。"
+  },
+  {
+   "title": "Frailty, polypharmacy, and the case for pragmatic prescribing in primary care",
+   "journal": "The Lancet",
+   "design": "その他",
+   "basis": "不明",
+   "one": "フレイルを持つ高齢者では、厳格な疾患管理ガイドラインを画一的に適用するのではなく、より緩やかな目標を設定する「現実的な処方（pragmatic prescribing）」が必要であると提唱。",
+   "points": "Multimorbidity時代の処方の考え方を提示。特に中等度〜重度のフレイル患者では、処方の個別化が重要。"
+  },
+  {
+   "title": "The association between multimorbidity and diagnostic interval in symptomatic patients referred for suspected cancer: a cohort study",
+   "journal": "British Journal of General Practice",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "複数の併存疾患（multimorbidity）を持つ患者は、がんの診断に至るまでの時間（特にプライマリケアでの評価時間）が有意に長かった。",
+   "points": "症状が併存疾患によるものか、新たながんによるものか、診断の複雑性が診断遅延につながる可能性。Multimorbidity患者の非典型的症状に注意が必要。"
+  }
+ ]
+}

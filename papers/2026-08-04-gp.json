@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-08-04",
+ "items": [
+  {
+   "title": "Effect of Self-Sampling HPV DNA Testing on Cervical Cancer Screening in Singapore's Primary Care: Pragmatic Randomized Controlled Trial",
+   "jt": "HPV自己採取を「選べる」ようにするだけで受診率と高リスクHPV検出が増える",
+   "journal": "The Annals of Family Medicine",
+   "ym": "2026年7月",
+   "design": "RCT",
+   "url": "https://www.annfammed.org/content/24/4/291",
+   "basis": "不明",
+   "one": "医師採取のみの通常ケアに対し、自己採取HPV検査を選択肢として提示した群で子宮頸がん検診の受診率が42.8%→56.6%へ上昇し、高リスクHPV検出率も0.3%→3.1%へ有意に増加した。",
+   "points": "受診率が伸び悩む集団に対し、「自己採取という選択肢を提示する」こと自体が有効な介入になりうる。ただし低学歴層では受診しない傾向が残り、選択肢の提示だけでは格差は埋まらない点に注意が必要である。"
+  },
+  {
+   "title": "Automation Bias in Large Language Model-Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy: A Randomized Clinical Trial",
+   "jt": "AIリテラシー研修を受けた医師でも、間違ったLLM提案に引きずられる",
+   "journal": "NEJM AI",
+   "ym": "2026年5月",
+   "design": "RCT",
+   "url": "https://ai.nejm.org/doi/full/10.1056/AIoa2501001",
+   "basis": "不明",
+   "one": "20時間のAIリテラシー研修を受けた医師44名を無作為化し、誤ったLLM提案を受けた群の診断精度は73.3%と、正しい提案群の84.9%より調整後14.0ポイント低下した。",
+   "points": "AIを自由裁量で使う設定でも、研修済みの医師に自動化バイアスが生じる。AIリテラシー教育だけでは安全弁にならないことを示しており、臨床導入時には別の歯止めが必要だ。"
+  },
+  {
+   "title": "A Randomized Controlled Trial of Social Prescribing: Comparing a Comprehensive Navigation Model With Signposting",
+   "jt": "社会的処方は「情報を渡す」だけでは不十分で、伴走するナビゲーターが必要だ",
+   "journal": "The Annals of Family Medicine",
+   "ym": "2026年7月",
+   "design": "RCT",
+   "url": "https://www.annfammed.org/content/24/4/301",
+   "basis": "不明",
+   "one": "カナダ・オンタリオ州のRCTで、包括的・継続的なナビゲーション支援（ARC）は単なる情報提供（211ダイヤルへの案内）よりも必要な資源へのアクセス達成率を高めた（50.3% vs 35.8%）。",
+   "points": "社会的処方を導入する際、パンフレットや電話番号を渡すだけの「案内」では効果が限定的であり、人手を介した継続的伴走が必要だと示した。言語的マイノリティへの公平性改善も認められた。"
+  },
+  {
+   "title": "Diagnostic accuracy of computed tomography in patients with non-specific symptoms of cancer referred directly from general practice: a retrospective follow-up study",
+   "journal": "BJGP Open",
+   "ym": "2026年7月",
+   "design": "観察研究",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41193236/",
+   "basis": "不明",
+   "one": "デンマークの非特異的がん症状経路（NSSC-CPP）でGPから直接CTに紹介された248名を解析し、がんの有病率は21%、CTの感度85%・特異度87%・PPV 65%・NPV 96%であった。",
+   "points": "体重減少などの非特異的症状でCTを組む際、陰性なら相当程度がんを除外できる（NPV 96%）一方、陽性所見の1/3は假陽性となることを患者説明の際に意識しておく必要がある。"
+  },
+  {
+   "title": "Risk-Based vs Annual Breast Cancer Screening: The WISDOM Randomized Clinical Trial",
+   "journal": "JAMA",
+   "ym": "2026年3月",
+   "design": "RCT",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2842903",
+   "basis": "不明",
+   "one": "40〜74歳の女性28,372名をリスク層別化検診と年一回検診に無作為化し、中央追跡5.1年で進行がん（ⅧB以上）の発生はリスク層別化群21例 vs 年一回群31例と非劣性であった。",
+   "points": "一律の年齢ベース検診からリスクベースへの転換を支持する初の大規模RCTだが、生検率の削減は達成されておらず、死亡率での評価も未完であることに留意を要する。"
+  },
+  {
+   "title": "Low-Value Services and Longitudinal Knowledge Assessment Performance",
+   "journal": "JAMA Internal Medicine",
+   "ym": "2026年7月",
+   "design": "コホート",
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2851377",
+   "basis": "不明",
+   "one": "米国ABIMの縦断的知識評価（LKA）を受けた一般内科医7,089名とその担当するMedicare受給者89万人を解析し、知識スコア上位四分位の医師の患者は低価値ケアの受療率が低かった（28.6% vs 31.0%）。",
+   "points": "低価値ケアの削減は制度設計だけの問題ではなく、医師個人の臨床知識の維持とも関連する。ただし差は2.4ポイントと小さく、知識だけでは説明しきれない。"
+  },
+  {
+   "title": "Guidelines and tools to assess appropriateness of diuretic prescribing and aid deprescribing: a systematic review",
+   "journal": "The Lancet Healthy Longevity",
+   "ym": "2026年6月",
+   "design": "SR/メタ解析",
+   "url": "https://www.thelancet.com/journals/lanhl/article/PIIS2666-7568(26)00012-7/fulltext",
+   "basis": "不明",
+   "one": "利尿薬の不適切な長期使用と中止に関する41の資源（ガイドライン14、ツール27）を系統的に収集し、184の推奨を統合した。",
+   "points": "高齢者の利尿薬は電解質異常・腎機能低下・転倒の原因になりやすいが、漫然と継続されがちである。適応見直しの具体的な基準を一覧で参照できる点で実務的価値が高い。"
+  },
+  {
+   "title": "Naturalistic Decision-Making Patterns in Cardiometabolic Multimorbidity Self-Care: A Qualitative Study",
+   "journal": "The Annals of Family Medicine",
+   "ym": "2026年7月",
+   "design": "横断/質的",
+   "url": "https://www.annfammed.org/content/24/4/311",
+   "basis": "不明",
+   "one": "心血管代謝疾患を複数抱える患者が日常のセルフケアでどのように優先順位をつけているかを、自然主義的意思決定理論の枠組みで質的に記述した。",
+   "points": "患者は教科書的な最適化ではなく、過去の経験と目の前の状況に合わせたヒューリスティックで判断している。服薬アドヒアランス不良を「理解不足」と見なす前に、患者なりの優先順位を聞く姿勢が重要だ。"
+  },
+  {
+   "title": "Handheld Cardiac Ultrasound Guided by Artificial Intelligence to Detect Heart Failure Across Primary Care",
+   "journal": "The Annals of Family Medicine",
+   "ym": "2026年7月",
+   "design": "その他",
+   "url": "https://www.annfammed.org/content/24/4/376",
+   "basis": "不明",
+   "one": "AIガイド付きポータブル心エコーをプライマリケアに導入し、専門的なエコー訓練を受けていない医師でも心不全の拾い上げが可能であったと報告した実装報告である。",
+   "points": "息切れや浮腫の鑑別で、外来場面での初期トリアージ手段としての可能性を示す。ただし小規模な実装報告であり、診断精度の厳密な検証は今後の課題だ。"
+  },
+  {
+   "title": "Physician Experiences in Health System-Owned Practices and Independent Practices: Insights From Interviews With Primary Care Physicians",
+   "journal": "The Annals of Family Medicine",
+   "ym": "2026年7月",
+   "design": "横断/質的",
+   "url": "https://www.annfammed.org/content/24/4/329",
+   "basis": "不明",
+   "one": "医療システムに買収された診療所と独立診療所のプライマリケア医へのインタビューから、資源・裁量権・業務負担のトレードオフを描出した。",
+   "points": "組織形態の選択が診療の自由度とバーンアウトに直結する。日本でも医療法人の集約化が進むなか、キャリア選択の参考になる。"
+  }
+ ]
+}

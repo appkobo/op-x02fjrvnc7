@@ -1,0 +1,120 @@
+{
+ "field": "endo",
+ "week": "2026-06-29",
+ "items": [
+  {
+   "title": "Efficacy and safety of once-daily oral orforglipron compared with oral semaglutide in adults with type 2 diabetes (ACHIEVE-3): a multinational, multicentre, non-inferiority, open-label, randomised, phase 3 trial",
+   "jt": "経口GLP-1作動薬オルフォルグリプロンが経口セマグルチドに対し優越性（ACHIEVE-3）",
+   "journal": "The Lancet",
+   "ym": "2026年（オンライン公開）",
+   "design": "第3相 多施設 非劣性 非盲検 ランダム化比較試験",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00202-3/abstract",
+   "basis": "不明",
+   "one": "食事・水分の制限が不要な経口小分子GLP-1作動薬オルフォルグリプロンが、メトホルミン治療下でコントロール不良の2型糖尿病において、経口セマグルチドに対しHbA1cと体重の両面で非劣性のみならず優越性を示した初の頭頭比較試験である。",
+   "sum": [
+    [
+     "概要",
+     "背景として、経口GLP-1作動薬は注射忌避の患者にとって重要な選択肢だが、既存の経口セマグルチドは空腹時服用や水分制限といった煩雑さがある。オルフォルグリプロンはペプチドではなく小分子であり、こうした制限が不要である。デザインは52週間、4群（オルフォルグリプロン12mg・36mg、経口セマグルチド7mg・14mg）に1,698例を割り付けた非劣性・非盲検試験である。主要評価項目はHbA1cの変化であった。主な結果として、オルフォルグリプロン36mgはHbA1cを2.2%低下させ、経口セマグルチド14mgの1.4%低下を上回った。体重も36mg群で9.2%減少し、セマグルチド14mg群の5.3%減少を上回った。"
+    ]
+   ],
+   "points": "経口薬同士の直接比較で優越性が示されたことは、注射に抵抗のある2型糖尿病患者への治療選択に直接影響する。製剤上の利便性（食事・水分制限が不要）も実地診療でのアドヒアランス向上に寄与しうる。ただし有害事象による中止率はオルフォルグリプロンの方が高く（36mgで9.7%対セマグルチド14mgで4.9%）、消化器系有害事象の管理が課題となる。",
+   "limits": "非盲検デザインであり、患者・評価者のバイアスを完全には排除できない。心血管・腎アウトカムは評価しておらず、長期的な臓器保護効果は不明である。観察期間も52週間にとどまる。",
+   "memo": "明日からの診療：経口GLP-1作動薬という選択肢が現実味を帯びてきた。注射に抵抗がある患者への説明材料となる。カンファレンス：頭頭比較で優越性を示した点と、有害事象中止率の差を併せて吟味したい。患者説明：「飲み薬のGLP-1で、注射に近い効果が期待できる新薬の比較試験が出た」と伝えられる。なお本邦未承認である点には留意する。",
+   "why": "経口GLP-1作動薬同士の初の頭頭比較第3相RCTであり、肥満を伴う2型糖尿病の薬物選択に大きな影響を与えうる。最優先テーマである糖尿病・肥満症に直結する。"
+  },
+  {
+   "title": "Survodutide, a Glucagon and GLP-1 Receptor Dual Agonist, in Adults with Obesity (SYNCHRONIZE-1)",
+   "jt": "グルカゴン/GLP-1デュアル作動薬スルボデュチドが肥満症で有意な減量（SYNCHRONIZE-1）",
+   "journal": "The New England Journal of Medicine",
+   "ym": "2026年6月（オンライン公開）",
+   "design": "第3相 二重盲検 ランダム化 プラセボ対照試験",
+   "url": "https://www.boehringer-ingelheim.com/us/human-health/metabolic-diseases/results-phase-iii-synchronize-1-obesity-trial",
+   "basis": "不明",
+   "one": "グルカゴン受容体とGLP-1受容体に同時に作用するデュアル作動薬スルボデュチドが、2型糖尿病を伴わない肥満症の成人で最大16.6%の減量と肝脂肪・内臓脂肪の顕著な減少をもたらした。",
+   "sum": [
+    [
+     "概要",
+     "背景として、グルカゴン受容体の活性化はエネルギー消費の増加と肝脂肪低下に寄与する可能性があり、GLP-1作動作用との併用が注目されている。デザインは76週間、BMI30以上（または27以上かつ肥満関連合併症あり、2型糖尿病は除外）の725例を、スルボデュチド3.6mg、6.0mg、プラセボに1対1対1で割り付けた。主な結果として、体重はtreatment-policy推定で約−12.2〜−13.0%（プラセボ−5.4%）、efficacy推定で最大−16.6%（プラセボ−3.2%）であった。6.0mg群では28.5%が20%以上の減量を達成した。MRIサブスタディでは肝脂肪が63.1%、内臓脂肪が34.0%減少した一方、除脂肪量も9.8%減少した。"
+    ]
+   ],
+   "points": "デュアル作動薬は単剤GLP-1作動薬を上回る減量と、肝脂肪・内臓脂肪への選択的な効果が期待され、MASH（代謝機能障害関連脂肪肝炎）合併肥満への応用が見込まれる。一方で除脂肪量の減少（約9.8%）は、サルコペニア予防の観点から注意が必要である。",
+   "limits": "2型糖尿病患者は除外されており、糖尿病合併例への外挿はできない。心血管・腎アウトカムは未評価である。グルカゴン作動による心拍数上昇など長期の安全性データはさらなる検証を要する。",
+   "memo": "明日からの診療：肥満症治療薬の選択肢が単剤GLP-1からデュアル・トリプル作動薬へと広がりつつある。カンファレンス：減量効果だけでなく除脂肪量減少と臓器脂肪低下を併せて議論したい。患者説明：「2種類のホルモンに同時に働く新しい注射薬で、体重と肝臓の脂肪を減らす効果が確認された」と説明できる。本邦未承認である。",
+   "why": "NEJMに掲載されたデュアル作動薬の第3相RCTであり、最優先テーマの肥満症に直結する。次世代の抗肥満薬クラスの臨床エビデンスとして重要である。"
+  },
+  {
+   "title": "Deprescribing of Levothyroxine in Older Adults（高齢者におけるレボチロキシンの減処方に関する研究）",
+   "jt": "高齢者における低用量レボチロキシンの減量・中止の安全性（JAMA）",
+   "journal": "JAMA",
+   "ym": "2026年4月",
+   "design": "ランダム化 減処方（deprescribing）試験",
+   "authors": "Ravensberg AJ ほか",
+   "basis": "不明",
+   "one": "明確な治療適応のない高齢者では、低用量（50µg/日以下）のレボチロキシンを段階的に減量・中止しても、TSHと症状を6週間後にモニタリングすれば安全である可能性が示された。",
+   "sum": [
+    [
+     "概要",
+     "背景として、潜在性甲状腺機能低下症などで漫然と継続されているレボチロキシン処方は多いが、既存ガイドラインは中止の再評価を扱っていない。デザインは高齢者を対象に、低用量レボチロキシンの減量・中止の安全性と忍容性を検討した研究である。主な結果として、明確な適応のない低用量服用者では、段階的減量とその後（6週間後）のTSH・症状モニタリングを行えば、安全に減処方しうると報告された。"
+    ]
+   ],
+   "points": "ポリファーマシーの是正という観点で、高齢者の不要な甲状腺ホルモン処方の見直しに直接の根拠を与える。「一度始めたら一生」という慣習を再考する材料となる。減量後はTSHと症状の再評価が必須である。",
+   "limits": "顕性甲状腺機能低下症や高用量服用者には適用できない。観察期間が比較的短く、長期の心血管・骨アウトカムへの影響は明らかでない。減処方の対象選定には慎重さが求められる。",
+   "memo": "明日からの診療：適応の曖昧な低用量レボチロキシン継続例で、減量・中止を検討する選択肢が示された。カンファレンス：減処方の適応基準とモニタリング法を共有したい。患者説明：「甲状腺の薬を減らせる人もいる。やめる場合は段階的に減らし、6週間後に血液検査と症状を確認する」と説明できる。",
+   "why": "最優先テーマの甲状腺に直結し、日常診療で頻度の高いレボチロキシン処方の見直しに実践的な影響を与える。ポリファーマシー是正という現代的課題にも合致する。"
+  },
+  {
+   "title": "A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide (CORALreef Lipids)",
+   "journal": "NEJM",
+   "design": "第3相RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2511002",
+   "basis": "不明",
+   "one": "初の経口PCSK9阻害薬エンリシチド20mgが24週でLDL-Cを約55.8%低下させ、70.3%がLDL-C 70mg/dL未満かつ50%以上低下を達成。有害事象はプラセボと同等。注射不要のPCSK9阻害という新たな選択肢。"
+  },
+  {
+   "title": "Triple-Hormone-Receptor Agonist Retatrutide for Obesity (TRIUMPH-1)",
+   "journal": "ADA 2026発表／トップライン（査読付き論文は掲載準備中）",
+   "design": "第3相RCT",
+   "url": "https://www.pharmacytimes.com/view/retatrutide-delivers-bariatric-level-weight-loss-pivotal-phase-3-triumph-1-trial",
+   "basis": "不明",
+   "one": "GIP/GLP-1/グルカゴンのトリプル作動薬レタトルチド12mgが80週で平均28.3%の減量、45.3%が30%以上減量。104週延長で30.3%減。減量幅は外科手術に迫る水準。"
+  },
+  {
+   "title": "Efficacy and Safety of Palopegteriparatide in Adults With Hypoparathyroidism (PaTHway, 3年成績)",
+   "journal": "JCEM／ENDO 2026",
+   "design": "第3相RCT長期延長",
+   "basis": "不明",
+   "one": "1日1回投与のPTH補充薬パロペグテリパラチドが、26週で79%が活性型ビタミンD・高用量カルシウム不要で正常カルシウムを維持（プラセボ5%）。182週までeGFR安定、尿中カルシウム正常化。副甲状腺機能低下症治療を変えうる。"
+  },
+  {
+   "title": "Cardiovascular outcomes of semaglutide and tirzepatide in clinical practice",
+   "journal": "Nature Medicine",
+   "design": "Target trial emulation（大規模実臨床コホート）",
+   "url": "https://www.nature.com/articles/s41591-025-04102-x",
+   "basis": "不明",
+   "one": "米国の保険データ（2018〜2025年）を用いた標的試験エミュレーションで、肥満・糖尿病を伴う高心血管リスク例において、セマグルチドとチルゼパチドの心血管ベネフィットは同程度。残余交絡には注意。"
+  },
+  {
+   "title": "Standards of Care in Diabetes—2026（改訂）",
+   "journal": "Diabetes Care",
+   "design": "診療ガイドライン",
+   "basis": "不明",
+   "one": "血糖管理に加え、心血管・腎リスク低減を「同等の主要治療目標」に格上げ。HbA1c単独を主要指標としてきた従来の枠組みを転換。"
+  },
+  {
+   "title": "Fixed-dose combination of obicetrapib and ezetimibe for LDL cholesterol reduction (TANDEM)",
+   "journal": "The Lancet",
+   "design": "第3相RCT",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)00721-4/abstract",
+   "basis": "不明",
+   "one": "CETP阻害薬オビセトラピブとエゼチミブの配合剤がLDL-Cを48.6%低下、70%超がDay84にLDL-C 55mg/dL未満を達成。経口の追加脂質低下選択肢。"
+  },
+  {
+   "title": "Continuous glucose monitoring in non-insulin-treated type 2 diabetes（系統的レビュー／メタ解析）",
+   "journal": "Diabetes Obes Metab／JCEM",
+   "design": "RCTの系統的レビュー・メタ解析",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12515760/",
+   "basis": "不明",
+   "one": "インスリン非使用の2型糖尿病でも、持続血糖モニタリングはHbA1cを約0.3〜0.4%低下させ血糖変動を改善。効果は中等度で試験間の異質性に注意。"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "field": "endo",
+ "week": "2026-04-13",
+ "items": [
+  {
+   "title": "Efficacy and safety of once-daily oral orforglipron compared with oral semaglutide in adults with type 2 diabetes (ACHIEVE-3): a multinational, multicentre, non-inferiority, open-label, randomised, phase 3 trial",
+   "jt": "ACHIEVE-3 ― Orforglipron vs 経口セマグルチド 2型糖尿病 head-to-head Phase 3試験",
+   "journal": "The Lancet",
+   "ym": "2026年2月26日",
+   "design": "Phase 3 非劣性・オープンラベルRCT",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00202-3/abstract",
+   "basis": "不明",
+   "one": "経口低分子GLP-1受容体作動薬orforglipronが、経口セマグルチドとのhead-to-head比較で、HbA1cおよび体重の両方において統計的に有意な優越性を示した初のPhase 3試験である。",
+   "sum": [
+    [
+     "研究背景",
+     "経口セマグルチドは服用時に食事・水分制限が必要であり、利便性に課題がある。Orforglipronは非ペプチド型の低分子GLP-1受容体作動薬であり、食事制限なく任意の時間に服用可能である。"
+    ],
+    [
+     "デザイン",
+     "6か国83施設で実施された多施設共同・非劣性・オープンラベルPhase 3 RCT"
+    ],
+    [
+     "対象",
+     "メトホルミンで血糖コントロール不良の2型糖尿病成人1,698名"
+    ],
+    [
+     "介入/比較",
+     "orforglipron 12mg群、36mg群 vs 経口セマグルチド7mg群、14mg群（1:1:1:1ランダム化）"
+    ],
+    [
+     "主要評価項目",
+     "52週時点でのHbA1c変化量"
+    ],
+    [
+     "主な結果",
+     "・HbA1c低下: orforglipron 36mg群 −2.2%、12mg群 −1.9% vs セマグルチド14mg群 −1.4%、7mg群 −1.1% ・体重減少: orforglipron 36mg群 −9.2%、12mg群 −6.7% vs セマグルチド14mg群 −5.3%、7mg群 −3.7% ・全ての主要および副次的評価項目でorforglipronが優越"
+    ]
+   ],
+   "points": "・Orforglipronは食事・水分の制限なく1日1回いつでも服用できるため、経口セマグルチドと比較して服薬アドヒアランスの向上が期待される。 ・低分子化合物であるため大量生産が容易であり、将来的に供給面・コスト面での優位性が見込まれる。 ・HbA1c低下幅2.2%（36mg群）は注射製剤に匹敵する水準である。",
+   "limits": "・オープンラベルデザインであり、バイアスの可能性が否定できない。 ・52週という期間では長期の安全性・有効性の持続は不明である。 ・経口セマグルチドの最大用量（14mg）が比較対象であり、25mg製剤との比較はなされていない。 ・心血管アウトカム試験のデータはまだ得られていない。",
+   "memo": "・明日からの診療: 現時点では日本未承認であるが、規制当局への申請が40か国以上で進行中であり、近い将来の臨床導入に備えて知識を整理しておく必要がある。 ・カンファレンス: 「経口GLP-1受容体作動薬の次世代」として議論する際、orforglipronの食事制限不要という利点を強調すべきである。 ・患者説明: 注射が苦手な患者にとって、食事制限なしで飲める新しい経口薬が開発中であることを伝えることができる。",
+   "why": "経口GLP-1受容体作動薬のhead-to-head比較は初めてであり、2型糖尿病の薬物療法選択に大きな影響を与えうるランドマーク試験である。"
+  },
+  {
+   "title": "Weekly Icodec versus Daily Glargine U100 in Type 2 Diabetes without Previous Insulin（ONWARDS 1）ほかONWARDSプログラム全体",
+   "jt": "インスリン イコデク（Awiqli）― 世界初の週1回基礎インスリン FDA承認",
+   "journal": "New England Journal of Medicine / Lancet Diabetes & Endocrinology",
+   "ym": "2026年3月26日",
+   "design": "Phase 3a RCTプログラム（ONWARDS 1-5）",
+   "url": "https://www.prnewswire.com/news-releases/fda-approves-novo-nordisks-awiqli-the-first-and-only-once-weekly-basal-insulin-treatment-for-adults-with-type-2-diabetes-302726839.html",
+   "basis": "不明",
+   "one": "FDAが世界初の週1回投与基礎インスリン製剤であるインスリン イコデク（Awiqli）を2型糖尿病に対して承認した。毎日の注射を週1回に減らすことで、インスリン療法の負担を大幅に軽減する可能性がある。",
+   "sum": [
+    [
+     "研究背景",
+     "毎日のインスリン注射は多くの2型糖尿病患者にとって心理的負担であり、治療開始の遅れ（clinical inertia）の一因となっている。週1回投与のインスリンは、この障壁を低減することが期待されていた。"
+    ],
+    [
+     "デザイン",
+     "ONWARDSプログラムは4つのランダム化・実薬対照・treat-to-target Phase 3a試験で構成され、約2,680名の2型糖尿病成人を登録"
+    ],
+    [
+     "対象",
+     "インスリン未使用からインスリン治療中まで幅広い2型糖尿病患者"
+    ],
+    [
+     "介入/比較",
+     "週1回インスリン イコデク vs 1日1回インスリン グラルギンU100またはインスリン デグルデク"
+    ],
+    [
+     "主要評価項目",
+     "HbA1c変化量（非劣性マージン0.3%）"
+    ],
+    [
+     "主な結果",
+     "・全試験でイコデクの非劣性が確認され、一部の試験では優越性も示された ・ONWARDS 5ではイコデク+アプリ群が1日1回投与群に対して優越 ・臨床的に重要な低血糖の発生率は全体として両群で同等"
+    ]
+   ],
+   "points": "・週1回投与により注射回数を1/7に削減でき、患者の治療負担と注射関連の心理的障壁を大幅に軽減できる。 ・投与タイミングに柔軟性があり（曜日固定で±3日の調整可能）、生活パターンに合わせやすい。 ・ADA 2026ガイドラインでも週1回投与インスリンの位置づけが明記された。",
+   "limits": "・投与サイクルの2〜4日目に低血糖が起こりやすい傾向がある（薬物動態上のピークに一致）。 ・1型糖尿病への適応は現時点で取得されていない。 ・用量調整のタイミングが週1回となるため、急速な血糖変動への対応は毎日投与に劣る可能性がある。 ・長期（5年以上）の安全性データは限定的である。",
+   "memo": "・明日からの診療: 日本での承認時期に注目しつつ、基礎インスリン導入を躊躇している患者への動機づけとして情報提供できる。 ・カンファレンス: 「インスリン療法のパラダイムシフト」として、clinical inertia解消への期待と用量調整の実際を議論すべきである。 ・患者説明: 「週に1回の注射で済む新しいインスリンが海外で承認された」という情報は、インスリン導入への心理的抵抗を和らげる可能性がある。",
+   "why": "インスリン療法の歴史において画期的なマイルストーンであり、2型糖尿病管理の実臨床を変える可能性が高い。"
+  },
+  {
+   "title": "Survival of Transplanted Allogeneic Beta Cells with No Immunosuppression",
+   "jt": "CRISPR遺伝子編集膵島細胞移植 ― 免疫抑制薬なしでの生着に成功",
+   "journal": "New England Journal of Medicine",
+   "ym": "2025年8月",
+   "design": "First-in-human 臨床試験（症例報告）",
+   "authors": "Carlsson PO et al.",
+   "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2503822",
+   "basis": "不明",
+   "one": "CRISPR-Cas12bで遺伝子編集した同種膵島細胞を、免疫抑制薬なしで1型糖尿病患者に移植し、12週間以上にわたり生着と機能を確認した世界初の報告である。",
+   "sum": [
+    [
+     "研究背景",
+     "膵島移植は1型糖尿病の根治的治療として期待されるが、生涯にわたる免疫抑制が必要であり、広く普及するには至っていない。遺伝子編集により「免疫透明化（hypoimmune）」した細胞を用いれば、免疫抑制なしでの移植が可能になると仮説が立てられていた。"
+    ],
+    [
+     "デザイン",
+     "Uppsala大学病院で実施されたfirst-in-human試験"
+    ],
+    [
+     "対象",
+     "30年以上の1型糖尿病歴を有する42歳の患者1名"
+    ],
+    [
+     "介入",
+     "CRISPR-Cas12bによりHLAクラスI/IIをノックアウトし、CD47を過剰発現させた同種膵島細胞（UP421）を前腕筋内に移植。免疫抑制薬は使用せず。"
+    ],
+    [
+     "主要評価項目",
+     "免疫拒絶の有無、Cペプチド分泌能"
+    ],
+    [
+     "主な結果",
+     "・移植後12週間で免疫拒絶反応なし ・安定した食事応答性のCペプチド分泌を確認 ・1年後の追跡データでも引き続き生着・機能を維持 ・重篤な有害事象なし"
+    ]
+   ],
+   "points": "・免疫抑制薬不要の膵島移植が実現すれば、移植療法の適応が大幅に拡大する。 ・先に報告されたzimislecel（免疫抑制薬必要）と異なるアプローチであり、1型糖尿病の「機能的治癒」に向けた2つの戦略が並行して進んでいる。 ・前腕筋内への移植は門脈内移植より低侵襲であり、画像でのモニタリングも容易である。",
+   "limits": "・症例数は1名のみであり、一般化可能性は極めて限定的である。 ・CRISPR編集のオフターゲット効果や長期の腫瘍リスクは未評価である。 ・HLAノックアウト細胞はNK細胞による攻撃を受ける可能性があり、CD47過剰発現のみで十分な防御が得られるかは不明である。 ・インスリン離脱には至っていない（Cペプチド分泌は確認されたが量的に不十分）。",
+   "memo": "・明日からの診療: 直ちに臨床応用される段階ではないが、1型糖尿病患者から「治る可能性はあるか」と問われた際に、最新の研究動向として紹介できる。 ・カンファレンス: zimislecel（免疫抑制薬あり）とUP421（免疫抑制薬なし）の2つのアプローチを比較・議論すると教育的価値が高い。 ・患者説明: 「遺伝子編集技術を用いて、免疫抑制薬なしでの膵島移植の研究が進んでいる」と概要を伝えられる。",
+   "why": "免疫抑制不要の同種膵島移植というコンセプトの世界初の臨床実証であり、1型糖尿病の治療パラダイムを変える可能性を秘めた画期的報告である。"
+  },
+  {
+   "title": "Efficacy and safety of ecnoglutide in adults with overweight or obesity (SLIMMER)",
+   "journal": "Lancet Diabetes Endocrinol",
+   "design": "Phase 3 RCT",
+   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(25)00141-X/abstract",
+   "basis": "不明",
+   "one": "cAMPシグナル偏向型GLP-1受容体作動薬ecnoglutideのPhase 3試験。2.4mg群でプラセボ調整後15.1%の体重減少を達成し、92.8%の患者が臨床的に有意義な体重減少に到達した。2026年3月に中国NMPAが世界初の偏向型GLP-1受容体作動薬として承認。受容体内在化を抑制する独自のメカニズムにより、消化器系副作用の軽減と高い有効性の両立が期待される。"
+  },
+  {
+   "title": "Pemvidutide in MASH (IMPACT Phase 2b)",
+   "journal": "Lancet",
+   "design": "Phase 2b RCT",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)02114-2/abstract",
+   "basis": "不明",
+   "one": "GLP-1/グルカゴン受容体デュアルアゴニストpemvidutideのMASH患者を対象としたPhase 2b試験。24週時点でMASH寛解率が1.2mg群58%、1.8mg群52%（プラセボ20%）と有意な改善を達成。48週データでは肝線維化マーカーの持続的改善も確認された。Phase 3試験が2026年に計画されている。"
+  },
+  {
+   "title": "Orforglipron in obesity with T2D (ATTAIN-2)",
+   "journal": "Lancet",
+   "design": "Phase 3 RCT",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)02165-8/abstract",
+   "basis": "不明",
+   "one": "肥満を合併する2型糖尿病患者を対象としたorforglipron Phase 3試験。72週時点で36mg群は体重10.5%減少、HbA1c 1.8%低下を達成。A1C≤6.5%達成率は36mg群66.6%（プラセボ15.4%）。経口GLP-1受容体作動薬として注射製剤に匹敵する有効性を示した。"
+  },
+  {
+   "title": "Lancet Commission: Definition and diagnostic criteria of clinical obesity",
+   "journal": "Lancet Diabetes Endocrinol",
+   "design": "Commission report",
+   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(24)00316-4/fulltext",
+   "basis": "不明",
+   "one": "75以上の国際医学団体が支持するLancet委員会報告。肥満を「前臨床的肥満（preclinical obesity）」と「臨床的肥満（clinical obesity）」に二分する新たな診断枠組みを提唱。BMIに加えて腹囲、ウエスト・ヒップ比などを用いた包括的評価と、臓器機能障害・日常生活制限の有無による層別化を推奨している。"
+  },
+  {
+   "title": "GLP-1 receptor agonists and next-generation incretin-based medications",
+   "journal": "Lancet",
+   "design": "総説",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)02105-1/fulltext",
+   "basis": "不明",
+   "one": "GLP-1受容体作動薬および次世代インクレチン製剤（デュアル・トリプルアゴニスト、低分子経口薬）の代謝・心血管・腎臓への効果を包括的にレビュー。MASH、HFpEF、閉塞性睡眠時無呼吸、神経変性疾患など新たな適応への展望も論じている。"
+  },
+  {
+   "title": "Glucocorticoid Reduction After Starting Crinecerfont in Adult Patients with Classic CAH",
+   "journal": "JCEM",
+   "design": "Mini-review（実践ガイド）",
+   "url": "https://academic.oup.com/jcem/advance-article/doi/10.1210/clinem/dgag147/8571825",
+   "basis": "不明",
+   "one": "2024年12月にFDA承認されたCRF1受容体拮抗薬crinecerfont（Crenessity）導入後のグルココルチコイド減量に関する実践的ガイド。超生理的グルココルチコイドを生理的用量まで安全に減量するための具体的アプローチを提示している。先天性副腎過形成（CAH）管理における新時代を切り開く薬剤である。"
+  },
+  {
+   "title": "Oral GLP-1 receptor agonists: competition for efficacy and tolerability",
+   "journal": "Lancet",
+   "design": "Comment",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00360-0/abstract",
+   "basis": "不明",
+   "one": "ACHIEVE-3試験に対するLancetのコメンタリー。orforglipron、経口セマグルチド25mg、danuglipronなど経口GLP-1受容体作動薬の競合状況を分析し、有効性・忍容性・服薬利便性のバランスが今後の市場競争を決定づけると論じている。"
+  }
+ ]
+}

@@ -45,22 +45,26 @@ def check(path):
     if d.get("week") != m.group(1) or d.get("field") != m.group(2):
         return "week・field がファイル名と合わない"
     it = d.get("items")
-    if not isinstance(it, list) or not (1 <= len(it) <= MAXN):
+    old = isinstance(it, list) and bool(it) and all(isinstance(p, dict) and p.get("basis") == "不明" for p in it)   # 以前のNotionの記録から移した週（本数の上限なし、項目が少なくてもよい）
+    if not isinstance(it, list) or not it or (not old and len(it) > MAXN):
         return "items は1〜%d本" % MAXN
     for i, p in enumerate(it, 1):
-        for k in ("title", "jt", "journal", "ym", "design", "one", "points"):
+        for k in (("title", "journal", "one") if old else ("title", "jt", "journal", "ym", "design", "one", "points")):
             if not isinstance(p.get(k), str) or not p[k].strip():
                 return "%d本目：%s がない" % (i, k)
+        for k in ("jt", "ym", "design", "points"):
+            if k in p and not (isinstance(p[k], str) and p[k].strip()):
+                return "%d本目：%s は空にしない（なければ項目ごと省く）" % (i, k)
         if p.get("basis") not in BASIS:
             return "%d本目：basis は %s のどれか" % (i, "・".join(BASIS))
         if "url" in p and not (isinstance(p["url"], str) and re.match(r"https://[^\s\"'<>]+$", p["url"])):
             return "%d本目：url は https:// で始まる1つのアドレス" % i
-        for k in ("authors", "limits", "memo", "why"):
+        for k in ("authors", "limits", "memo", "why", "conf"):
             if k in p and not isinstance(p[k], str):
                 return "%d本目：%s は文字で書く" % (i, k)
         if "sum" in p and not (isinstance(p["sum"], list) and all(isinstance(x, list) and len(x) == 2 and all(isinstance(y, str) and y.strip() for y in x) for x in p["sum"])):
             return "%d本目：sum は [見出し, 本文] の並び" % i
-        extra = set(p) - {"title", "jt", "journal", "ym", "design", "authors", "url", "basis", "one", "sum", "points", "limits", "memo", "why"}
+        extra = set(p) - {"title", "jt", "journal", "ym", "design", "authors", "url", "basis", "one", "sum", "points", "limits", "memo", "why", "conf"}
         if extra:
             return "%d本目：知らない項目 %s" % (i, "、".join(sorted(extra)))
     return ""

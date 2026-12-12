@@ -1,0 +1,125 @@
+{
+ "field": "endo",
+ "week": "2026-05-11",
+ "items": [
+  {
+   "title": "Cardiovascular Outcomes with Tirzepatide versus Dulaglutide in Type 2 Diabetes (SURPASS-CVOT)",
+   "jt": "SURPASS-CVOT：チルゼパチドのデュラグルチドに対する心血管アウトカム比較",
+   "journal": "New England Journal of Medicine",
+   "ym": "2025年12月（NEJM 2025;393:2409-2420）",
+   "design": "国際共同、多施設、二重盲検、実薬対照、非劣性Phase 3 CVOT",
+   "authors": "Sattar N, Bhatt DL, Kahn SE, et al. (SURPASS-CVOT Investigators)",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2505928",
+   "basis": "不明",
+   "one": "既存ASCVD合併の2型糖尿病1万3千例において、GIP/GLP-1デュアル作動薬チルゼパチドはGLP-1作動薬デュラグルチドに対し3点MACEで非劣性を示し、拡大MACE・体重・HbA1cでは優越性を示した。GLP-1系薬剤間の初の本格的な比較CVOTである。",
+   "sum": [
+    [
+     "概要",
+     "研究背景は、GLP-1作動薬とSGLT2阻害薬がT2DのMACE低減効果を確立する中でGIP/GLP-1デュアル作動薬チルゼパチドの心血管安全性・有効性に関するハードエンドポイントデータが不足していた点である。デザインは30か国640施設で行われたイベント駆動型RCT、対象はASCVD合併のT2D成人13,299名。介入はチルゼパチド最大忍容量（5/10/15 mg週1回皮下注）、対照はデュラグルチド1.5 mg週1回。主要評価項目は3点MACEの非劣性、副次は優越性および拡大MACEである。中央値4年の追跡で、3点MACEはチルゼパチド群12.2%、デュラグルチド群13.1%で発生し非劣性を達成（P=0.003）、優越性は未達（P=0.09）。拡大MACE（冠動脈再灌流を含む）はHR 0.88（95% CI 0.81-0.96）と有意に減少し、総死亡もチルゼパチドで16%低下した。体重は−11.6% vs −4.5%、HbA1cは−1.66% vs −0.88%と代謝指標も大きく改善した。"
+    ]
+   ],
+   "points": "GLP-1系薬剤同士の直接比較でチルゼパチドの心血管安全性が確立された意義は大きく、優越性は3点MACEでは到達しなかったが拡大MACEと総死亡で示唆された。代謝改善効果はチルゼパチドが明確に上回り、ASCVD合併例での薬剤選択の指針となる。",
+   "limits": "非劣性デザインのため厳密な優越性は限定的にしか言えない。比較薬はデュラグルチド1.5 mg（米国上限用量）であり、より高用量のセマグルチドとの比較ではない。費用対効果や薬剤アクセスの問題にも注意が必要である。",
+   "memo": "明日からの診療では、ASCVDを有するT2D例でGLP-1作動薬を選ぶ際、心血管安全性に加え代謝改善の強度を重視するならチルゼパチドを優先する根拠が得られた。カンファレンスでは「GLP-1系薬剤間のCVOTで初の本格比較、拡大MACEで優越」と整理する。患者説明では「心臓発作や脳卒中のリスクを低減することが確かめられた薬」と伝える。",
+   "why": "GLP-1系薬剤同士のheadtoheadCVOTという稀少なエビデンスであり、ASCVD合併T2D例での薬剤選択を直接左右する。ガイドライン改訂にも影響しうる、今期最大級の臨床インパクトである。"
+  },
+  {
+   "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist for Obesity Treatment (ATTAIN-1)",
+   "jt": "ATTAIN-1：経口GLP-1作動薬オルフォルグリプロンの肥満症Phase 3",
+   "journal": "New England Journal of Medicine",
+   "ym": "2026年（NEJMoa2511774）",
+   "design": "多国籍、二重盲検、プラセボ対照、Phase 3 RCT",
+   "authors": "Aronne LJ, Wadden TA, Garvey WT, et al.",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2511774",
+   "basis": "不明",
+   "one": "非ペプチド型経口GLP-1受容体作動薬オルフォルグリプロン36 mgが肥満症成人で72週時に体重を−11.2%減少させ、注射薬に並ぶ有効性を示した。初の小分子経口GLP-1作動薬として肥満治療のアクセスを変える可能性のある試験である。",
+   "sum": [
+    [
+     "概要",
+     "研究背景は注射型GLP-1作動薬が肥満治療に革命をもたらした一方、注射への抵抗感、コスト、コールドチェーンが障壁となっていた点である。デザインは多国籍多施設二重盲検プラセボ対照Phase 3 RCT、対象はBMI≥30 kg/m²または≥27 kg/m²で1つ以上の合併症を有するT2Dでない成人3,127名。介入はオルフォルグリプロン1日1回経口投与（6 mg、12 mg、36 mg）またはプラセボを72週間。主要評価項目は体重変化率で、結果は72週時の体重変化が6 mg−7.5%、12 mg−8.4%、36 mg−11.2%、プラセボ−2.1%と用量依存的に有意に減少した。36 mg群では54.6%が10%以上、36.0%が15%以上、18.4%が20%以上の体重減少を達成。主な有害事象は消化器系で大半が軽度・一過性であった。"
+    ]
+   ],
+   "points": "経口製剤で注射薬に近い体重減少効果を示した点でインパクトは大きい。注射拒否例、針恐怖症、医療アクセス制限のある地域でも使用可能な可能性がある。経口セマグルチド（25 mg）と違い小分子で食事との相互作用が少ないと予想される。",
+   "limits": "72週とやや短い観察期間で、長期維持効果・心血管アウトカムは別試験の結果を待つ必要がある。注射薬との直接比較はなく、間接比較では注射薬が体重減少幅でやや上回る。",
+   "memo": "明日からの診療では、本邦未承認だが注射型GLP-1作動薬を希望しない肥満症例への将来選択肢として情報提供できる。カンファレンスでは「非ペプチド経口GLP-1作動薬の登場で肥満治療の景色が変わる」と提示。患者説明では「同じGLP-1作動薬でも錠剤で同等の効果が得られる時代が来る」と伝える。",
+   "why": "肥満治療における経口薬の有効性確立は2026年最大級の臨床ニュースの一つで、実臨床への波及効果が極めて大きい。"
+  },
+  {
+   "title": "Efficacy and Safety of Baxdrostat in Uncontrolled and Resistant Hypertension (BaxHTN)",
+   "jt": "BaxHTN：バクスドロスタットの未制御・治療抵抗性高血圧Phase 3",
+   "journal": "New England Journal of Medicine",
+   "ym": "2025年（ESC 2025同時公表、NEJMoa2507109）",
+   "design": "多国籍、二重盲検、プラセボ対照、Phase 3 RCT（12週）",
+   "authors": "Brown JM, Tugwood JD, Williams B, et al.",
+   "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2507109",
+   "basis": "不明",
+   "one": "2剤併用下で収縮期血圧140-170 mmHgの未制御・治療抵抗性高血圧患者において、選択的アルドステロン合成酵素阻害薬バクスドロスタット1〜2 mg/日がプラセボ補正で約9 mmHgの収縮期血圧低下を達成した。新規作用機序のクラスとして初めてPhase 3で有効性を示した試験である。",
+   "sum": [
+    [
+     "概要",
+     "研究背景はミネラルコルチコイド受容体拮抗薬（MRA）が治療抵抗性高血圧の主たる選択肢である一方、女性化乳房・高K血症などの副作用が問題となっていた点である。デザインは多国籍二重盲検プラセボ対照Phase 3、対象は2剤の降圧薬で安定治療下も収縮期血圧140-170 mmHgの成人。2週間のプラセボrun-in後、収縮期≥135 mmHgの患者を1:1:1でバクスドロスタット1 mg、2 mg、プラセボに無作為割付け12週投与。結果は12週時に1 mg群でプラセボ補正−8.7 mmHg、2 mg群で−9.8 mmHg（P<0.001）の収縮期血圧低下を達成。高K血症による中止は1 mg群0.8%、2 mg群1.5%、確認された高K血症>6 mmol/Lは両群も1%、副腎機能低下例はなし。"
+    ]
+   ],
+   "points": "ARNI、SGLT2阻害薬の登場以降の新規作用機序の降圧薬として最も注目されるクラスである。原発性アルドステロン症のスクリーニング不要で、未制御・治療抵抗性高血圧全般に使える可能性がある点が大きな違いである。MRAと比べて副作用プロファイルが良好（女性化乳房なし）で選択肢の幅が広がる。",
+   "limits": "12週という短期評価で、長期の血圧管理・心血管アウトカムへの効果は別試験の結果を要する。日本人を含むアジア人のサブ解析データは限定的であり、本邦未承認である。",
+   "memo": "明日からの診療では、3剤以上で血圧コントロール不十分な症例でMRA追加の是非を検討する際の将来選択肢として認識しておく。カンファレンスでは「新規ASIクラスがPhase 3で約9 mmHg低下」と紹介し、原発性アルドステロン症との関連性を整理する。",
+   "why": "10年以上ぶりの新規作用機序の降圧薬として内分泌・腎臓・循環器に横断的に関わるクラスであり、原発性アルドステロン症診療にも波及する可能性が高い。"
+  },
+  {
+   "title": "Orforglipron in Early Type 2 Diabetes (ACHIEVE-1)",
+   "journal": "NEJM",
+   "design": "Phase 3 RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2505669",
+   "basis": "不明",
+   "one": "初期T2DでオルフォルグリプロンがHbA1cを最大−1.5%低下、体重も用量依存的に減少した。経口非ペプチドGLP-1作動薬としてT2D治療選択肢の拡大が期待される。"
+  },
+  {
+   "title": "Weekly Fixed-Dose Insulin Efsitora in Insulin-Naive T2D",
+   "journal": "NEJM",
+   "design": "Phase 3 RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2502796",
+   "basis": "不明",
+   "one": "週1回固定用量エフシトラがインスリン未経験T2Dでグラルギン U100と血糖管理が同等で、低血糖頻度も類似。投与回数低減によるアドヒアランス改善が期待される。"
+  },
+  {
+   "title": "Oral Semaglutide and CV Outcomes in High-Risk T2D (SOUL)",
+   "journal": "NEJM",
+   "design": "Phase 3 CVOT",
+   "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2501006",
+   "basis": "不明",
+   "one": "ASCVD/CKD合併T2D高齢例9,650名で、経口セマグルチド14 mg/日が3点MACEを14%低減（12.0% vs 13.8%、HR 0.86）。経口GLP-1作動薬で初のCVベネフィット確証。"
+  },
+  {
+   "title": "ATTAIN-MAINTAIN：注射型から経口オルフォルグリプロンへの切替え",
+   "journal": "NEJM（Phase 3b）",
+   "design": "RCT",
+   "url": "https://news.weill.cornell.edu/news/2026/05/oral-glp-1-medication-helps-patients-maintain-weight-loss",
+   "basis": "不明",
+   "one": "チルゼパチド/セマグルチド先行例で切替え後オルフォルグリプロン群は体重減少の74.7%維持、プラセボ群49.2%。注射→経口メンテナンスの実現可能性を支持。"
+  },
+  {
+   "title": "Lorundrostat for Uncontrolled Hypertension (Launch-HTN)",
+   "journal": "NEJM",
+   "design": "Phase 3 RCT",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2501440",
+   "basis": "不明",
+   "one": "選択的アルドステロン合成酵素阻害薬ロランドロスタットが未制御高血圧で収縮期血圧をプラセボ補正で約7-9 mmHg低下。バクスドロスタットと並ぶ新規クラスの有力候補。"
+  },
+  {
+   "title": "FDA approval and PETITE-T1D data of teplizumab for children ≥1 yr",
+   "journal": "Diabetologia / FDA",
+   "design": "Phase 4 OL",
+   "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-04-22-05-05-00-3278650",
+   "basis": "不明",
+   "one": "2026年4月、テプリズマブが1歳以上のStage 2 T1Dへの適応拡大承認。PETITE-T1D中間解析で15例中13例（89.6%）が観察期間内Stage 3に進展せず、安全性も大きな問題なし。"
+  },
+  {
+   "title": "Long-Term Durability of Active Surveillance of Low-Risk PTC",
+   "journal": "JAMA Surgery",
+   "design": "前向きコホート",
+   "url": "https://jamanetwork.com/journals/jamasurgery/fullarticle/2837836",
+   "basis": "不明",
+   "one": "低リスク微小乳頭癌の年齢層別5年継続率は65歳以上94.9%、45-64歳79.1%、45歳未満58.5%。年齢別のカウンセリングが重要。"
+  }
+ ]
+}

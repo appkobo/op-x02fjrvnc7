@@ -1,0 +1,92 @@
+{
+ "field": "gp",
+ "week": "2026-07-07",
+ "items": [
+  {
+   "title": "Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial",
+   "jt": "LLM診療支援は「安全だが転帰は変えない」：ケニア一次医療の大規模実用RCT",
+   "journal": "Nature Medicine",
+   "ym": "2026年",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "LLM支援は安全だが14日治療失敗を有意に減らさず（2.2% vs 2.0%）",
+   "points": "AI導入判断は宣伝でなく転帰RCTで。安全性は示された"
+  },
+  {
+   "title": "Equity Evaluation of an Intervention to Increase Colorectal Cancer Screening at Federally Qualified Health Centers",
+   "jt": "郵送FIT＋ナビゲーションで大腸がん検診を底上げ：人種横断的に有効だが完遂率格差は残る",
+   "journal": "Annals of Family Medicine",
+   "ym": "2026年5月",
+   "design": "RCT",
+   "basis": "不明",
+   "one": "検診を全体で18.3pt増、効果は人種間で同等だが黒人の完遂率は低いまま",
+   "points": "「届ける」受診勧奨は有効。精検完遂の仕組みが格差是正の鍵"
+  },
+  {
+   "title": "Advancing conversational diagnostic AI with multimodal reasoning",
+   "jt": "マルチモーダルAIが模擬診療で総合診療医を上回る：状態認識型推論という新機軸",
+   "journal": "Nature Medicine",
+   "ym": "2026年5月",
+   "design": "その他",
+   "basis": "不明",
+   "one": "画像・心電図を自ら解釈するAIが模擬診療で32軸中29軸でGPを上回る",
+   "points": "遠隔診断支援の将来像。ただし探索的で実患者検証は未了"
+  },
+  {
+   "title": "Diagnostic Performance of General Practitioners in Carotid Plaque Detection Using AI-Enhanced Point-of-Care Ultrasound After Systematic Training",
+   "journal": "Annals of Family Medicine",
+   "design": "その他",
+   "basis": "不明",
+   "one": "約5週の訓練を受けた中国のGP7名がAI補助POCUSで頸動脈プラークを検出、専門家比で感度87%・特異度91%",
+   "points": "構造化訓練＋AI補助エコーでプラークスクリーニングを地域プライマリケアに拡張できる可能性。分岐部で見逃しが集中し術者間差も残る"
+  },
+  {
+   "title": "Association of Advanced Access With Primary Care Performance: A Systematic Review",
+   "journal": "Annals of Family Medicine",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "当日枠を確保する「アドバンストアクセス」方式で、待ち時間は測定した23研究全てで短縮、継続性も多くで改善",
+   "points": "予約枠設計の見直しが待機短縮・継続性・救急受診減につながりうる。ただし統計的裏付けは一部に限られる"
+  },
+  {
+   "title": "More Indirect Patient Care Activities per Visit: 11-Year Analysis of Family Physician Electronic Health Records in Canada",
+   "journal": "Annals of Family Medicine",
+   "design": "コホート",
+   "basis": "不明",
+   "one": "2011→2021年で受診1回あたりの紹介率が57%・検査依頼が29%増加、間接業務が拡大",
+   "points": "家庭医の事務・調整業務増大が燃え尽きの一因。相互運用性向上・AI活用・チーム分担の必要性を裏づける"
+  },
+  {
+   "title": "Older Black and Hispanic Patient Perceptions of Medicare Annual Wellness Visits: A Qualitative Study",
+   "journal": "Annals of Family Medicine",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "無料の年次予防受診（AWV）が何かを多くの患者が誤解、予約困難・交通費・不信が障壁",
+   "points": "予防サービスの取りこぼしは知識・アクセス・信頼の問題。平易な言葉と多経路の周知が受診促進の鍵"
+  },
+  {
+   "title": "Multicomponent School of Caring Program to Support Caregivers of Patients With Dementia",
+   "journal": "Annals of Family Medicine",
+   "design": "その他",
+   "basis": "不明",
+   "one": "認知症介護者向け9週プログラムで介護負担・QOL・自己効力感が改善、6ヶ月後も持続。新規介護者で最大の効果",
+   "points": "構造化した多職種介護者支援を一次医療に組み込む根拠。介護者ケアは患者アウトカムにも波及しうる"
+  },
+  {
+   "title": "Workload and funding in general practice: a nationwide cross-sectional study in England",
+   "journal": "British Journal of General Practice",
+   "design": "横断/質的",
+   "basis": "不明",
+   "one": "英国GP診療所の業務量と資金配分の関係を全国データで解析（BJGP 2026;76(767):e434-e441）",
+   "points": "資源配分と業務負荷の不整合を可視化。医療政策・人員配置の議論に資する健康システム研究"
+  },
+  {
+   "title": "Impact of Epic Care Gaps on Hepatitis B Care Retention",
+   "journal": "Annals of Family Medicine",
+   "design": "実装研究",
+   "basis": "不明",
+   "one": "EHRの「ケアギャップ」アラート導入でB型肝炎のDNA検査モニタリングが14ヶ月で34%→51%に上昇",
+   "points": "受診の「ついで」に検査を促すEHRアラートが、慢性疾患の取りこぼし防止に有効。低コストで再現性が高い"
+  }
+ ]
+}

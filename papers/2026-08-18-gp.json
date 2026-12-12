@@ -1,0 +1,109 @@
+{
+ "field": "gp",
+ "week": "2026-08-18",
+ "items": [
+  {
+   "title": "Patient-Centered Prescription Opioid Tapering Methods: A Randomized Clinical Trial",
+   "jt": "オピオイド漸減にCBTや自己管理教育を足しても成功率は上がらない",
+   "journal": "Annals of Internal Medicine",
+   "ym": "2026年8月",
+   "design": "RCT",
+   "url": "https://www.acpjournals.org/doi/10.7326/ANNALS-25-04784",
+   "basis": "不明",
+   "one": "慢性疼痛でオピオイドを長期使用する562例を対象に、患者中心の漸減単独と、漸減＋疼痛CBT、漸減＋慢性疼痛自己管理プログラムを比較した多施設RCT。12か月時点の漸減成功率は50.9%／48.6%／44.5%で3群に差はなかった。",
+   "points": "漸減そのものを患者中心の枠組みで丁寧に行えば約半数が成功しうる一方、CBTや自己管理教育の上乗せは成功率を押し上げなかった。ただし有害事象（離脱症状を含む）は漸減単独群で最多（66%）であり、行動療法の併用は成功率ではなく漸減過程の安全性・忍容性の面で意味を持つ可能性がある。"
+  },
+  {
+   "title": "Association of the NHS Health Check with all-cause mortality: a longitudinal cohort study in primary care",
+   "jt": "特定健診型プログラム受診は10年死亡と関連するが因果は断定できない",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "コホート",
+   "url": "https://bjgp.org/content/early/2026/08/09/BJGP.2025.0451",
+   "basis": "不明",
+   "one": "ロンドン都心部の158,645人の診療所電子カルテを2009〜2023年まで追跡し、NHS Health Check（40〜74歳対象の心血管リスク健診）受診者42,589人と非受診者116,056人の全死亡を比較。傾向スコア重み付け後の調整ハザード比は0.68（95%CI 0.63-0.74）だった。",
+   "points": "心血管リスク健診の死亡アウトカムを実診療データで示した数少ない研究であり、健診プログラムへの投資継続を支持する。ただし観察研究であり、健診に来る人ほど健康意識が高いという healthy user bias を含む残余交絡は排除できず、32%減という数値をそのまま因果効果として患者に伝えるべきではない。"
+  },
+  {
+   "title": "Deprescribing in older patients with hyperpolypharmacy: a cluster-randomised trial in primary care",
+   "jt": "薬剤師主導の減薬レビューで薬は減るが、6か月ではQOLは変わらない",
+   "journal": "Age and Ageing",
+   "ym": "2026年7月",
+   "design": "RCT",
+   "url": "https://academic.oup.com/ageing/article/55/7/afag209/8737313",
+   "basis": "不明",
+   "one": "オランダの薬局58施設・75歳以上でハイパーポリファーマシーかつ一包化調剤を受ける318例のクラスターRCT。訓練を受けた薬剤師による減薬重視の包括的薬剤レビューにより、6か月時点の中止薬剤数は平均2.5剤（対照1.7剤、差0.79、95%CI 0.29-1.28、P=.002）と有意に増加したが、健康問題やHRQoLに変化はなかった。",
+   "points": "「薬剤師に減薬レビューを任せれば薬は確かに減る」ことを示した一方、6か月という短期間では患者アウトカムの改善は検出できなかった。減薬を目的化せず、何のために減らすのかを個別に定義する必要性を示唆する。安全性の面で悪化がなかったことは、減薬をためらう臨床医への実務的な後押しになる。"
+  },
+  {
+   "title": "Diagnostic and prognostic outcomes for men with prostate cancer detected through opportunistic, asymptomatic PSA testing or symptomatic presentation to primary care: The PC3 cohort study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "コホート",
+   "url": "https://bjgp.org/content/early/2026/08/11/BJGP.2026.0007",
+   "basis": "不明",
+   "one": "英国CPRD Aurumの50歳以上男性722,597人を対象に、下部尿路症状・血尿・勃起障害でプライマリケアを受診した有症状群と、年齢・エスニシティ・診療所をマッチさせた無症状群で前立腺癌の悪性度と病期を比較。臨床的に有意な前立腺癌（Gleason Grade Group 3以上）は有症状群で多く（調整OR 1.14、95%CI 1.07-1.23）、診断時病期には差がなかった（調整OR 1.02、95%CI 0.95-1.09）。",
+   "points": "無症状者への機会的PSA検査より、症状のある患者を確実に精査するほうが臨床的に意味のある癌の検出につながることを支持する。日常診療では「PSAを測るか」より「症状を拾えているか」を優先すべきという示唆であり、過剰診断を減らす方向にも合致する。ただし観察研究であり、有症状群の癌が本当に予後を改善したかは示されていない。"
+  },
+  {
+   "title": "General practice closures or mergers: a survival analysis of contributing practice",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "観察研究",
+   "url": "https://bjgp.org/content/early/2026/08/06/BJGP.2026.0126",
+   "basis": "不明",
+   "one": "イングランドの全一般診療所を2019年4月から2025年4月まで追跡した多層生存解析。2013年以降20%の診療所が閉院・統合しており、閉院リスクは契約形態・地域・僻地性で大きく異なった。登録患者数が第10百分位（3,032人）の診療所は中央値（7,256人）比で253%高いリスクを示し、患者減少（HR 1.68）、低い基礎収入、低い診療の質、高い社会経済的困窮も関連した。一方でGP・看護師の供給数は関連しなかった。",
+   "points": "小規模診療所の脆弱性と、困窮地域ほど医療提供体制が失われやすいというインバースケアの構造を定量的に示した。日本の無床診療所の後継者問題・地域偏在を考える際の枠組みとして有用であり、「医師数を増やせば診療所は維持できる」という単純な処方箋への反証になる。"
+  },
+  {
+   "title": "Understanding chronic pelvic pain in women survivors of sexual violence: a qualitative study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/08/11/BJGP.2026.0057",
+   "basis": "不明",
+   "one": "性暴力被害を経験した女性における慢性骨盤痛の体験を探索した質的研究。器質的説明のつかない慢性骨盤痛の背景にトラウマがある場合、診療のあり方そのものが症状体験に影響することを示す。",
+   "points": "慢性骨盤痛は総合診療外来で頻度が高く、検査で説明がつかないまま複数科を回る典型的なMUS（medically unexplained symptoms）の一つである。トラウマインフォームドケアの視点、特に内診や検査の説明・同意の取り方が、症状の再体験を招きうるという点は日常診療で即座に応用できる。既往の聴取を「詮索」ではなく「安全な場の提示」として行う技術が求められる。"
+  },
+  {
+   "title": "Sustaining named GP continuity requires organisational change: comparative implementation analysis in Finland",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年7月",
+   "design": "実装研究",
+   "url": "https://bjgp.org/content/early/2026/07/16/BJGP.2026.0036",
+   "basis": "不明",
+   "one": "フィンランドにおける「担当医制（named GP）」の継続性を維持できた地域とできなかった地域を比較した実装研究。継続性は個々の医師の努力ではなく、予約枠の設計・記録・人員配置といった組織的な変革によって初めて持続することを示した。",
+   "points": "継続性が予後や医療費を改善するというエビデンスは蓄積されているが、では現場でどう実現するかという問いへの回答は乏しかった。本研究は「継続性は理念ではなく運用設計の問題」という枠組みを提供する。日本でも、かかりつけ医機能報告制度の下で担当医制をどう運用可能な形に落とすかを考える際に直接参照できる。"
+  },
+  {
+   "title": "Why Primary Care Clinicians use Advice and Guidance: A qualitative study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/08/06/BJGP.2026.0217",
+   "basis": "不明",
+   "one": "英国NHSのAdvice and Guidance（紹介前に専門医へ助言を求める仕組み）を、プライマリケア医がどのような動機・状況で使っているかを探索した質的研究。単なる紹介の代替ではなく、診断の不確実性への対処や自らの判断の確認として用いられている実態を描いた。",
+   "points": "紹介を減らす政策ツールとして導入された仕組みが、現場では診断推論の支援ツールとして機能しているという発見は重要である。日本でも「紹介するほどではないが確認したい」というグレーゾーンの相談経路は乏しく、地域の専門医との非公式なコンサルテーション網をどう制度化するかを考える材料になる。"
+  },
+  {
+   "title": "Talking about online activity and mental health with young people in primary care: A qualitative interview study",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "横断/質的",
+   "url": "https://bjgp.org/content/early/2026/08/06/BJGP.2026.0076",
+   "basis": "不明",
+   "one": "若年者のメンタルヘルス診療において、オンライン上の活動（SNS利用や有害コンテンツへの接触を含む）についてプライマリケア医がどう話題にすべきかを、当事者への質的インタビューから探索した研究。",
+   "points": "若年者の抑うつ・自傷を診る際、オンライン環境は病歴聴取の項目としてほぼ確立していないが、当事者の体験に強く関与している。どう切り出すかで話せるかどうかが変わるという知見は、外来での問診の言葉づかいに直接反映できる。日本でも中高生の心身症・不登校の相談で応用可能である。"
+  },
+  {
+   "title": "Disparities in the uptake of learning disability annual health checks: a secondary analysis of primary care data",
+   "journal": "British Journal of General Practice",
+   "ym": "2026年8月",
+   "design": "観察研究",
+   "url": "https://bjgp.org/content/early/2026/08/09/BJGP.2026.0116",
+   "basis": "不明",
+   "one": "知的障害のある人を対象とした年1回の健康チェック（learning disability annual health check）の受診率を、英国のプライマリケアデータの二次解析により検討した研究。制度として提供されているにもかかわらず、受診には集団間の格差が存在することを示した。",
+   "points": "知的障害のある人は身体疾患が見逃されやすく、予防可能な早期死亡が多いことが知られている。制度を用意するだけでは格差は解消せず、誰が受診できていないかを診療所単位で把握する仕組みが必要であることを示す。日本でも障害者施設入所者・在宅の知的障害者の健康管理を誰が担うかという課題に直結する。"
+  }
+ ]
+}
