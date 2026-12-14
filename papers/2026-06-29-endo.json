@@ -72,11 +72,12 @@
    "one": "初の経口PCSK9阻害薬エンリシチド20mgが24週でLDL-Cを約55.8%低下させ、70.3%がLDL-C 70mg/dL未満かつ50%以上低下を達成。有害事象はプラセボと同等。注射不要のPCSK9阻害という新たな選択肢。"
   },
   {
-   "title": "Efficacy and Safety of Palopegteriparatide in Adults With Hypoparathyroidism (PaTHway, 3年成績)",
-   "journal": "JCEM／ENDO 2026",
+   "title": "Palopegteriparatide in Adults With Hypoparathyroidism: 3.5-Year Results From the Phase 3 PaTHway Trial",
+   "journal": "Journal of Clinical Endocrinology and Metabolism",
    "design": "第3相RCT長期延長",
    "basis": "不明",
-   "one": "1日1回投与のPTH補充薬パロペグテリパラチドが、26週で79%が活性型ビタミンD・高用量カルシウム不要で正常カルシウムを維持（プラセボ5%）。182週までeGFR安定、尿中カルシウム正常化。副甲状腺機能低下症治療を変えうる。"
+   "one": "1日1回投与のPTH補充薬パロペグテリパラチドが、26週で79%が活性型ビタミンD・高用量カルシウム不要で正常カルシウムを維持（プラセボ5%）。182週までeGFR安定、尿中カルシウム正常化。副甲状腺機能低下症治療を変えうる。",
+   "url": "https://doi.org/10.1210/clinem/dgag440"
   },
   {
    "title": "Cardiovascular outcomes of semaglutide and tirzepatide in clinical practice",
@@ -102,8 +103,8 @@
    "one": "CETP阻害薬オビセトラピブとエゼチミブの配合剤がLDL-Cを48.6%低下、70%超がDay84にLDL-C 55mg/dL未満を達成。経口の追加脂質低下選択肢。"
   },
   {
-   "title": "Continuous glucose monitoring in non-insulin-treated type 2 diabetes（系統的レビュー／メタ解析）",
-   "journal": "Diabetes Obes Metab／JCEM",
+   "title": "Continuous glucose monitoring in noninsulin-treated type 2 diabetes: A critical review of reported trials with an updated systematic review and meta-analysis of randomised controlled trials",
+   "journal": "Diabetes, Obesity and Metabolism",
    "design": "RCTの系統的レビュー・メタ解析",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12515760/",
    "basis": "不明",

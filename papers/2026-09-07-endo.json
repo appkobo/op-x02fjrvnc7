@@ -139,11 +139,12 @@
    "url": "https://doi.org/10.7326/ANNALS-25-05216"
   },
   {
-   "title": "REIMAGINE 3：基礎インスリン併用下でのCagriSema",
+   "title": "Cagrilintide-semaglutide (CagriSema) as an add-on to basal insulin in adults with type 2 diabetes (REIMAGINE 3): a randomised, double-blind, placebo-controlled, multicentre, phase 3 study",
    "journal": "The Lancet（2026年、408巻: 38-51）",
    "design": "第3相 二重盲検 プラセボ対照RCT",
    "basis": "不明",
-   "one": "274例、40週間。HbA1c低下はプラセボ比で2.4mg/2.4mg群18.4mmol/mol、1mg/1mg群15.7mmol/mol。体重は10〜12%減少。CagriSema両群で重症低血糖の報告はなかった。"
+   "one": "274例、40週間。HbA1c低下はプラセボ比で2.4mg/2.4mg群18.4mmol/mol、1mg/1mg群15.7mmol/mol。体重は10〜12%減少。CagriSema両群で重症低血糖の報告はなかった。",
+   "url": "https://doi.org/10.1016/S0140-6736(26)01022-6"
   },
   {
    "title": "Efficacy and safety of once-weekly CagriSema in adults with type 2 diabetes inadequately controlled on diet and exercise: a randomised, double-blind, placebo-controlled, phase 3 study (REIMAGINE 1)",
@@ -161,11 +162,12 @@
    "one": "野間久史氏・後藤温氏らによる日本発の研究。75歳以上でもSGLT2阻害薬はDPP-4阻害薬と比較して全死因死亡および腎関連アウトカムの低下と関連した。高齢者への処方をためらう根拠を弱める所見だが、観察研究であり脱水・サルコペニアへの配慮は依然必要である。"
   },
   {
-   "title": "子宮内膜症と2型糖尿病発症リスク",
+   "title": "Endometriosis subtypes and risk of type 2 diabetes: the Advancing Research on Cardiovascular Health and Endometriosis Study (ARCHES) retrospective cohort study",
    "journal": "Diabetologia（2026年8月6日）",
    "design": "コホート研究",
    "basis": "不明",
-   "one": "子宮内膜症を有する女性では2型糖尿病発症リスクが46%高かった。子宮内膜症を「生殖器の疾患」に留めず、代謝リスクを含めて診ることの必要性を示す。因果関係は不明で、慢性炎症や共通の背景因子の関与が仮説として挙げられる。"
+   "one": "子宮内膜症を有する女性では2型糖尿病発症リスクが46%高かった。子宮内膜症を「生殖器の疾患」に留めず、代謝リスクを含めて診ることの必要性を示す。因果関係は不明で、慢性炎症や共通の背景因子の関与が仮説として挙げられる。",
+   "url": "https://doi.org/10.1007/s00125-026-06828-w"
   }
  ]
 }

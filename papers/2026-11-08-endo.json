@@ -44,12 +44,12 @@
    "why": "Lp(a)低下の初の大規模転帰試験であり、脂質診療と今後の新薬開発の方向性を左右する。陰性結果であるため、期待先行の使用を避ける意味でも臨床的意義が大きい。"
   },
   {
-   "title": "Retatrutide for Obesity (TRIUMPH-1)（正式タイトルは未確認）",
-   "journal": "New England Journal of Medicine（DOI: 10.1056/NEJMoa2604169）",
+   "title": "Retatrutide, a Triple Hormone Receptor Agonist, for Treatment of Obesity",
+   "journal": "New England Journal of Medicine",
    "ym": "2026年9月29日（CardioTecaの報告による）",
    "design": "第3相、二重盲検、プラセボ対照RCT",
    "authors": "Jastreboff AM, Kaplan LM, Davies MJ, Wilding JPH, ほか",
-   "url": "https://www.cardioteca.com/prevencion/8744-retatrutida-obesidad-estudios-triumph-1-triumph-2.html",
+   "url": "https://doi.org/10.1056/NEJMoa2604169",
    "basis": "不明",
    "conf": "NEJM本文は未確認。スペイン語の二次資料（CardioTeca）に基づく。過去に掲載したのはトップライン発表であり、今回は査読後の詳細結果である",
    "one": "GIP/GLP-1/グルカゴン受容体の3重作動薬retatrutideは、糖尿病のない肥満症で80週時の体重を12 mgでプラセボ比21.0ポイント（95%CI 19.6〜22.5）多く減少させた。減量効果は大きいが、安全性は長期・転帰データがまだ限られる。",
@@ -126,19 +126,19 @@
    "why": "脂質管理の目標値に直結するRCTであり、ガイドラインや日常診療を変えうる。"
   },
   {
-   "title": "Anderson TS, et al. 2026 guideline statin eligibility（NHANES解析）",
+   "title": "Implications of the 2026 Dyslipidemia Guideline for Primary Prevention Statin Therapy",
    "journal": "JAMA",
    "design": "横断研究（NHANES、4,366名）",
-   "url": "https://www.tctmd.com/news/researchers-offer-preview-2026-dyslipidemia-guidelines-impact",
+   "url": "https://doi.org/10.1001/jama.2026.11246",
    "basis": "不明",
    "one": "米国成人（ASCVDなし）の56.6%が2026年ガイドラインでスタチン適応となり、約2,150万人が新たに適応になる。",
    "points": "中：TCTMD報道に基づく。本文未確認。"
   },
   {
-   "title": "Peng AW, et al. PREVENT vs pooled cohort equations",
+   "title": "Cardiovascular Risk Reclassification With the 2026 Dyslipidemia Guideline",
    "journal": "JAMA（research letter）",
    "design": "横断研究（NHANES 1999〜2020）",
-   "url": "https://www.tctmd.com/news/researchers-offer-preview-2026-dyslipidemia-guidelines-impact",
+   "url": "https://doi.org/10.1001/jama.2026.11152",
    "basis": "不明",
    "one": "PCEからPREVENTへの変更で21.5%が再分類されたが、脂質低下療法の推奨割合はほぼ同じ（49.6%対49.4%）。",
    "points": "小：TCTMD報道に基づく。"

@@ -86,21 +86,21 @@
    "points": "高齢の乳がん既往者で5年以降の監視マンモグラフィを漫然と続ける根拠は乏しい可能性があり、余命や意向を踏まえた中止の相談に使える。観察研究であり、因果は断定できない。"
   },
   {
-   "title": "Treat-to-target urate-lowering therapy for gout (Moses A et al., Lancet Rheumatol 2026)",
+   "title": "A treat-to-target strategy versus symptom-driven management of gout in the Netherlands (GO TEST Overture): a multicentre, open-label, pragmatic, superiority, randomised controlled trial",
    "journal": "The Lancet Rheumatology",
    "ym": "2026年",
    "design": "その他",
-   "url": "https://www.thelancet.com/journals/lanrhe/article/PIIS2665-9913(26)00034-2/abstract",
+   "url": "https://doi.org/10.1016/S2665-9913(26)00034-2",
    "basis": "不明",
    "one": "Healioの二次報道によると、尿酸値6mg/dL未満を目標にしたアロプリノール治療は24か月で痛風発作を減らし、NNTは約7（2年治療）。正式なタイトル・デザイン・数値は未確認で、原文での確認が必要である。",
    "points": "プライマリケアでの痛風管理で、発作時の対症療法のみでなく治療目標（尿酸値6mg/dL未満）を設定する根拠となりうる。導入初期は発作が続くことがあり、患者への事前説明が要る。"
   },
   {
-   "title": "Short vs longer antibiotic duration for community-acquired pneumonia in patients clinically stable by day 3 (Doumat G et al., Ann Intern Med 2026)",
+   "title": "Short Versus Longer Antibiotic Duration for Community-Acquired Pneumonia: A Multicenter Target Trial Emulation",
    "journal": "Annals of Internal Medicine",
    "ym": "2026年",
    "design": "その他",
-   "url": "https://www.acpjournals.org/doi/10.7326/ANNALS-25-03538",
+   "url": "https://doi.org/10.7326/ANNALS-25-03538",
    "basis": "不明",
    "one": "Healioの二次報道によると、3日目に臨床的に安定した市中肺炎で3〜4日の抗菌薬は5〜7日以上と比べ、30日死亡、再入院、C. difficile感染が同程度だった。正式なタイトルと数値は未確認で、原文での確認が必要である。",
    "points": "安定した市中肺炎で抗菌薬を短縮できる可能性を示すが、デザインと数値が未確認のため実践への反映は原文確認後とする。"

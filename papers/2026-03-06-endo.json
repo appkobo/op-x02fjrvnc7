@@ -114,25 +114,28 @@
    "memo": "・明日からの診療で: 手術や既存薬でコントロール困難なクッシング症候群の患者に対して、Relacorilantという新しい作用機序の治療薬が開発中であることを知っておく。特に高血圧や糖尿病の管理に難渋している症例で有望な選択肢となりうる。 ・カンファレンスで: クッシング症候群の薬物療法におけるアンメットニーズを提示し、GRACE試験の結果を紹介。選択的グルココルチコイド受容体調節という新しいアプローチの臨床的意義と、ランダム化離脱デザインの解釈について議論する。 ・患者説明: 「クッシング症候群の症状を和らげる新しいタイプのお薬の臨床試験で、良い結果が出ています。まだ日本では使えませんが、将来的に治療の選択肢が増える可能性があります」と伝え、希望を持たせる。"
   },
   {
-   "title": "Combined associations of GLP-1 receptor agonists and a healthy lifestyle with cardiovascular outcomes…",
+   "title": "Combined associations of GLP-1 receptor agonists and a healthy lifestyle with cardiovascular outcomes among individuals with type 2 diabetes: a prospective cohort study",
    "journal": "Lancet Diabetes & Endocrinology",
    "design": "前向きコホート研究",
    "basis": "不明",
-   "one": "2型糖尿病患者において、GLP-1受容体作動薬の使用と健康的な生活習慣（6-8項目）の遵守は、それぞれ独立してMACEリスクを低下させ、両者の併用でリスクが43%低下することを示した。薬物療法と生活習慣指導の両輪の重要性を再確認させるデータ。"
+   "one": "2型糖尿病患者において、GLP-1受容体作動薬の使用と健康的な生活習慣（6-8項目）の遵守は、それぞれ独立してMACEリスクを低下させ、両者の併用でリスクが43%低下することを示した。薬物療法と生活習慣指導の両輪の重要性を再確認させるデータ。",
+   "url": "https://doi.org/10.1016/S2213-8587(25)00395-X"
   },
   {
-   "title": "Tubeless automated insulin delivery versus multiple daily injections… (RADIANT)",
+   "title": "Tubeless automated insulin delivery versus multiple daily injections in children and adults with type 1 diabetes with elevated HbA1c (RADIANT): a multicentre, international, parallel-group, open-label, randomised, controlled trial",
    "journal": "Lancet Diabetes & Endocrinology",
    "design": "RCT",
    "basis": "不明",
-   "one": "血糖コントロール不良（HbA1c 7.5-11%）の小児および成人の1型糖尿病患者において、チューブレスAIDシステム（パッチポンプ）への移行は、MDI（頻回注射）と比較して13週後のHbA1cを有意に0.8%低下させた。AID導入の有効性と安全性を示す強力なエビデンス。"
+   "one": "血糖コントロール不良（HbA1c 7.5-11%）の小児および成人の1型糖尿病患者において、チューブレスAIDシステム（パッチポンプ）への移行は、MDI（頻回注射）と比較して13週後のHbA1cを有意に0.8%低下させた。AID導入の有効性と安全性を示す強力なエビデンス。",
+   "url": "https://doi.org/10.1016/S2213-8587(25)00364-X"
   },
   {
-   "title": "Heterogeneity of Treatment Effects of GLP-1 Receptor Agonists for Weight Loss in Adults…",
+   "title": "Heterogeneity of Treatment Effects of Glucagon-Like Peptide-1 Receptor Agonists for Weight Loss in Adults: A Systematic Review and Meta-Analysis",
    "journal": "JAMA Internal Medicine",
    "design": "メタ解析",
    "basis": "不明",
-   "one": "64件のRCTを対象としたメタ解析。GLP-1受容体作動薬による体重減少効果は、女性の方が男性よりも有意に大きい（-10.9% vs -6.8%）ことを示した。年齢、人種、ベースラインBMIやHbA1cによる差は認めなかった。臨床現場での効果予測に有用。"
+   "one": "64件のRCTを対象としたメタ解析。GLP-1受容体作動薬による体重減少効果は、女性の方が男性よりも有意に大きい（-10.9% vs -6.8%）ことを示した。年齢、人種、ベースラインBMIやHbA1cによる差は認めなかった。臨床現場での効果予測に有用。",
+   "url": "https://doi.org/10.1001/jamainternmed.2025.8222"
   },
   {
    "title": "Effect of surgical versus conservative management on cardiovascular outcomes in patients with bilateral adrenal tumours and cortisol excess",
@@ -156,11 +159,12 @@
    "one": "ヘテロ接合体性家族性高コレステロール血症（HeFH）の青年（12-17歳）において、siRNA治療薬であるInclisiranは、プラセボと比較してLDL-Cを約40%低下させ、安全性も良好であった。若年者における早期介入の新たな選択肢となる可能性。"
   },
   {
-   "title": "Semaglutide Effects on Insulin Sensitivity and β-Cell Function… (HISTORI Trial)",
+   "title": "Semaglutide Effects on Insulin Sensitivity and β-Cell Function in Patients With Schizophrenia, Prediabetes, and Obesity Treated With Second-Generation Antipsychotics: Findings From the HISTORI Trial, a 30-Week Randomized, Placebo-Controlled Trial With Semaglutide 1.0 mg Weekly",
    "journal": "Diabetes Care",
    "design": "RCT",
    "basis": "不明",
-   "one": "抗精神病薬内服中の肥満・前糖尿病患者において、セマグルチド1.0mgはプラセボに対し、インスリン感受性を有意に改善し、体重を平均9.2kg減少させた。この代謝改善効果は体重減少によって部分的に媒介されていた。精神科領域における代謝合併症への介入として注目される。"
+   "one": "抗精神病薬内服中の肥満・前糖尿病患者において、セマグルチド1.0mgはプラセボに対し、インスリン感受性を有意に改善し、体重を平均9.2kg減少させた。この代謝改善効果は体重減少によって部分的に媒介されていた。精神科領域における代謝合併症への介入として注目される。",
+   "url": "https://doi.org/10.2337/dc25-2041"
   }
  ]
 }

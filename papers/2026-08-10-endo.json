@@ -158,11 +158,12 @@
    "one": "甲状腺癌における診断・治療一体型（セラノスティクス）アプローチの現状を整理。RAI不応性分化型甲状腺癌の治療戦略を考えるうえで参考になる。"
   },
   {
-   "title": "PFAS exposure and gestational diabetes risk（NIH ECHO Cohort Consortiumプール解析）",
+   "title": "Per- and Polyfluoroalkyl Substances During Pregnancy and Gestational Diabetes: The Environmental Influences on Child Health Outcomes (ECHO) Cohort",
    "journal": "Diabetes Care（2026年）",
    "design": "複数コホートのプール解析",
    "basis": "不明",
-   "one": "有機フッ素化合物（PFAS）曝露と妊娠糖尿病リスクの有意な関連を認めなかった。環境要因に関する患者の不安への説明材料となる。"
+   "one": "有機フッ素化合物（PFAS）曝露と妊娠糖尿病リスクの有意な関連を認めなかった。環境要因に関する患者の不安への説明材料となる。",
+   "url": "https://doi.org/10.2337/dc25-1340"
   },
   {
    "title": "GLP-1 Receptor Agonists and Eating Disorders — Cause for Concern",

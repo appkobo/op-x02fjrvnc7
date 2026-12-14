@@ -128,11 +128,12 @@
    "one": "非糖尿病肥満485名、42週。体重減少は5 mg群10.7％、プラセボ1.7％。悪心20％（プラセボ6％）で消化器症状による中止1.5％。アミリン類似体は忍容性の面で期待されるが、第2相であり長期有効性は未確認。"
   },
   {
-   "title": "RESET for Remission（若年発症2型糖尿病に対する低エネルギー食＋運動）",
+   "title": "Low energy diet plus supervised exercise vs. usual care alone in people with early-onset type 2 diabetes (RESET for Remission): a randomised, open-label, blinded-endpoint efficacy trial",
    "journal": "The Lancet Regional Health – Americas",
    "design": "RCT（非盲検、評価者盲検）",
    "basis": "不明",
-   "one": "96名、24週。寛解は介入群54％（27/50）、対照群4％（2/46）。体重−8.4 kg対−1.2 kg。小規模・短期で、寛解の持続性は不明。"
+   "one": "96名、24週。寛解は介入群54％（27/50）、対照群4％（2/46）。体重−8.4 kg対−1.2 kg。小規模・短期で、寛解の持続性は不明。",
+   "url": "https://doi.org/10.1016/j.lana.2026.101664"
   },
   {
    "title": "Oral Semaglutide and Heart Failure Outcomes in Persons With Type 2 Diabetes: A Secondary Analysis of the SOUL Randomized Clinical Trial",

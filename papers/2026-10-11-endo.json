@@ -3,12 +3,12 @@
  "week": "2026-10-11",
  "items": [
   {
-   "title": "Orforglipron versus insulin glargine in adults with type 2 diabetes at increased cardiovascular risk (ACHIEVE-4)（正式タイトルは二次報道に基づく表記であり、原著で要確認）",
+   "title": "Cardiovascular safety of orforglipron versus insulin glargine in adults with type 2 diabetes at increased cardiovascular risk (ACHIEVE-4): a phase 3, event-driven, randomised, open-label, non-inferiority, active comparator trial",
    "journal": "The Lancet",
    "ym": "2026年9月30日オンライン公開（doi:10.1016/S0140-6736(26)01865-9、EASD 2026で発表）",
    "design": "第3相、イベント駆動型、非盲検、実薬対照、非劣性ランダム化比較試験",
    "authors": "Klein KR, Wysham C, Tuttle KR, ほか",
-   "url": "https://www.pharmacytimes.com/view/orforglipron-shows-cv-safety-vs-insulin-glargine-in-achieve-4",
+   "url": "https://doi.org/10.1016/S0140-6736(26)01865-9",
    "basis": "不明",
    "one": "経口GLP-1受容体作動薬オルフォルグリプロンは、心血管リスクの高い2型糖尿病患者において、インスリングラルギンに対し主要心血管イベント（MACE-4）で非劣性を示し、HbA1cと体重ではより大きな改善を示した。ただし心血管保護効果（優越性）を示した試験ではない。",
    "sum": [

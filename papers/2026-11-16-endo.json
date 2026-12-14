@@ -93,36 +93,36 @@
    "one": "抗ANGPTL4抗体MAR001を、中性脂肪が高い236名に4週ごとに皮下注した試験である。12週時点のプラセボ補正した中性脂肪の変化は、300 mg群−39.1%、450 mg群−40.9%、900 mg群−45.5%であった。ベースラインで500 mg/dL以上の群では最大−72.2%であった。non-HDLコレステロールとアポBは低下し、重篤な有害事象と膵炎は報告されなかった。心血管イベントの抑制は未検証で、専門家も慎重である。確認の程度: TCTMDの報道に基づく。NEJM本文は未確認。"
   },
   {
-   "title": "甲状腺癌術後のTSH抑制療法（レボチロキシン）に伴う有害転帰のレビュー（正式タイトルは未確認）",
+   "title": "Factors Associated with Adverse Effects of Postoperative TSH-Directed Levothyroxine Therapy in Adults with Differentiated Thyroid Cancer: A Scoping Review",
    "journal": "Thyroid（doi:10.1177/10507256261499041）",
    "design": "系統的な文献レビュー",
-   "url": "https://www.healio.com/news/endocrinology/20261103/tsh-suppression-after-thyroidectomy-tied-to-adverse-bone-outcomes",
+   "url": "https://doi.org/10.1177/10507256261499041",
    "basis": "不明",
    "one": "2011年〜2026年2月の35研究・11,819名を検討した。骨転帰が51.4%、心代謝転帰が40%を占め、TSH抑制が強いほど骨密度低下、骨粗鬆症、骨折、骨代謝マーカー上昇と関連した例が最も多かった。心房細動との関連を認めなかった研究が3件あり、心血管への影響は一貫しない。腫瘍学的な利益は評価していない。TSH目標を再評価する際の材料になる。確認の程度: Healioの報道に基づく。本文は未確認。"
   },
   {
-   "title": "原発性アルドステロン症に対する長期のアルドステロン合成酵素阻害（EASI）の追跡報告（正式タイトルは未確認）",
+   "title": "Hyperaldosteronism Remission after Extended Aldosterone Synthase Inhibition",
    "journal": "NEJM Correspondence（doi:10.1056/NEJMc2611265）",
    "design": "少数例の追跡報告",
-   "url": "https://www.openaccessgovernment.org/novel-drug-therapy-may-cure-common-hormonal-cause-of-high-blood-pressure/216254/",
+   "url": "https://doi.org/10.1056/NEJMc2611265",
    "basis": "不明",
    "one": "米国8施設の14名を、治療中止後最大2年追跡した。アルドステロン関連のマーカーはベースラインより99%低い状態が続き、血圧は平均25 mmHg低下、約4分の1は降圧薬なしで血圧が正常であった。「6〜12か月の投与で寛解しうる」という仮説を示すが、少数例・対照なしで、薬剤名も確認できていない。確認の程度: 大学発表を基にした二次報道のみ。本文は未確認。"
   },
   {
-   "title": "新規発症ステージ3の1型糖尿病の小児へのテプリズマブ導入に関する実践ガイダンス（正式タイトルは未確認）",
-   "journal": "Diabetes Care（Perspective）",
+   "title": "Clinical Guidance for Disease-Modifying Immunotherapy in Children and Adolescents With New-Onset (Stage 3) Type 1 Diabetes",
+   "journal": "Diabetes Care",
    "design": "専門家による実践的な提言",
-   "url": "https://news.cuanschutz.edu/news-stories/cu-anschutz-led-team-publishes-national-roadmap-for-first-approved-immunotherapy-for-newly-diagnosed-type-1-diabetes-in-children",
+   "url": "https://doi.org/10.2337/dci26-0061",
    "basis": "不明",
-   "one": "2026年6月にFDAが、診断後間もないステージ3の8〜17歳へのテプリズマブを迅速承認した（PROTECT試験、328名）。ガイダンスは、診断から8週以内の開始、点滴と副作用モニタリング、既存の糖尿病診療との統合、インスリンは必須であることを述べる。日本での承認状況は未確認である。確認の程度: 大学の発表資料のみ。本文は未確認。"
+   "one": "2026年6月にFDAが、診断後間もないステージ3の8〜17歳へのテプリズマブを迅速承認した（PROTECT試験、328名）。ガイダンスは、診断から8週以内の開始、点滴と副作用モニタリング、既存の糖尿病診療との統合、インスリンは必須であることを述べる。日本での承認状況は未確認である。確認の程度: タイトルはPubMedで確認。本文は未確認。"
   },
   {
-   "title": "甲状腺結節の穿刺吸引細胞診の適応判断における大規模言語モデルと専門医の比較（正式タイトルは未確認）",
+   "title": "Would Artificial Intelligence Make 'Good' Decisions About Thyroid Nodule Biopsies?",
    "journal": "Journal of Clinical Endocrinology and Metabolism",
    "design": "仮想症例（vignette）を用いた横断的調査",
-   "url": "https://www.healio.com/news/endocrinology/20261110/large-language-models-provide-variable-responses-on-whether-to-biopsy-thyroid-nodules",
+   "url": "https://doi.org/10.1210/clinem/dgag433",
    "basis": "不明",
-   "one": "甲状腺癌の専門医94名の細胞診推奨は症例の58%であった。大規模言語モデルは46%（Claude Sonnet 3.5）から74%（Llama 3.2-90B）までばらついた。専門医間の一致は中等度（Krippendorffのα 0.435）で、モデル間の一致にも差があった。著者は、最終判断には使うべきでないとしている。確認の程度: Healioの報道に基づく。本文は未確認。"
+   "one": "臨床医94名と複数の大規模言語モデルに、甲状腺結節の100症例で細胞診の要否を判断させた。臨床医の細胞診推奨は58%で、全員一致は50症例のみであった。モデルの推奨率は46%（Claude 3.5）から74%（Llama 3.2-90B）までばらつき、臨床医との一致は中等度（Krippendorffのα 0.37〜0.45）であった。著者は、正解のない場面での臨床支援に使うには、ガイドライン委員会のような評価の仕組みが要ると述べる。確認の程度: PubMedの抄録で確認。"
   }
  ]
 }
