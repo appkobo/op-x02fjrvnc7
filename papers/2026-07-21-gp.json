@@ -3,17 +3,6 @@
  "week": "2026-07-21",
  "items": [
   {
-   "title": "Proactive Cardiovascular Primary Prevention Strategy With or Without Coronary Artery Calcium Screening (CorCal)",
-   "jt": "冠動脈石灰化スコアで一次予防のスタチン継続率とLDL低下が改善",
-   "journal": "American College of Cardiology 2026（ACC 2026）",
-   "ym": "2026年4月",
-   "design": "RCT",
-   "url": "https://clinicaltrials.gov/study/NCT03439267",
-   "basis": "不明",
-   "one": "一次予防目的の患者を対象に、リスク計算機のみと比較して冠動脈石灰化(CAC)スコアを加えた戦略はリスク再分類を促し、1年後のスタチン服薬継続率とLDL-C低下を改善した（ACC 2026報告）。",
-   "points": "10年リスクが境界～中等度で治療の意思決定に迷う症例で、CACが患者・医師双方の行動変容を後押ししうる。"
-  },
-  {
    "title": "Deprescribing Intervention and Reduction of Proton Pump Inhibitor Use in Primary Care: A Cluster Randomized Clinical Trial",
    "jt": "PPI減薬は成功、でも消化器症状の改善にはつながらず",
    "journal": "JAMA Internal Medicine",

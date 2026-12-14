@@ -144,13 +144,6 @@
    "one": "3か月投与が12か月投与に対し1年後の股関節BMD増加で非劣性。ただし約50例と小規模・単施設・BMIサロゲート評価であり、骨折抑制の証明ではない点に注意。"
   },
   {
-   "title": "Retatrutide for Obesity (TRIUMPH-1)",
-   "journal": "速報／2026（査読付き本論文は未公表）",
-   "url": "https://www.hcplive.com/view/triumph-1-retatrutide-substantially-lowers-weight-bmi-in-patients-with-obesity-or-overweight",
-   "basis": "不明",
-   "one": "80週・2339例で最大約28%の減量、45%が30%以上減量。極めて強力だが、現時点はトップライン発表であり、確定的評価は本論文公表後とすべき。"
-  },
-  {
    "title": "International real-world study on osilodrostat efficacy and safety in adrenal Cushing syndrome",
    "journal": "J Clin Endocrinol Metab",
    "url": "https://academic.oup.com/jcem/advance-article/doi/10.1210/clinem/dgag115/8519556",
@@ -158,14 +151,14 @@
    "one": "データの乏しかった副腎性クッシング症候群でのオシロドロスタットの有効性・安全性を実臨床で示した。観察研究であり、適応・用量調整の一般化には限界がある。"
   },
   {
-   "title": "Efficacy and safety of the biased GLP-1 receptor agonist ecnoglutide in adults with overweight or obesity（第3相RCT）",
+   "title": "Efficacy and safety of a biased GLP-1 receptor agonist ecnoglutide in adults with overweight or obesity",
    "journal": "Lancet Diabetes & Endocrinol",
    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(25)00141-X/abstract",
    "basis": "不明",
    "one": "cAMPバイアス型GLP-1類似体エクノグルチドがプラセボより有意な減量を示した。新規GLP-1薬の選択肢を増やすが、既存薬との直接比較や長期成績は今後の課題。"
   },
   {
-   "title": "Beyond weight loss: multisystem benefits of obesity medications（総説）",
+   "title": "Beyond weight loss: multisystem benefits of obesity medications",
    "journal": "Lancet Diabetes & Endocrinol",
    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00100-2/abstract",
    "basis": "不明",

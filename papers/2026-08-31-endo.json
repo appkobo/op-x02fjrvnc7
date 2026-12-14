@@ -24,25 +24,6 @@
    "why": "高齢者一次予防という長年の空白を埋める大規模RCTであり、NEJM掲載かつESC Congress 2026で同時発表された。脂質異常症という重点テーマに加え、糖尿病関連有害事象という内分泌的論点も含む。"
   },
   {
-   "title": "Metformin in Patients with Heart Failure with Reduced Ejection Fraction and Diabetes, Prediabetes, or Increased Risk of Diabetes（Met-HeFT、DANHEARTの一部）",
-   "jt": "HFrEFを伴う糖尿病・前糖尿病でメトホルミンは心血管アウトカムを改善せず（Met-HeFT／DANHEART）",
-   "journal": "ESC Congress 2026 Hot Lineにて発表（査読誌への同時掲載の有無は本稿執筆時点で未確認）",
-   "ym": "2026年8月",
-   "design": "医師主導 二重盲検 プラセボ対照 ランダム化比較試験（2×2要因デザイン）",
-   "basis": "不明",
-   "one": "左室駆出率40%以下の心不全に2型糖尿病・前糖尿病または糖尿病発症高リスクを合併する患者において、メトホルミンはプラセボに対し主要複合エンドポイントを改善しなかった（25.1%対23.4%、ハザード比1.10、95%CI 0.84〜1.42、P=0.48）。",
-   "sum": [
-    [
-     "概要",
-     "研究背景として、メトホルミンは観察研究で心不全患者の予後改善と関連づけられてきたが、ランダム化比較試験による検証はなされていなかった。デザインはデンマークの23施設で実施された医師主導の二重盲検RCTであり、DANHEARTの2×2要因デザインの一方をなす（もう一方はヒドララジン・硝酸イソソルビドを検証したH-HeFT）。対象は症候性慢性心不全、左室駆出率40%以下、かつ2型糖尿病・前糖尿病または糖尿病発症高リスクを有する940例（平均70歳、女性16%）である。メトホルミンまたはプラセボに1対1で割り付け、平均3.7年追跡した。主要評価項目は死亡・心不全増悪・急性心筋梗塞・脳卒中の複合であり、上記のとおり有意差を認めなかった。"
-    ]
-   ],
-   "points": "観察研究に由来する「メトホルミンは心不全患者の予後を改善する」という通念は、ランダム化比較試験では支持されなかった。メトホルミンは血糖管理薬としての位置づけにとどまり、心不全合併例で臓器保護を狙うのであれば、心不全アウトカムが証明されているSGLT2阻害薬を優先すべきである。ただし本結果はメトホルミンが心不全患者に有害であることを示すものではなく、血糖管理目的での継続を否定するものでもない。",
-   "limits": "・940例と規模が中等度であり、ハザード比の95%信頼区間上限が1.42であることから、中等度の効果を検出する検出力は限定的である。 ・ほぼデンマーク単一国の集団であり、日本人を含む他集団への外挿には注意を要する。 ・登録期間の一部はSGLT2阻害薬普及以前であった可能性があり、現代の標準治療下での再現性は不明である。 ・前糖尿病・糖尿病高リスク例を含むため、血糖降下作用そのものが小さい集団が相当数含まれる。",
-   "memo": "・明日からの診療：HFrEFを合併する2型糖尿病患者に対し、心臓のためにメトホルミンを選ぶ根拠はない。心不全アウトカム改善を狙うならSGLT2阻害薬を優先する。 ・カンファレンス：観察研究とRCTの結論が乖離した典型例として提示できる。 ・患者説明：「メトホルミンは血糖を下げる薬であり、心臓の働きそのものを良くする薬ではないことが分かった。血糖管理のために続ける意義はある」と説明する。",
-   "why": "最優先テーマである糖尿病の第一選択薬に関するランダム化比較試験であり、長年の観察研究由来の通説を直接検証した。ESC Congress 2026のHot Lineで発表された点も重要である。"
-  },
-  {
    "title": "Discontinuation of statins for primary prevention of atherosclerotic cardiovascular disease in adults aged 75 years or older (SAGA/SITE): a multicentre, open-label, pragmatic, non-inferiority randomised trial",
    "jt": "75歳以上の一次予防スタチンは中止しても継続に非劣性（SAGA/SITE）",
    "journal": "The Lancet Healthy Longevity",
@@ -61,22 +42,6 @@
    "limits": "・非盲検デザインであり、アウトカム評価や併用薬の変更にバイアスが入りうる。 ・3年間という観察期間は動脈硬化性疾患の自然経過に対して短く、より長期の中止の影響は不明である。 ・非劣性試験であるため、非劣性マージンの設定が結論を大きく左右する。 ・主要評価項目が全死亡であり、非致死性心血管イベントへの影響は別途吟味を要する。",
    "memo": "・明日からの診療：ASCVD既往のない75歳以上でポリファーマシーが問題となる例では、スタチン中止を選択肢として提示してよい。ただし「やめれば体調が良くなる」とは説明しない。 ・カンファレンス：STAREEと並べ、高齢者脂質管理の「開始」と「中止」を一体で議論したい。 ・患者説明：「75歳を過ぎて心筋梗塞や脳卒中の既往がない方では、コレステロールの薬をやめても3年間の死亡率は変わらなかった。薬の数を減らしたい場合の選択肢になる」と伝える。",
    "why": "減処方（deprescribing）という現代的課題に対する初期の質の高いランダム化エビデンスであり、Top 1と対をなす。高齢者診療で頻度の高い判断に直結する。"
-  },
-  {
-   "title": "CTX310: in vivo CRISPR base editing of ANGPTL3 — Phase 1a results",
-   "journal": "New England Journal of Medicine／ESC Congress 2026（2026年8月28日）",
-   "design": "第1a相 用量漸増試験",
-   "url": "https://ir.crisprtx.com/news-releases/news-release-details/crispr-therapeutics-presents-phase-1a-data-ctx310r-demonstrating",
-   "basis": "不明",
-   "one": "1回の点滴によるANGPTL3の生体内遺伝子編集で、最高用量群のANGPTL3が平均79%（最大89%）低下し、トリグリセリド平均48%（最大78%）、LDL-C平均53%（最大84%）が低下、1年間効果が持続した。治療関連の重篤有害事象やGrade 3以上の肝逸脱酵素上昇は報告されていない。ただし第1a相・少数例であり、心血管アウトカムや長期の安全性（オフターゲット編集を含む）は未検証である点を過小評価してはならない。"
-  },
-  {
-   "title": "Retatrutide in obesity with type 2 diabetes（TRIUMPH-2）／in obesity with established cardiovascular disease（TRIUMPH-3）",
-   "journal": "Eli Lilly トップライン発表（2026年7月23日）",
-   "design": "第3相RCT",
-   "url": "https://www.pharmexec.com/view/retatrutide-delivers-22-weight-loss-two-phase-iii-trials",
-   "basis": "不明",
-   "one": "TRIUMPH-2では80週で最大20.8%の減量とHbA1c最大1.6ポイント低下（プラセボ0.2ポイント、ベースライン7.7%）、TRIUMPH-3（1,949例）では9〜12mgで21.6〜22.6%の減量（プラセボ3.2%）に加え、脂質・血圧・hsCRP・腹囲の改善が報告された。企業トップラインであり、査読付き論文の公表を待って確定的な評価を行うべきである。"
   },
   {
    "title": "Off-label testosterone therapy is associated with higher long-term cardiovascular risk in men",

@@ -127,7 +127,7 @@
    "one": "妊娠糖尿病既往女性約120万人の解析で、産後に2型糖尿病（補正後HR10.02）、前糖尿病（HR5.32）、メタボリックシンドローム（HR2.72）、脂質異常症（HR2.00）、高血圧（HR1.76）、肥満（HR1.75）、心血管疾患複合（HR1.28）のリスクがいずれも有意に上昇した。産後ケアを血糖スクリーニングだけでなく血圧・脂質・体重管理まで拡張する必要性を示唆する。"
   },
   {
-   "title": "A comparison of the effects of tirzepatide and dulaglutide on major kidney events in people with type 2 diabetes（SURPASS-CVOT事前規定探索的解析）",
+   "title": "A comparison of the effects of tirzepatide and dulaglutide on major kidney events in people with type 2 diabetes",
    "journal": "The Lancet Diabetes & Endocrinology",
    "design": "RCTの事前規定探索的解析",
    "basis": "不明",
@@ -153,13 +153,6 @@
    "design": "target trial emulationによる後ろ向きコホート研究",
    "basis": "不明",
    "one": "糖尿病・肥満・OSA合併患者において、インクレチン受容体作動薬（特にチルゼパチド）はSGLT2阻害薬と比較してCPAP導入（HR0.92）、全死亡（HR0.68）、入院（HR0.90）のリスクをいずれも有意に低下させた。"
-  },
-  {
-   "title": "Roche社エニセパチド（dual GLP-1/GIP受容体作動薬）第2相試験トップライン結果",
-   "journal": "未査読（プレスリリース）",
-   "design": "第2相RCT（トップライン発表）",
-   "basis": "不明",
-   "one": "2型糖尿病合併過体重・肥満患者447例を対象とした試験。最高用量（24mg）群で48週時のHbA1c低下2.65％、体重減少15.5％（プラトーなし）。安全性は既存インクレチン系薬剤と同様であった。査読前の発表であり正式論文の公表を待つ必要がある。"
   },
   {
    "title": "Impact of Autoimmune Hypothyroidism and Celiac Disease on Progression to Diabetes in Individuals Positive for GAD65 or IA-2 Autoantibodies",

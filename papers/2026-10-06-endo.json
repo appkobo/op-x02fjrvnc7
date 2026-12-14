@@ -42,11 +42,11 @@
    "why": "肥満症・糖尿病という最優先領域で、査読を経て発表された大規模第3相RCTであり、今後の治療選択肢と診療ガイドラインに影響しうるため。"
   },
   {
-   "title": "SYNCHRONIZE-2試験（サーボデュチド、肥満を伴う2型糖尿病）。正式な論文タイトルは今回確認できず",
+   "title": "Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes",
    "journal": "New England Journal of Medicine",
    "ym": "2026年10月（オンライン公開2026年10月1日、EASD 2026で発表）",
    "design": "RCT（第3相、二重盲検、プラセボ対照）",
-   "authors": "確認できず",
+   "authors": "Wharton S, et al.",
    "basis": "不明",
    "one": "グルカゴン/GLP-1二重受容体作動薬サーボデュチドが、肥満を伴う2型糖尿病患者で76週で体重を最大13.1％減少させ、HbA1cを最大1.21ポイント低下させたが、消化器症状による中止が18％にのぼった。",
    "sum": [
@@ -78,7 +78,8 @@
    "points": "・治療方針推定量での体重減少（約10％）は、チルゼパチドなど既存薬と比べて突出して大きいとはいえない。 ・消化器症状による中止率が高く、忍容性が課題である。 ・肝脂肪化（MASLD/MASH）への効果は別試験で評価されており、本試験の結果のみで位置づけは決められない。",
    "limits": "・本記載は業界ニュース記事1件に基づくため、数値や論文情報は原著での確認が必要である。 ・既存薬との直接比較試験ではなく、薬剤間の優劣は述べられない。 ・効能推定と治療方針推定で効果の見え方が異なる。",
    "memo": "・明日からの診療で: 未承認薬であり直接の診療変更はない。 ・カンファレンスで: 効能推定量と治療方針推定量の差、中止率18％の意味を議論する。 ・患者説明: 新しい肥満症治療薬が複数開発中であり、効果だけでなく吐き気などの副作用も重要な判断材料である、と伝える。",
-   "why": "NEJM掲載の第3相RCTで、肥満・糖尿病領域の治療選択肢の将来像を示すため。ただし情報源が限られる点を明記しておく。"
+   "why": "NEJM掲載の第3相RCTで、肥満・糖尿病領域の治療選択肢の将来像を示すため。ただし情報源が限られる点を明記しておく。",
+   "url": "https://doi.org/10.1056/NEJMoa2607219"
   },
   {
    "title": "Management of type 2 diabetes, 2026. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
@@ -127,13 +128,6 @@
    "one": "非糖尿病肥満485名、42週。体重減少は5 mg群10.7％、プラセボ1.7％。悪心20％（プラセボ6％）で消化器症状による中止1.5％。アミリン類似体は忍容性の面で期待されるが、第2相であり長期有効性は未確認。"
   },
   {
-   "title": "EloraTZP（エロラリンチド＋チルゼパチド）第2b相試験",
-   "journal": "EASD 2026学会発表（査読論文は未確認）",
-   "design": "第2b相RCT",
-   "basis": "不明",
-   "one": "肥満を伴う2型糖尿病367名、48週。最高用量で体重−23.3％、HbA1c−2.9％（チルゼパチド15 mg単独は−14.8％、−2.4％）。中止率10.8〜27.0％。学会発表段階で慎重に解釈する。"
-  },
-  {
    "title": "RESET for Remission（若年発症2型糖尿病に対する低エネルギー食＋運動）",
    "journal": "The Lancet Regional Health – Americas",
    "design": "RCT（非盲検、評価者盲検）",
@@ -141,14 +135,14 @@
    "one": "96名、24週。寛解は介入群54％（27/50）、対照群4％（2/46）。体重−8.4 kg対−1.2 kg。小規模・短期で、寛解の持続性は不明。"
   },
   {
-   "title": "Oral Semaglutide and Heart Failure Outcomes in Persons With Type 2 Diabetes: SOUL二次解析",
+   "title": "Oral Semaglutide and Heart Failure Outcomes in Persons With Type 2 Diabetes: A Secondary Analysis of the SOUL Randomized Clinical Trial",
    "journal": "JAMA Internal Medicine（2026年4月）",
    "design": "RCT二次解析",
    "basis": "不明",
    "one": "ベースライン心不全あり2,229名で心不全複合アウトカムHR 0.78（0.63-0.96）。HFpEFでHR 0.59、HFrEFでHR 0.98。サブグループ解析であり仮説生成的。"
   },
   {
-   "title": "Semaglutide and Hospitalizations in Patients With Obesity and Established Cardiovascular Disease: SELECT探索的解析",
+   "title": "Semaglutide and Hospitalizations in Patients With Obesity and Established Cardiovascular Disease",
    "journal": "JAMA Cardiology（2026年2月）",
    "design": "RCT探索的解析",
    "basis": "不明",

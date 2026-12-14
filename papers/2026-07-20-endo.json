@@ -83,46 +83,6 @@
    "why": "内分泌・代謝領域の薬剤が循環器の重要アウトカムを改善した象徴的な試験であり、専門領域を越えた実臨床インパクトが大きいため上位とした。"
   },
   {
-   "title": "Efficacy and Safety of Once-daily Oral Paltusotine in Medically Untreated Patients with Acromegaly（PATHFNDR-2）／ENDO 2026 長期併合解析",
-   "jt": "Once-daily Oral Paltusotine in Acromegaly（PATHFNDR-2 ほか、ENDO 2026 長期成績）",
-   "journal": "Journal of Clinical Endocrinology & Metabolism ／ ENDO 2026 発表",
-   "ym": "2024〜2026年（長期データは2026年）",
-   "design": "第3相・プラセボ対照・ランダム化比較試験＋非盲検継続試験の長期解析",
-   "authors": "Gadelha MR, Fleseriu M, ほか（PATHFNDR Investigators）",
-   "basis": "不明",
-   "one": "1日1回の経口薬パルツソチンが、先端巨大症のIGF-1・GHコントロールを達成し、2年間持続した。注射のソマトスタチン受容体リガンド（SRL）に代わる経口治療の実用性が裏づけられた。",
-   "sum": [
-    [
-     "研究背景",
-     "先端巨大症の内科治療は月1回の注射SRLが中心で、通院・注射負担や症状の谷間（breakthrough）が課題であった。"
-    ],
-    [
-     "デザイン",
-     "PATHFNDR-2は未治療の活動性先端巨大症を対象とした第3相・プラセボ対照RCT。PATHFNDR-1は注射SRLからの切り替えを検証。両試験の継続投与167例で2年間の長期成績を評価。"
-    ],
-    [
-     "対象患者",
-     "生化学的に未治療または注射SRLで安定している先端巨大症の成人。"
-    ],
-    [
-     "介入／比較",
-     "経口パルツソチン1日1回 対 プラセボ（PATHFNDR-2）。"
-    ],
-    [
-     "主要評価項目",
-     "IGF-1の基準達成（1.3×ULN未満）など。"
-    ],
-    [
-     "主な結果",
-     "PATHFNDR-2でIGF-1<1.3×ULN達成はパルツソチン66.7% 対 プラセボ14.0%、GH（5点平均）<1.0 ng/mL達成は57.4% 対 17.5%。継続投与では2年間コントロールが維持された。主な有害事象は下痢15.6%、関節痛11.4%、頭痛11.4%、尿路感染10.2%であった。"
-    ]
-   ],
-   "points": "・経口薬による先端巨大症コントロールが現実的な選択肢となり、注射負担の軽減とアドヒアランス向上が期待できる。 ・注射SRLで安定した患者を経口へ切り替えても効果が維持されうる点は、治療の個別化に資する。",
-   "limits": "・長期成績は非盲検継続試験に基づき、プラセボ対照ではないため効果の過大評価に注意が必要である。 ・腫瘍サイズ縮小効果や重症例・術後残存例での位置づけは、さらなるデータを要する。 ・日本人を含むアジア人データや長期の心血管・代謝アウトカムは限定的である。",
-   "memo": "・明日からの診療：本邦での使用可否は今後の動向次第だが、経口SRL類縁薬という選択肢を念頭に置く。注射負担が大きい患者の相談材料になる。 ・カンファレンス：「先端巨大症の内科治療における経口薬の役割」をSRL・パシレオチド・ペグビソマントと並べて整理できる。 ・患者説明：飲み薬で先端巨大症の指標を抑えられる可能性が出てきたが、効果や副作用は個人差があり定期的な生化学モニタリングが必要と伝える。",
-   "why": "下垂体領域で経口治療の実用化を示す新規性の高い報告であり、糖尿病・肥満に偏りがちな話題に専門領域の広がりを加える意義があるため選定した。"
-  },
-  {
    "title": "Olezarsen for Hypertriglyceridemia in Patients at High Cardiovascular Risk",
    "journal": "N Engl J Med",
    "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2402309",
@@ -137,11 +97,11 @@
    "one": "アミリン作動薬カグリリンチドとセマグルチドの配合（CagriSema）が、2型糖尿病合併肥満でセマグルチド単剤を上回るHbA1c低下と大きな体重減少（およそ14%前後）を示した。"
   },
   {
-   "title": "Tirzepatide for Obesity Treatment and Diabetes Prevention（SURMOUNT-1、3年）",
+   "title": "Tirzepatide for Obesity Treatment and Diabetes Prevention",
    "journal": "N Engl J Med",
    "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2410819",
    "basis": "不明",
-   "one": "前糖尿病を伴う肥満で3年間の投与により、2型糖尿病発症を相対的に約94%抑制（発症1.3% 対 プラセボ13.3%）し、体重減少（15mgで約22.9%）も持続した。糖尿病一次予防への含意が大きい。"
+   "one": "前糖尿病を伴う肥満で3年間の投与により、2型糖尿病発症を相対的に約93%抑制（発症1.3% 対 プラセボ13.3%）し、体重減少（15 mgで19.7%）も持続した。糖尿病一次予防への含意が大きい。"
   },
   {
    "title": "Once-weekly Insulin Efsitora Alfa versus Once-daily Insulin Degludec in Adults with Type 1 Diabetes（QWINT-5）",

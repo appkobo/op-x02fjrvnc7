@@ -43,13 +43,13 @@
    "why": "肥満症薬の処方が急増する中で、中止時の対応は日常診療で頻繁に問われる。BMJの系統的レビューであり、治療期間の考え方を説明する根拠として実臨床への影響が大きいため選定した。"
   },
   {
-   "title": "CGM for Adults with Type 2 Diabetes Not on Insulin Therapy: The CONNECT Randomized Controlled Trial（正式タイトルは全文で要確認）",
+   "title": "Continuous Glucose Monitoring in Non–Insulin-Treated Type 2 Diabetes",
    "jt": "CGM for Adults with Type 2 Diabetes Not on Insulin Therapy: The CONNECT Randomized Controlled Trial（NEJM掲載版）",
    "journal": "New England Journal of Medicine",
    "ym": "2026年10月（企業プレスリリースは10月14日、学会発表はADA 2026 2026年6月）",
    "design": "多施設ランダム化比較試験（プライマリケア実装型）",
    "authors": "Oser T, ほか（上級著者 Beck RW, JAEB Center for Health Research）、CONNECT Study Group",
-   "url": "https://investors.dexcom.com/news/news-details/2026/Landmark-Dexcom-CONNECT-Study-Published-in-The-New-England-Journal-of-Medicine-Redefining-the-Standard-of-Care-for-People-with-Type-2-Diabetes-Not-on-Insulin/default.aspx",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608571",
    "basis": "不明",
    "one": "インスリン非使用の2型糖尿病で、CGM（Dexcom G7）は通常診療より26週時点のHbA1cを約0.9ポイント多く低下させたと報告された。8月に学会発表として掲載した試験が、査読を経て論文化された位置づけである。",
    "sum": [
@@ -133,31 +133,13 @@
    "points": "観察研究で平均追跡1.77年と短く、因果は言えない。仮説生成的。"
   },
   {
-   "title": "Semaglutide and Tirzepatide in Patients With Heart Failure With Preserved Ejection Fraction（Krüger N, et al.）",
+   "title": "Semaglutide and Tirzepatide in Patients With Heart Failure With Preserved Ejection Fraction",
    "journal": "JAMA（2025年10月号）",
    "design": "active-comparator new-user cohort（トライアルエミュレーション）",
    "url": "https://jamanetwork.com/journals/jama/article-abstract/2838293",
    "basis": "不明",
    "one": "HFpEF+肥満+2型糖尿病で、HF入院/死亡の複合はセマグルチドvsシタグリプチンHR 0.58、チルゼパチドvsシタグリプチンHR 0.42、チルゼパチドvsセマグルチドHR 0.86（0.70-1.06）。",
    "points": "薬剤間の優劣は示せていない。観察研究でシタグリプチンはプラセボの代用にすぎない。HFpEF関連は既出論文と重なる。"
-  },
-  {
-   "title": "FDA approval of once-weekly insulin efsitora alfa（Onswik）with QWINT-1〜4 / 週1回基礎インスリン efsitora のメタ解析",
-   "journal": "FDA承認（2026年9月24日）、Diabetes Care系メタ解析",
-   "design": "承認情報＋RCTメタ解析",
-   "url": "https://www.pharmacytimes.com/view/fda-approves-insulin-efsitora-once-weekly-basal-insulin-injection-for-adults-with-t2d",
-   "basis": "不明",
-   "one": "QWINT試験でHbA1c低下は連日基礎インスリンと同等〜わずかに良好（メタ解析で−0.12%）。QWINT-2では重症低血糖がefsitora 0件、デグルデク6件。",
-   "points": "承認情報の二次報道に基づき、論文自体ではない。半減期約17日で用量調整に時間がかかる。国内承認は別途確認が必要。"
-  },
-  {
-   "title": "REMAIN-1（Revita処置とGLP-1中止後の体重再増加）",
-   "journal": "学会/ニュース報道",
-   "design": "ピボタル・コホート",
-   "url": "https://www.hcplive.com/view/revita-reduces-weight-regain-after-glp-1-discontinuation-in-remain-1",
-   "basis": "不明",
-   "one": "チルゼパチド中止後、Revita処置1回で6か月時点に減量の約80%が維持されたと報告。",
-   "points": "ニュース見出しレベルで査読論文は未確認。効果は参考程度にとどめる。"
   }
  ]
 }

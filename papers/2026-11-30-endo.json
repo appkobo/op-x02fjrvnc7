@@ -134,22 +134,6 @@
    "one": "2型糖尿病でGLP-1受容体作動薬を開始した群は、肥満関連がんの3年リスクがインスリン（HR 0.62、95％CI 0.49〜0.77）とSU薬（HR 0.67、0.54〜0.84）より低かったが、メトホルミン、SGLT2阻害薬、DPP-4阻害薬とは明確な差がなかった。インスリンやSU薬は進行例に使われやすく、適応による交絡が残る。著者自身も、がん予防を目的に薬剤を選ぶ根拠にはならないとしている。確認の程度: 本文を確認した。"
   },
   {
-   "title": "セトメラノチドの後天性視床下部性肥満に対する2年成績（TRANSCEND試験の継続投与）",
-   "journal": "ObesityWeek 2026（学会発表、査読論文は未確認）",
-   "design": "第3相RCT（52週）後の継続投与",
-   "url": "https://www.healio.com/news/endocrinology/20261117/setmelanotide-shows-benefit-in-acquired-hypothalamic-obesity-at-2-years",
-   "basis": "不明",
-   "one": "頭蓋咽頭腫の治療後などに生じる後天性視床下部性肥満で、MC4R作動薬セトメラノチドの当初投与群はBMI−18.5％（1年）を2年でも−18.8％と維持した。プラセボから切り替えた群も2年で−16.5％に達した。成人と小児で同様の傾向であった。GLP-1受容体作動薬や手術が効きにくい病態で選択肢となりうるが、国内では未承認である。確認の程度: Healioの学会報道と企業発表に基づく。"
-  },
-  {
-   "title": "レボチロキシン単独療法と併用療法（LT4/LT3、乾燥甲状腺末）の生活の質の比較（正式タイトルは未確認）",
-   "journal": "米国甲状腺学会（ATA）2026年次総会（ポスター）",
-   "design": "横断的な質問票調査",
-   "url": "https://www.healio.com/news/endocrinology/20261112/levothyroxine-monotherapy-tied-to-better-quality-of-life-than-combination-treatment",
-   "basis": "不明",
-   "one": "原発性甲状腺機能低下症の回答者の65％がLT4単独、14％がLT4/LT3併用、21％が乾燥甲状腺末を使用していた。併用療法は疲労、認知、不安などで、乾燥甲状腺末は不安と全体の生活の質で、LT4単独より不良であった。単独療法より良好な項目はなかった。症状の強い人ほど併用療法に移行している可能性（逆因果）があり、治療法の優劣は示せない。確認の程度: Healioの学会報道に基づく。"
-  },
-  {
    "title": "Systemic interleukin-6 inhibition and risk of diabetic retinopathy development and progression",
    "journal": "Ophthalmology（2026年）",
    "design": "後ろ向きマッチドコホート（TriNetX）",
@@ -164,14 +148,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42595732/",
    "basis": "不明",
    "one": "罹病期間が長くCペプチドが残存する若年成人1型糖尿病で、リラグルチドは52週時点の刺激Cペプチドを保持しなかった。事後の探索的解析では、リラグルチド群で中止後を含めCペプチドの低下が急であった。症例数が非常に少なく、事後解析の所見は偶然の可能性がある。1型糖尿病へのGLP-1受容体作動薬は、β細胞保護を目的としては勧められない。確認の程度: PubMed抄録に基づく。"
-  },
-  {
-   "title": "FDA、週1回基礎インスリン icodec（Awiqli）を10歳以上の2型糖尿病小児に承認",
-   "journal": "規制当局の決定（2026年10月23日、企業発表と各誌報道）",
-   "design": "承認情報（成人ONWARDS試験からの外挿と小児の薬物動態試験）",
-   "url": "https://www.healio.com/news/endocrinology/20261023/fda-approves-awiqli-a-onceweekly-basal-insulin-for-children-with-type-2-diabetes",
-   "basis": "不明",
-   "one": "成人の2型糖尿病に続き、10〜17歳の2型糖尿病で週1回基礎インスリンが初めて承認された。小児での有効性試験はなく、成人データの外挿と18名の単回投与薬物動態試験に基づく。U-700製剤のため用量の取り違えに注意が必要である。1型糖尿病と10歳未満は対象外。国内での小児適応は未確認である。確認の程度: Healio、AJMC、Pharmacy Timesの報道に基づく。"
   },
   {
    "title": "EASO's New Obesity Framework and Incident Type 2 Diabetes: A Prospective Cohort Study",

@@ -123,18 +123,20 @@
    "why": "高齢1型糖尿病という、日本でも増加しつつあり、かつエビデンスの乏しい集団を対象にハードアウトカムを検討した点を評価した。"
   },
   {
-   "title": "GLP-1受容体作動薬とNAION（スウェーデン全国コホート）",
-   "journal": "Annals of Internal Medicine（2026年7月14日）",
+   "title": "Glucagon-like Peptide-1 Receptor Agonists and Risk for Anterior Ischemic Optic Neuropathy: A Nationwide Cohort Study",
+   "journal": "Annals of Internal Medicine",
    "design": "全国データによるtarget trial emulation",
    "basis": "不明",
-   "one": "35〜84歳の2型糖尿病でGLP-1受容体作動薬107,518例、SGLT2阻害薬185,898例を比較。1年時のNAIONは0.04% vs 0.02%。糖尿病重症度をより厳密に調整すると差は縮小し、交絡の関与が示唆される。"
+   "one": "35〜84歳の2型糖尿病でGLP-1受容体作動薬107,518例、SGLT2阻害薬185,898例を比較。1年時のNAIONは0.04% vs 0.02%。糖尿病重症度をより厳密に調整すると差は縮小し、交絡の関与が示唆される。",
+   "url": "https://doi.org/10.7326/ANNALS-25-02096"
   },
   {
-   "title": "基礎インスリンへのGLP-1受容体作動薬追加とインスリン中止率",
-   "journal": "Annals of Internal Medicine（2026年7月14日）",
+   "title": "Comparative Effectiveness of Glucagon-like Peptide-1 Receptor Agonists Versus Oral Agents for Insulin Discontinuation in Type 2 Diabetes: A Target Trial Emulation",
+   "journal": "Annals of Internal Medicine",
    "design": "退役軍人データのtarget trial emulation",
    "basis": "不明",
-   "one": "2020〜2022年、8,869組のマッチドセット。3年後のインスリン中止率はGLP-1受容体作動薬16.7%、SGLT2阻害薬17.9%、DPP-4阻害薬17.1%で差はなかった。「GLP-1を足せばインスリンをやめられる」という期待は実臨床では支持されなかった。"
+   "one": "2020〜2022年、8,869組のマッチドセット。3年後のインスリン中止率はGLP-1受容体作動薬16.7%、SGLT2阻害薬17.9%、DPP-4阻害薬17.1%で差はなかった。「GLP-1を足せばインスリンをやめられる」という期待は実臨床では支持されなかった。",
+   "url": "https://doi.org/10.7326/ANNALS-25-05216"
   },
   {
    "title": "REIMAGINE 3：基礎インスリン併用下でのCagriSema",
@@ -144,25 +146,19 @@
    "one": "274例、40週間。HbA1c低下はプラセボ比で2.4mg/2.4mg群18.4mmol/mol、1mg/1mg群15.7mmol/mol。体重は10〜12%減少。CagriSema両群で重症低血糖の報告はなかった。"
   },
   {
-   "title": "REIMAGINE 1：食事・運動療法のみの2型糖尿病でのCagriSema",
-   "journal": "The Lancet Diabetes & Endocrinology（2026年、14巻: 649-661）",
+   "title": "Efficacy and safety of once-weekly CagriSema in adults with type 2 diabetes inadequately controlled on diet and exercise: a randomised, double-blind, placebo-controlled, phase 3 study (REIMAGINE 1)",
+   "journal": "The Lancet Diabetes & Endocrinology",
    "design": "第3a相 二重盲検 プラセボ対照RCT",
    "basis": "不明",
-   "one": "189例、40週間。HbA1c 7.0〜9.5%の薬物治療歴のない2型糖尿病で、両用量ともプラセボよりHbA1c・体重を有意に改善。有害事象は主に消化器症状で軽度〜中等度。"
+   "one": "189例、40週間。HbA1c 7.0〜9.5%の薬物治療歴のない2型糖尿病で、両用量ともプラセボよりHbA1c・体重を有意に改善。有害事象は主に消化器症状で軽度〜中等度。",
+   "url": "https://doi.org/10.1016/S2213-8587(26)00126-9"
   },
   {
-   "title": "75歳以上の2型糖尿病におけるSGLT2阻害薬 vs DPP-4阻害薬（日本）",
-   "journal": "Age and Ageing（2026年8月3日号）",
+   "title": "Real-world effectiveness of SGLT2 inhibitors in adults aged 75 years or older: a target trial emulation",
+   "journal": "Age and Ageing",
    "design": "レセプトデータを用いたtarget trial emulation",
    "basis": "不明",
    "one": "野間久史氏・後藤温氏らによる日本発の研究。75歳以上でもSGLT2阻害薬はDPP-4阻害薬と比較して全死因死亡および腎関連アウトカムの低下と関連した。高齢者への処方をためらう根拠を弱める所見だが、観察研究であり脱水・サルコペニアへの配慮は依然必要である。"
-  },
-  {
-   "title": "メトホルミン無作為化割付と認知症（DPP/DPPOS）",
-   "journal": "medRxiv プレプリント（2026年8月7日）",
-   "design": "RCTの長期追跡（20年超）の事後解析",
-   "basis": "不明",
-   "one": "1,483例で2022〜2024年に認知障害を判定。メトホルミン群はプラセボ群比でオッズ比0.40（95%CI 0.17-0.97）、強化生活習慣介入群比で0.38（0.16-0.89）。ただし査読前のプレプリントであり、認知症イベント数が少なく推定は不精確。認知症全体の分布に群間差はなかった点も含め、確定的な結論とすべきではない。"
   },
   {
    "title": "子宮内膜症と2型糖尿病発症リスク",

@@ -44,12 +44,12 @@
    "why": "新規作用機序の肥満治療薬で、初の大規模な心血管安全性試験である。承認申請の前提となる結果であり、薬剤選択の議論に直結する。"
   },
   {
-   "title": "OPTIMAL-DIABETES（Optimal Blood Pressure for the prevenTIon of Major vAscuLar Events in Patients With DIABETES Mellitus。NEJM掲載の正式タイトルは未確認）",
+   "title": "Intensive Blood-Pressure Lowering in Patients with Type 2 Diabetes",
    "journal": "New England Journal of Medicine（doi:10.1056/NEJMoa2612922）",
    "ym": "2026年11月（AHA 2026で11月7日に発表、同時掲載）",
    "design": "ブラジルの多施設ランダム化比較試験。盲検の有無は確認できていない",
    "authors": "Berwanger O, ほか。全著者は未確認",
-   "url": "https://www.acc.org/latest-in-cardiology/articles/2026/11/06/14/37/sat-5pm-yoga-aha-2026",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612922",
    "basis": "不明",
    "conf": "NEJM本文は未確認。ACCの報道記事と試験登録情報に基づく",
    "one": "高血圧を伴う高リスクの2型糖尿病約9,500名で、収縮期血圧120 mmHg未満を目標とする強化降圧は、標準降圧（140 mmHg未満）に比べて、中央値約4年で主要心血管イベントを有意には減らさなかった（6.0%対6.7%）。",
@@ -85,74 +85,12 @@
    "why": "糖尿病診療で頻度の高い降圧目標に関する大規模ランダム化比較試験であり、既存の相反する結果に新たな証拠を加えた。診療の目標設定に直結する。"
   },
   {
-   "title": "FDA requires safety labeling changes for glucagon-like peptide-1 receptor agonists (GLP-1 RAs) due to potential increased risk of rare but serious eye condition",
-   "jt": "FDA Drug Safety Communication：GLP-1受容体作動薬クラスのNAION（非動脈炎性前部虚血性視神経症）リスク",
-   "journal": "FDA Drug Safety Communication（査読論文ではない）",
-   "ym": "2026年11月9日",
-   "design": "規制当局による126件のランダム化比較試験のメタ解析と、それに基づく添付文書改訂の要求",
-   "authors": "米国食品医薬品局（FDA）",
-   "url": "https://www.healio.com/news/ophthalmology/20261109/fda-to-require-naion-risk-warning-for-glp1-therapies",
-   "basis": "不明",
-   "conf": "FDA原文は未確認。Healio、Pharmacy Times、Pharmaceutical Executive、HealthDayの報道に基づく",
-   "one": "FDAは、GLP-1受容体作動薬のクラス全体でNAIONの潜在的なリスク増加があると結論し、警告・使用上の注意への追記を義務づけた。絶対リスクは非常に小さい。",
-   "sum": [
-    [
-     "研究背景",
-     "2024年の報告以降、セマグルチドとNAIONの関連が注目されてきた。動物データを検討したが、リスクを増やす機序を示す所見は確認されなかったと報じられている。個々の試験ではNAIONが少なく、FDAが開発プログラムを横断してメタ解析を行った。"
-    ],
-    [
-     "研究デザイン",
-     "GLP-1受容体作動薬の開発プログラムにおける126件のランダム化比較試験のメタ解析。"
-    ],
-    [
-     "対象患者",
-     "GLP-1療法を受けた78,217名と、比較群56,036名。"
-    ],
-    [
-     "介入/比較",
-     "GLP-1受容体作動薬対、プラセボまたは非GLP-1の血糖降下薬。"
-    ],
-    [
-     "主要評価項目",
-     "NAIONの発生。"
-    ],
-    [
-     "主な結果",
-     "NAIONはGLP-1群で10件、比較群ではプラセボで5件、非GLP-1血糖降下薬で0件であった。発生率はGLP-1群6.4件/10万人年、比較群3.8件/10万人年である。DPP-4阻害薬に対しては増加を認めたが、SGLT2阻害薬に対しては有意差がなかった。信頼区間は1.02〜2.01と報じられているが、点推定値と比較の対象は確認できなかった。市販されている全GLP-1受容体作動薬（セマグルチド、チルゼパチド、orforglipronなどを含む）で症例報告がある。"
-    ],
-    [
-     "対応",
-     "突然の無痛性の視力低下があれば眼科へ紹介する。NAIONが生じた場合は、利益が明らかに上回る場合を除き中止を検討する。"
-    ]
-   ],
-   "points": "・発生率の差は2.6件/10万人年で、約3.8万人年の治療あたり1件の増加に相当する（筆者の概算）。心血管・腎・代謝の利益と比べると、リスクは小さい。 ・イベント数が少なく（10件対5件）、推定は不安定である。比較薬によって結果が異なる点にも注意が要る。 ・米国眼科学会は、NAIONの既往がある患者では対側眼のリスクを個別に相談するよう勧めている。 ・実臨床で重要なのは、患者への症状説明と、症状が出たときの受診経路の確保である。日本の添付文書の対応は未確認である。",
-   "limits": "・各試験はNAIONを主要評価項目としておらず、イベントの定義や判定が統一されているかは確認できない。 ・イベントが15件にとどまり、信頼区間の下限は1に近い。 ・本項は報道に基づく。FDAの原文とメタ解析の詳細は未確認である。 ・研究の多くはセマグルチドに関するもので、他剤の個別データは限られるという指摘がある。",
-   "memo": "・明日からの診療で: GLP-1受容体作動薬の開始時と定期受診時に、片眼の突然の視力低下や視野欠損があれば直ちに受診するよう伝える。NAIONの既往がある患者では、眼科と相談したうえで使用を判断する。 ・カンファレンスで: ランダム化比較試験のメタ解析、観察研究、市販後報告で、稀な有害事象の因果をどう評価するかを議論する。クラスエフェクトの考え方も取り上げる。 ・患者説明: 「ごくまれだが、片目の見え方が急に悪くなる病気との関連が指摘された。急に見えにくくなったら、すぐに連絡してほしい」と伝える。",
-   "why": "糖尿病・肥満診療で広く使われる薬剤クラス全体に関わる安全性情報であり、説明内容と患者指導を直ちに変えうる。126件のランダム化比較試験を統合した解析である点も重い。"
-  },
-  {
    "title": "ANGPTL4 inhibition in adults with elevated triglyceride levels (TYDAL-TIMI 78)",
    "journal": "NEJM",
    "design": "第2a相RCT（Part A）",
    "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2612463",
    "basis": "不明",
    "one": "抗ANGPTL4抗体MAR001を、中性脂肪が高い236名に4週ごとに皮下注した試験である。12週時点のプラセボ補正した中性脂肪の変化は、300 mg群−39.1%、450 mg群−40.9%、900 mg群−45.5%であった。ベースラインで500 mg/dL以上の群では最大−72.2%であった。non-HDLコレステロールとアポBは低下し、重篤な有害事象と膵炎は報告されなかった。心血管イベントの抑制は未検証で、専門家も慎重である。確認の程度: TCTMDの報道に基づく。NEJM本文は未確認。"
-  },
-  {
-   "title": "Effect of retatrutide compared with semaglutide in adults with type 2 diabetes inadequately controlled with metformin with or without an SGLT2 inhibitor (TRANSCEND-T2D-2)",
-   "journal": "企業発表（Eli Lilly、2026年10月28日）",
-   "design": "第3相RCT（非盲検）のトップライン",
-   "url": "https://investor.lilly.com/node/55186",
-   "basis": "不明",
-   "one": "2型糖尿病1,298名を、retatrutide 9 mg、12 mg、セマグルチド2 mgに2:2:1で割り付けた80週の試験である。HbA1cはretatrutide両群で−2.2%、セマグルチドで−1.8%であった（efficacy estimand）。体重は−19.5%、−20.9%に対して−9.4%であった。有害事象による中止は4.8%、7.9%に対して2.7%であった。トリプルアゴニスト初の直接比較試験だが、非盲検でトップラインのみである。確認の程度: 企業発表と報道に基づく。査読論文は未公表。"
-  },
-  {
-   "title": "GLP-1 receptor agonists versus metformin for glycemic control and cardiovascular risk reduction in adults with prediabetes and obesity (Abstract MDP1524)",
-   "journal": "AHA Scientific Sessions 2026（抄録）",
-   "design": "後ろ向きコホート（TriNetX、傾向スコアマッチング）",
-   "url": "https://newsroom.heart.org/news/glp-1-meds-linked-to-lower-diabetes-heart-risks-than-standard-diabetes-prevention-med",
-   "basis": "不明",
-   "one": "前糖尿病と肥満を有する256,492名で、GLP-1受容体作動薬はメトホルミンに比べ、正常血糖への復帰が1.5倍、2型糖尿病が31%減、全死亡が41%減、心筋梗塞が15%減、脳卒中が20%減、心不全が25%減であった（追跡は平均約3年）。全死亡の41%減は大きく、残余交絡や投与対象の偏りを疑う。メトホルミンが第一選択である点は変わらない。確認の程度: AHAの発表資料に基づく。査読前の抄録。"
   },
   {
    "title": "甲状腺癌術後のTSH抑制療法（レボチロキシン）に伴う有害転帰のレビュー（正式タイトルは未確認）",

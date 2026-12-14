@@ -146,15 +146,6 @@
    "points": "デュアルホルモンの上乗せ効果は不明確。TIRの数値は未確認。確認：二次情報のみ。"
   },
   {
-   "title": "Trevogrumab + semaglutide（第2相）",
-   "journal": "学会報告（EASD 2026）。論文情報は未確認",
-   "design": "第2相RCT（A部n=599、B部n=376）",
-   "url": "https://diabetesonthenet.com/diabetes-primary-care/easd-2026/",
-   "basis": "不明",
-   "one": "除脂肪量の減少がプラセボ6.6%に対し3.4〜3.9%（26週）。B部の75 mg群で有意に抑制。",
-   "points": "GLP-1療法中の筋量維持が主題。機能面の改善は未確認。確認：二次情報のみ。"
-  },
-  {
    "title": "Diabetes prevalence in Mauritius, 1987-2021",
    "journal": "The Lancet Diabetes & Endocrinology",
    "design": "反復横断調査（OGTT）",
@@ -171,15 +162,6 @@
    "basis": "不明",
    "one": "2026年版ガイドライン目標を超えるLDL-C保有者の割合を推定。",
    "points": "数値は取得できず内容未確認。脂質管理目標の議論に有用。確認：書誌情報のみ。"
-  },
-  {
-   "title": "Cancer incidence in type 2 diabetes in Denmark, 2010-2022",
-   "journal": "学会報告（EASD 2026）。論文情報は未確認",
-   "design": "デンマーク全国データ解析",
-   "url": "https://diabetesonthenet.com/diabetes-primary-care/easd-2026/",
-   "basis": "不明",
-   "one": "糖尿病でがん罹患率は男性12%・女性22%高く、肥満関連がんは男性45%・女性30%高い。",
-   "points": "がん検診の重要性を示唆。観察研究で交絡が残る。確認：二次情報のみ。"
   }
  ]
 }

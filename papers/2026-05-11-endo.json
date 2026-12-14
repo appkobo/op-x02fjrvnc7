@@ -3,7 +3,7 @@
  "week": "2026-05-11",
  "items": [
   {
-   "title": "Cardiovascular Outcomes with Tirzepatide versus Dulaglutide in Type 2 Diabetes (SURPASS-CVOT)",
+   "title": "Cardiovascular Outcomes with Tirzepatide versus Dulaglutide in Type 2 Diabetes",
    "jt": "SURPASS-CVOT：チルゼパチドのデュラグルチドに対する心血管アウトカム比較",
    "journal": "New England Journal of Medicine",
    "ym": "2025年12月（NEJM 2025;393:2409-2420）",
@@ -24,7 +24,7 @@
    "why": "GLP-1系薬剤同士のheadtoheadCVOTという稀少なエビデンスであり、ASCVD合併T2D例での薬剤選択を直接左右する。ガイドライン改訂にも影響しうる、今期最大級の臨床インパクトである。"
   },
   {
-   "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist for Obesity Treatment (ATTAIN-1)",
+   "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist for Obesity Treatment",
    "jt": "ATTAIN-1：経口GLP-1作動薬オルフォルグリプロンの肥満症Phase 3",
    "journal": "New England Journal of Medicine",
    "ym": "2026年（NEJMoa2511774）",
@@ -45,7 +45,7 @@
    "why": "肥満治療における経口薬の有効性確立は2026年最大級の臨床ニュースの一つで、実臨床への波及効果が極めて大きい。"
   },
   {
-   "title": "Efficacy and Safety of Baxdrostat in Uncontrolled and Resistant Hypertension (BaxHTN)",
+   "title": "Efficacy and Safety of Baxdrostat in Uncontrolled and Resistant Hypertension",
    "jt": "BaxHTN：バクスドロスタットの未制御・治療抵抗性高血圧Phase 3",
    "journal": "New England Journal of Medicine",
    "ym": "2025年（ESC 2025同時公表、NEJMoa2507109）",
@@ -66,7 +66,7 @@
    "why": "10年以上ぶりの新規作用機序の降圧薬として内分泌・腎臓・循環器に横断的に関わるクラスであり、原発性アルドステロン症診療にも波及する可能性が高い。"
   },
   {
-   "title": "Orforglipron in Early Type 2 Diabetes (ACHIEVE-1)",
+   "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist, in Early Type 2 Diabetes",
    "journal": "NEJM",
    "design": "Phase 3 RCT",
    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2505669",
@@ -74,7 +74,7 @@
    "one": "初期T2DでオルフォルグリプロンがHbA1cを最大−1.5%低下、体重も用量依存的に減少した。経口非ペプチドGLP-1作動薬としてT2D治療選択肢の拡大が期待される。"
   },
   {
-   "title": "Weekly Fixed-Dose Insulin Efsitora in Insulin-Naive T2D",
+   "title": "Weekly Fixed-Dose Insulin Efsitora in Type 2 Diabetes without Previous Insulin Therapy",
    "journal": "NEJM",
    "design": "Phase 3 RCT",
    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2502796",
@@ -82,7 +82,7 @@
    "one": "週1回固定用量エフシトラがインスリン未経験T2Dでグラルギン U100と血糖管理が同等で、低血糖頻度も類似。投与回数低減によるアドヒアランス改善が期待される。"
   },
   {
-   "title": "Oral Semaglutide and CV Outcomes in High-Risk T2D (SOUL)",
+   "title": "Oral Semaglutide and Cardiovascular Outcomes in High-Risk Type 2 Diabetes",
    "journal": "NEJM",
    "design": "Phase 3 CVOT",
    "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2501006",
@@ -90,28 +90,13 @@
    "one": "ASCVD/CKD合併T2D高齢例9,650名で、経口セマグルチド14 mg/日が3点MACEを14%低減（12.0% vs 13.8%、HR 0.86）。経口GLP-1作動薬で初のCVベネフィット確証。"
   },
   {
-   "title": "ATTAIN-MAINTAIN：注射型から経口オルフォルグリプロンへの切替え",
-   "journal": "NEJM（Phase 3b）",
-   "design": "RCT",
-   "url": "https://news.weill.cornell.edu/news/2026/05/oral-glp-1-medication-helps-patients-maintain-weight-loss",
-   "basis": "不明",
-   "one": "チルゼパチド/セマグルチド先行例で切替え後オルフォルグリプロン群は体重減少の74.7%維持、プラセボ群49.2%。注射→経口メンテナンスの実現可能性を支持。"
-  },
-  {
-   "title": "Lorundrostat for Uncontrolled Hypertension (Launch-HTN)",
-   "journal": "NEJM",
+   "title": "Lorundrostat in Participants With Uncontrolled Hypertension and Treatment-Resistant Hypertension: The Launch-HTN Randomized Clinical Trial",
+   "journal": "JAMA",
    "design": "Phase 3 RCT",
-   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2501440",
+   "url": "https://doi.org/10.1001/jama.2025.9413",
    "basis": "不明",
-   "one": "選択的アルドステロン合成酵素阻害薬ロランドロスタットが未制御高血圧で収縮期血圧をプラセボ補正で約7-9 mmHg低下。バクスドロスタットと並ぶ新規クラスの有力候補。"
-  },
-  {
-   "title": "FDA approval and PETITE-T1D data of teplizumab for children ≥1 yr",
-   "journal": "Diabetologia / FDA",
-   "design": "Phase 4 OL",
-   "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-04-22-05-05-00-3278650",
-   "basis": "不明",
-   "one": "2026年4月、テプリズマブが1歳以上のStage 2 T1Dへの適応拡大承認。PETITE-T1D中間解析で15例中13例（89.6%）が観察期間内Stage 3に進展せず、安全性も大きな問題なし。"
+   "one": "選択的アルドステロン合成酵素阻害薬ロランドロスタットが未制御高血圧で収縮期血圧をプラセボ補正で約7-9 mmHg低下。バクスドロスタットと並ぶ新規クラスの有力候補。",
+   "ym": "2025年7月"
   },
   {
    "title": "Long-Term Durability of Active Surveillance of Low-Risk PTC",

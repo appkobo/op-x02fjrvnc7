@@ -43,46 +43,6 @@
    "why": "経口GLP-1受容体作動薬のhead-to-head比較は初めてであり、2型糖尿病の薬物療法選択に大きな影響を与えうるランドマーク試験である。"
   },
   {
-   "title": "Weekly Icodec versus Daily Glargine U100 in Type 2 Diabetes without Previous Insulin（ONWARDS 1）ほかONWARDSプログラム全体",
-   "jt": "インスリン イコデク（Awiqli）― 世界初の週1回基礎インスリン FDA承認",
-   "journal": "New England Journal of Medicine / Lancet Diabetes & Endocrinology",
-   "ym": "2026年3月26日",
-   "design": "Phase 3a RCTプログラム（ONWARDS 1-5）",
-   "url": "https://www.prnewswire.com/news-releases/fda-approves-novo-nordisks-awiqli-the-first-and-only-once-weekly-basal-insulin-treatment-for-adults-with-type-2-diabetes-302726839.html",
-   "basis": "不明",
-   "one": "FDAが世界初の週1回投与基礎インスリン製剤であるインスリン イコデク（Awiqli）を2型糖尿病に対して承認した。毎日の注射を週1回に減らすことで、インスリン療法の負担を大幅に軽減する可能性がある。",
-   "sum": [
-    [
-     "研究背景",
-     "毎日のインスリン注射は多くの2型糖尿病患者にとって心理的負担であり、治療開始の遅れ（clinical inertia）の一因となっている。週1回投与のインスリンは、この障壁を低減することが期待されていた。"
-    ],
-    [
-     "デザイン",
-     "ONWARDSプログラムは4つのランダム化・実薬対照・treat-to-target Phase 3a試験で構成され、約2,680名の2型糖尿病成人を登録"
-    ],
-    [
-     "対象",
-     "インスリン未使用からインスリン治療中まで幅広い2型糖尿病患者"
-    ],
-    [
-     "介入/比較",
-     "週1回インスリン イコデク vs 1日1回インスリン グラルギンU100またはインスリン デグルデク"
-    ],
-    [
-     "主要評価項目",
-     "HbA1c変化量（非劣性マージン0.3%）"
-    ],
-    [
-     "主な結果",
-     "・全試験でイコデクの非劣性が確認され、一部の試験では優越性も示された ・ONWARDS 5ではイコデク+アプリ群が1日1回投与群に対して優越 ・臨床的に重要な低血糖の発生率は全体として両群で同等"
-    ]
-   ],
-   "points": "・週1回投与により注射回数を1/7に削減でき、患者の治療負担と注射関連の心理的障壁を大幅に軽減できる。 ・投与タイミングに柔軟性があり（曜日固定で±3日の調整可能）、生活パターンに合わせやすい。 ・ADA 2026ガイドラインでも週1回投与インスリンの位置づけが明記された。",
-   "limits": "・投与サイクルの2〜4日目に低血糖が起こりやすい傾向がある（薬物動態上のピークに一致）。 ・1型糖尿病への適応は現時点で取得されていない。 ・用量調整のタイミングが週1回となるため、急速な血糖変動への対応は毎日投与に劣る可能性がある。 ・長期（5年以上）の安全性データは限定的である。",
-   "memo": "・明日からの診療: 日本での承認時期に注目しつつ、基礎インスリン導入を躊躇している患者への動機づけとして情報提供できる。 ・カンファレンス: 「インスリン療法のパラダイムシフト」として、clinical inertia解消への期待と用量調整の実際を議論すべきである。 ・患者説明: 「週に1回の注射で済む新しいインスリンが海外で承認された」という情報は、インスリン導入への心理的抵抗を和らげる可能性がある。",
-   "why": "インスリン療法の歴史において画期的なマイルストーンであり、2型糖尿病管理の実臨床を変える可能性が高い。"
-  },
-  {
    "title": "Survival of Transplanted Allogeneic Beta Cells with No Immunosuppression",
    "jt": "CRISPR遺伝子編集膵島細胞移植 ― 免疫抑制薬なしでの生着に成功",
    "journal": "New England Journal of Medicine",
@@ -124,7 +84,7 @@
    "why": "免疫抑制不要の同種膵島移植というコンセプトの世界初の臨床実証であり、1型糖尿病の治療パラダイムを変える可能性を秘めた画期的報告である。"
   },
   {
-   "title": "Efficacy and safety of ecnoglutide in adults with overweight or obesity (SLIMMER)",
+   "title": "Efficacy and safety of a biased GLP-1 receptor agonist ecnoglutide in adults with overweight or obesity",
    "journal": "Lancet Diabetes Endocrinol",
    "design": "Phase 3 RCT",
    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(25)00141-X/abstract",
@@ -140,7 +100,7 @@
    "one": "GLP-1/グルカゴン受容体デュアルアゴニストpemvidutideのMASH患者を対象としたPhase 2b試験。24週時点でMASH寛解率が1.2mg群58%、1.8mg群52%（プラセボ20%）と有意な改善を達成。48週データでは肝線維化マーカーの持続的改善も確認された。Phase 3試験が2026年に計画されている。"
   },
   {
-   "title": "Orforglipron in obesity with T2D (ATTAIN-2)",
+   "title": "Orforglipron, an oral small-molecule GLP-1 receptor agonist, for the treatment of obesity in people with type 2 diabetes (ATTAIN-2)",
    "journal": "Lancet",
    "design": "Phase 3 RCT",
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)02165-8/abstract",

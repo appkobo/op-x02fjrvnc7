@@ -3,46 +3,6 @@
  "week": "2026-03-30",
  "items": [
   {
-   "title": "Retatrutide in Adults with Type 2 Diabetes: TRANSCEND-T2D-1 Phase 3 Trial",
-   "jt": "Retatrutide（GIP/GLP-1/グルカゴン三重受容体作動薬）Phase 3 TRANSCEND-T2D-1試験トップライン結果",
-   "journal": "2026年6月ADA Scientific Sessionsにて発表予定（2026年3月19日トップライン結果公表）",
-   "ym": "2026年3月（トップライン結果）",
-   "design": "Phase 3, RCT, double-blind, placebo-controlled",
-   "authors": "Eli Lilly and Company（詳細著者は学会発表・論文公開時に確定予定）",
-   "basis": "不明",
-   "one": "GIP/GLP-1/グルカゴン三重受容体作動薬retatrutideは、食事・運動療法のみで血糖コントロール不十分な2型糖尿病患者において、40週時点でHbA1cを最大2.0ポイント低下させ、体重を最大16.8%減少させた。これはtirzepatideを上回る可能性を示唆する結果である。",
-   "sum": [
-    [
-     "研究背景",
-     "Retatrutideは、GIP・GLP-1・グルカゴンの3つの受容体に作用する初のトリプルアゴニストである。Phase 2試験で有望な結果が示されていたが、2型糖尿病を対象としたPhase 3試験の結果が待たれていた。"
-    ],
-    [
-     "研究デザイン",
-     "国際共同、多施設、二重盲検、プラセボ対照RCT。40週間の介入期間。"
-    ],
-    [
-     "対象患者",
-     "HbA1c 7.0〜9.5%の2型糖尿病患者537名。食事・運動療法のみで管理されており、罹病期間の平均は2.5年であった。"
-    ],
-    [
-     "介入/比較",
-     "Retatrutide 4mg、9mg、12mg（2mgから4週ごとに漸増）またはプラセボを週1回皮下注射。"
-    ],
-    [
-     "主要評価項目",
-     "40週時点でのHbA1cのベースラインからの変化量。"
-    ],
-    [
-     "主な結果",
-     "HbA1cは、retatrutide群で1.7〜2.0ポイント低下（プラセボ群0.8ポイント）。体重は、12mg群で平均16.8%（約16.6 kg）減少し（プラセボ群2.5%）、40週時点でもなおプラトーに達していなかった。非HDLコレステロール、中性脂肪、収縮期血圧にも臨床的に意義のある改善が認められた。"
-    ]
-   ],
-   "points": "Retatrutideは、GIP/GLP-1デュアルアゴニストであるtirzepatideをさらに上回る血糖降下・体重減少効果を示す可能性がある。グルカゴン受容体への作用が追加されることで、エネルギー消費増加や肝脂肪減少といった付加的なメカニズムが期待される。トリプルアゴニストという新たなクラスが実臨床に登場すれば、肥満合併2型糖尿病の治療パラダイムがさらに大きく変わる可能性がある。",
-   "limits": "・トップライン結果のみであり、詳細なデータ（サブグループ解析、長期安全性等）は未公表である。 ・40週という観察期間は、体重減少の持続性や心血管アウトカムの評価には不十分である。 ・食事・運動療法のみの患者が対象であり、他の血糖降下薬との併用時の有効性・安全性は不明である。 ・消化器系有害事象（悪心16〜27%、下痢19〜26%、嘔吐15〜18%）はインクレチン関連薬で一般的に見られる水準であるが、dysesthesia（2.3〜4.5%）は新たな注意点である。",
-   "memo": "・明日からの診療で: 現時点では未承認であるが、今後のADA 2026での詳細発表と論文化を注視する。tirzepatide以上の効果が確認されれば、肥満合併2型糖尿病における治療選択肢が大きく広がる。 ・カンファレンスで: GIP/GLP-1/グルカゴンのトリプルアゴニストという新規作用機序を解説し、既存のデュアルアゴニスト（tirzepatide）との差異を議論する。グルカゴン作用による血糖上昇への懸念が臨床的に問題とならなかった点を強調する。 ・患者説明: 「肥満と糖尿病の両方により強力に効く可能性のある新しい注射薬の大規模な臨床試験で、非常に良い結果が出た。今後、使えるようになる可能性がある」と伝える。",
-   "why": "GIP/GLP-1/グルカゴン三重受容体作動薬という新規クラスの初のPhase 3試験結果であり、HbA1c低下と体重減少の両面でこれまでの薬剤を凌駕する可能性を示した。2型糖尿病・肥満治療の次世代を担う薬剤として、臨床的インパクトは極めて大きい。"
-  },
-  {
    "title": "Prediabetes remission and cardiovascular morbidity and mortality: post-hoc analyses from the Diabetes Prevention Program Outcome study and the DaQing Diabetes Prevention Outcome study",
    "jt": "前糖尿病の寛解と心血管疾患の罹患率・死亡率：DPPOSおよびDaQingDPOSの事後解析",
    "journal": "The Lancet Diabetes & Endocrinology",
@@ -125,7 +85,7 @@
    "one": "高所得国11地域で2型糖尿病患者の心血管死亡率が低下し、がんや認知症が主要死因として浮上。心血管疾患はもはや普遍的な最大死因ではなくなった。"
   },
   {
-   "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist, in Early Type 2 Diabetes (ACHIEVE-1)",
+   "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist, in Early Type 2 Diabetes",
    "journal": "NEJM",
    "design": "Phase 3 RCT",
    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2505669",

@@ -71,38 +71,7 @@
    "why": "内分泌専門医の中核トピックであるPA・レニン-アルドステロン系に対し、新たな治療アプローチが本格的に登場した点で重要。BaxHTN（バクスドロスタット）Phase 3とも併せ、領域全体のパラダイムが動いている。"
   },
   {
-   "title": "Positive Topline Phase 3 Results for Subcutaneous TEPEZZA (teprotumumab) in Adults with Moderate-to-Severe Active Thyroid Eye Disease",
-   "journal": "Phase 3 試験トップライン（査読付き論文未公開）",
-   "ym": "2026年4月",
-   "design": "Phase 3、ランダム化、二重盲検、プラセボ対照、皮下注デバイス試験",
-   "url": "https://www.amgen.com/newsroom/press-releases/2026/04/amgen-announces-positive-topline-phase-3-results-for-subcutaneous-tepezza-in-adults-living-with-moderate-to-severe-active-thyroid-eye-disease",
-   "basis": "不明",
-   "one": "この発表は、活動期の中等度〜重度甲状腺眼症に対し、皮下投与型テプロツムマブ（オンボディインジェクター製剤）が24週時の眼球突出反応率77%を達成し主要評価項目を満たしたことを示し、これまで点滴静注のみであった治療の投与経路を大きく改善する可能性を示している。",
-   "sum": [
-    [
-     "研究背景",
-     "テプロツムマブ（IGF-1R阻害抗体）は活動期甲状腺眼症の唯一の標的治療薬であり、点滴静注で世界2万5000人以上に使用されてきたが、点滴室通院やルートトラブル、難聴・高血糖などの副作用が課題であった。皮下注射デバイス化により投与負担軽減と継続性向上が期待された。"
-    ],
-    [
-     "デザイン",
-     "多施設、ランダム化、二重盲検、プラセボ対照、平行群間試験。患者にオンボディインジェクター（OBI）で皮下注テプロツムマブを24週投与し、眼球突出反応率（2mm以上の改善）を主要評価項目に設定。"
-    ],
-    [
-     "主要評価項目",
-     "24週時点の眼球突出反応率。"
-    ],
-    [
-     "主な結果",
-     "主要評価項目を達成し、テプロツムマブOBI群で眼球突出反応率77%という統計学的・臨床的に意味のある効果を示した。安全性プロファイルは静注製剤と同様で、新たな安全性シグナルは確認されなかった。"
-    ]
-   ],
-   "points": "・通院点滴が不要となれば、活動期甲状腺眼症患者へのアクセスが大幅に改善する。 ・皮下注デバイスは在宅自己注射の道を開き、患者QOLとアドヒアランスの両面で恩恵が大きい。 ・静注テプロツムマブ既知の副作用（難聴、高血糖、筋痙攣、月経変化など）は皮下投与でも引き続き注意が必要。",
-   "limits": "・現時点ではトップライン発表のみで、査読付き論文・全データは未公開。長期効果や再発率は追加報告待ち。 ・直接比較ではなく、過去の静注試験との横断的比較に依存する側面がある。 ・日本での承認状況・薬価収載は未定であり、保険診療への組み込みには時間を要する。",
-   "memo": "・明日からの診療: 中等度〜重度の活動期Graves眼症の治療選択肢として皮下注デバイスの登場が見込まれることを念頭に、現在のステロイドパルス・眼窩減圧術中心の治療フローを将来的に再構築する準備をしておく。 ・カンファレンス: 国内でのテプロツムマブ承認状況とのギャップ、および日本人での甲状腺眼症の重症度分布を踏まえて適応患者像を議論する材料となる。 ・患者説明: 「点滴ではなく注射での治療が海外で開発されており、近い将来選択肢が増える可能性がある」と説明できる。",
-   "why": "甲状腺領域で近年最も大きく治療パラダイムが動いているTED（甲状腺眼症）に直接関わる発表である。直近（2026年4月）のホットトピックであり、領域の最前線として共有する価値が高い。"
-  },
-  {
-   "title": "Efficacy and Safety of Baxdrostat in Uncontrolled and Resistant Hypertension (BaxHTN)",
+   "title": "Efficacy and Safety of Baxdrostat in Uncontrolled and Resistant Hypertension",
    "journal": "NEJM",
    "design": "Phase 3 RCT",
    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2507109",
@@ -156,7 +125,7 @@
    "points": "近未来のT2D薬物療法の地図を提供し、薬剤選択や臨床試験フォローの指針となる。"
   },
   {
-   "title": "Oral Muvalaplin for Lowering of Lipoprotein(a) (KRAKEN)",
+   "title": "Oral Muvalaplin for Lowering of Lipoprotein(a): A Randomized Clinical Trial",
    "journal": "JAMA",
    "design": "Phase 2 RCT",
    "url": "https://pubmed.ncbi.nlm.nih.gov/39556768/",

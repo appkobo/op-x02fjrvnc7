@@ -66,14 +66,7 @@
    "why": "2026年4月公表のJAMA論文で、内分泌診療で頻繁に遭遇する課題（高齢者のレボチロキシン継続妥当性）に直接答えるものである。低用量例の高い中止成功率は明日からの処方判断に応用可能で、deprescribing（処方解除）の議論を後押しする。"
   },
   {
-   "title": "Retatrutide in Obesity and Knee Osteoarthritis (TRIUMPH-4)",
-   "journal": "Eli Lilly Press（NEJM/Lancet掲載予定）",
-   "design": "Phase 3 RCT",
-   "basis": "不明",
-   "one": "GLP-1/GIP/グルカゴン3重作動薬レタトルチドが12mgで68週時に体重平均−28.7%、WOMAC疼痛スコアを最大75.8%改善した。肥満＋膝関節症の併存例における新たな治療選択肢となる。"
-  },
-  {
-   "title": "Tirzepatide for Obesity Treatment and Diabetes Prevention (SURMOUNT-1 long-term)",
+   "title": "Tirzepatide for Obesity Treatment and Diabetes Prevention",
    "journal": "NEJM",
    "design": "Phase 3 RCT",
    "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2410819",
@@ -81,7 +74,7 @@
    "one": "肥満＋前糖尿病でチルゼパチドを176週投与、糖尿病発症率1.3% vs プラセボ13.3%（HR 0.07）。中止17週後でも2.4% vs 13.7%（HR 0.12）と効果が持続した。糖尿病一次予防のための薬物療法の根拠を提供。"
   },
   {
-   "title": "Once-Monthly Maridebart Cafraglutide for Obesity (MariTide Phase 2)",
+   "title": "Once-Monthly Maridebart Cafraglutide for the Treatment of Obesity — A Phase 2 Trial",
    "journal": "NEJM",
    "design": "Phase 2 RCT",
    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2504214",

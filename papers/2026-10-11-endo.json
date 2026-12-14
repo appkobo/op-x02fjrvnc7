@@ -123,35 +123,11 @@
    "why": "日本人2型糖尿病を対象とした前向きコホートで、国内診療との関連が強いため。ただしエビデンスの強さは限定的である。"
   },
   {
-   "title": "ZUPREME-2（ペトレリンチド、肥満・過体重を伴う2型糖尿病）",
-   "journal": "査読論文は未確認（企業トップラインのプレスリリース、2026年10月7日）",
-   "design": "第2相RCT",
-   "url": "https://www.hcplive.com/view/zupreme-2-petrelintide-outperforms-placebo-for-weight-loss-in-t2d-and-obesity",
-   "basis": "不明",
-   "one": "220名、28週。体重は最大約9.2％減（プラセボ最大約2％）、HbA1cのプラセボ補正低下は0.61〜0.88ポイント。消化器症状による中止は1.9％対1.7％。HbA1cの低下幅は他剤より小さいとの指摘がある。査読前で慎重に解釈する。"
-  },
-  {
    "title": "Beyond Traditional Glycemic Measures: CGM Glycemic Profiles Reveal Associations With Cardiometabolic Risk in Individuals Without Diabetes",
    "journal": "Diabetes Care",
    "design": "横断解析（Framingham Heart Study）",
    "basis": "不明",
    "one": "糖尿病・心血管疾患のない約1,300名。平均血糖や140 mg/dL超の時間割合が高いほど、高血圧・脂質異常のリスクと関連した。横断研究であり、将来の予測能や因果は示せない。"
-  },
-  {
-   "title": "1型糖尿病に対するダパグリフロジン＋持続ケトン測定（豪州）",
-   "journal": "EASD 2026学会発表（査読論文は未確認）",
-   "design": "RCT（小規模）",
-   "url": "https://diatribe.org/diabetes-research/top-diabetes-news-easd-2026",
-   "basis": "不明",
-   "one": "成人65名、3か月。TIRが改善し、低血糖やDKAの増加はなかったと報告された。小規模・短期であり、1型糖尿病でのSGLT2阻害薬は国内で適応外のため、参考情報にとどめる。"
-  },
-  {
-   "title": "PRO-MENTAL研究：CGM指標と翌日のQOL",
-   "journal": "EASD 2026学会発表（査読論文は未確認）",
-   "design": "観察研究（生態学的瞬間評価）",
-   "url": "https://www.sciencedaily.com/releases/2026/09/260927225019.htm",
-   "basis": "不明",
-   "one": "1型・2型糖尿病400名、14日間。TIR（70〜140 mg/dL）が高い日の翌日はQOLが良く、血糖変動が大きい日の翌日もQOLが良いという意外な関連があった。観察研究であり、血糖管理が不良でよいという意味ではない。"
   }
  ]
 }

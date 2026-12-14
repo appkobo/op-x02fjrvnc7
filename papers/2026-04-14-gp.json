@@ -13,36 +13,43 @@
    "points": "システム的減薬推進の実装モデル。"
   },
   {
-   "title": "INTE-COMM",
-   "journal": "Lancet",
+   "title": "Integrated community-based versus facility-based care for people with HIV, diabetes, and hypertension in sub-Saharan Africa (INTE-COMM): an open-label, multicountry, cluster-randomised trial",
+   "journal": "The Lancet",
    "design": "RCT",
    "basis": "不明",
    "one": "HIV・DM・HTN統合コミュニティケアは施設ケアと同等。",
-   "points": "慢性疾患統合管理の地域モデル。"
+   "points": "慢性疾患統合管理の地域モデル。",
+   "ym": "2026年3月",
+   "url": "https://doi.org/10.1016/S0140-6736(25)02641-8"
   },
   {
-   "title": "SDH-EHR Tool",
-   "journal": "Ann Fam Med",
+   "title": "Social Risk–Informed Decision Support and Blood Pressure Control in a Primary Care Cluster Randomized Controlled Trial",
+   "journal": "Annals of Family Medicine",
    "design": "RCT",
    "basis": "不明",
    "one": "EHR統合社会的リスクツールで血圧コントロール改善。",
-   "points": "SDH介入を診療フローに組み込むモデル。"
+   "points": "SDH介入を診療フローに組み込むモデル。",
+   "ym": "2026年3月",
+   "url": "https://doi.org/10.1370/afm.250244"
   },
   {
-   "title": "Calprotectin Pediatric Referral",
-   "journal": "BJGP",
+   "title": "Cost-effectiveness of a faecal calprotectin-guided referral strategy for children with chronic abdominal symptoms: a cluster randomised controlled trial",
+   "journal": "British Journal of General Practice",
    "design": "RCT",
    "basis": "不明",
-   "one": "糞便カルプロテクチンで小児紹介を最適化。",
-   "points": "非侵襲的バイオマーカーによる振り分け。"
+   "one": "オランダのプライマリケアで小児の慢性腹部症状に糞便カルプロテクチンで紹介を判断する戦略を検証したクラスターRCT。ITT解析では専門医紹介率は減らなかった（22.8%対21.9%）。",
+   "points": "糞便カルプロテクチンは炎症性腸疾患の除外には有用だが、検査を導入するだけでは小児の紹介は減らない。使うなら運用（検査結果に沿った判断）まで整える必要がある。",
+   "ym": "2026年4月",
+   "url": "https://doi.org/10.3399/BJGP.2025.0334"
   },
   {
-   "title": "Skill-mix & Trust",
-   "journal": "BJGP",
+   "title": "Implications of skill-mix change in general practice: secondary analysis of data from the GP Patient Survey",
+   "journal": "British Journal of General Practice",
    "design": "横断/質的",
    "basis": "不明",
    "one": "役職不明な診察は信頼を最大80%低下させる。",
-   "points": "多職種診療では役割明示が必須。"
+   "points": "多職種診療では役割明示が必須。",
+   "url": "https://doi.org/10.3399/BJGP.2025.0360"
   }
  ]
 }

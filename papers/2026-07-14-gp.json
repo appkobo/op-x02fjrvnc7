@@ -33,12 +33,13 @@
    "points": "AI記録は必ずレビュー・修正前提で運用"
   },
   {
-   "title": "GP-患者関係の継続性と緊急入院・医療費（オランダ48診療所・10万450名の解析）",
+   "title": "Association of General Practice Continuity With Hospital Admissions and Costs: A Retrospective Study",
    "journal": "Annals of Family Medicine",
    "design": "コホート",
    "basis": "不明",
    "one": "同一診療所への5年超の登録は緊急入院のオッズが9〜21%低く、医療費も17〜28%低い",
-   "points": "関係の「継続期間」自体が転帰改善と関連。かかりつけ機能の価値を定量的に裏づける"
+   "points": "関係の「継続期間」自体が転帰改善と関連。かかりつけ機能の価値を定量的に裏づける",
+   "url": "https://doi.org/10.1370/afm.250537"
   },
   {
    "title": "Effect of Continuity of Care on Emergency Care and Hospital Admissions Among Patients Receiving Home-Based Care: A Population-Based Cohort Study",
@@ -81,7 +82,7 @@
    "points": "孤独を「臨床的優先課題」として捉える契機。簡便な尺度で拾い上げが可能"
   },
   {
-   "title": "Fast Antimicrobial Susceptibility Testing for Gram-Negative Bacteremia（FAST試験）",
+   "title": "Fast Antimicrobial Susceptibility Testing for Gram-Negative Bacteremia: The FAST Randomized Clinical Trial",
    "journal": "JAMA",
    "design": "RCT",
    "basis": "不明",

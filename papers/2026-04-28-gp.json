@@ -13,36 +13,43 @@
    "points": "過剰診断・心理的負担を踏まえた個別検診戦略を推進。"
   },
   {
-   "title": "Incretin Weight Loss & Body Composition SR",
-   "journal": "Ann Intern Med",
+   "title": "Effect of Incretin-Based and Nonpharmacologic Weight Loss on Body Composition: A Systematic Review",
+   "journal": "Annals of Internal Medicine",
    "design": "SR/メタ解析",
    "basis": "不明",
    "one": "GLP-1RAでも生活療法でも筋量損失が予想以上の症例あり。",
-   "points": "肥満治療時に筋量保持戦略を必ず併用する根拠。"
+   "points": "肥満治療時に筋量保持戦略を必ず併用する根拠。",
+   "ym": "2026年4月",
+   "url": "https://doi.org/10.7326/ANNALS-25-00478"
   },
   {
-   "title": "Person-Centered Multimorbidity Care",
-   "journal": "Ann Fam Med",
+   "title": "Person-Centered Multimorbidity Care in UK Primary Care: Identifying Changes to Practice",
+   "journal": "Annals of Family Medicine",
    "design": "横断/質的",
    "basis": "不明",
    "one": "multimorbidityのテーラードケアに必要な3要素を同定。",
-   "points": "単疾患モデルからの脱却と疾患横断的スキル育成の指針。"
+   "points": "単疾患モデルからの脱却と疾患横断的スキル育成の指針。",
+   "ym": "2026年3月",
+   "url": "https://doi.org/10.1370/afm.250414"
   },
   {
-   "title": "Chaplaincy for OUD",
-   "journal": "Ann Fam Med",
+   "title": "Leveraging the Role of Chaplaincy to Enhance Care for Patients With Opioid Use Disorder",
+   "journal": "Annals of Family Medicine",
    "design": "その他",
    "basis": "不明",
    "one": "ブプレノルフィン外来にチャプレンを統合し12ヶ月断薬例を実現。",
-   "points": "OUDケアの全人的アプローチと多職種連携モデル。"
+   "points": "OUDケアの全人的アプローチと多職種連携モデル。",
+   "ym": "2026年3月",
+   "url": "https://doi.org/10.1370/afm.250481"
   },
   {
-   "title": "Interim Diagnoses & Missed Cancer Opportunities",
-   "journal": "BJGP",
+   "title": "“One of the hardest things in medicine is challenging an initial diagnosis.” Interim Diagnoses and Missed Opportunities for Diagnosing Cancer in Primary Care: A Qualitative Study",
+   "journal": "British Journal of General Practice",
    "design": "横断/質的",
    "basis": "不明",
    "one": "初期診断を覆す難しさが見逃しの主因と同定。",
-   "points": "診断推論教育における意図的再評価行動の組み込みが必要。"
+   "points": "診断推論教育における意図的再評価行動の組み込みが必要。",
+   "url": "https://doi.org/10.3399/BJGP.2025.0688"
   }
  ]
 }
