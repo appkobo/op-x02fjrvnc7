@@ -33,22 +33,6 @@
    "points": "飛蚊症を軽視せず、急性・多数なら眼科紹介を。問診がリスク層別化の鍵。"
   },
   {
-   "title": "Oral Semaglutide and Heart Failure Outcomes in Persons With Type 2 Diabetes: A Secondary Analysis of the SOUL Randomized Clinical Trial",
-   "journal": "JAMA Internal Medicine",
-   "design": "RCT",
-   "basis": "不明",
-   "one": "経口セマグルチドは、心不全既往のある2型糖尿病患者において心不全関連イベントを22%低減した（HR 0.78）。特にHFpEFでは41%低減（HR 0.59）。",
-   "points": "先行するSOUL試験のMACE低減に加え、心不全アウトカムでも有効性を示した。注射不要のGLP-1RAが心不全合併T2DM患者にも恩恵をもたらす可能性。"
-  },
-  {
-   "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist for Obesity Treatment",
-   "journal": "New England Journal of Medicine",
-   "design": "RCT",
-   "basis": "不明",
-   "one": "経口小分子GLP-1RA オルフォルグリプロン36mg群は72週で体重11.2%減少（プラセボ2.1%）。食事・水分制限なしで服用可能。",
-   "points": "注射型GLP-1RAの代替として、食事制限のない経口剤が肥満治療に登場する可能性。プライマリケアでの肥満管理の選択肢が大きく広がる。"
-  },
-  {
    "title": "Antithrombotic Therapy Discontinuation, Bleeding, and Thromboembolic Events in Patients With Cancer During the Last Phase of Life: Insights From Primary Care Records",
    "journal": "Annals of Family Medicine",
    "design": "コホート",

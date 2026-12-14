@@ -14,13 +14,11 @@
   },
   {
    "title": "Oral Semaglutide and Cardiovascular Outcomes in High-Risk Type 2 Diabetes",
-   "jt": "経口セマグルチドは高リスク2型糖尿病患者の心血管イベントを14%低減：SOUL試験",
-   "journal": "New England Journal of Medicine",
-   "ym": "2025年3月（NEJM.org公開）",
-   "design": "RCT",
+   "journal": "NEJM",
+   "design": "Phase 3 CVOT",
+   "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2501006",
    "basis": "不明",
-   "one": "経口セマグルチドが高リスクT2DM患者のMACEを14%低減。",
-   "points": "注射不要のGLP-1RAで心血管保護を達成。処方の選択肢が拡大。"
+   "one": "ASCVD/CKD合併T2D高齢例9,650名で、経口セマグルチド14 mg/日が3点MACEを14%低減（12.0% vs 13.8%、HR 0.86）。経口GLP-1作動薬で初のCVベネフィット確証。"
   },
   {
    "title": "Personal GP continuity improves healthcare outcomes in primary care populations: a systematic review",

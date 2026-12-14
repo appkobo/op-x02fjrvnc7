@@ -3,17 +3,6 @@
  "week": "2026-11-23",
  "items": [
   {
-   "title": "Intensive Blood-Pressure Lowering in Patients with Type 2 Diabetes",
-   "jt": "2型糖尿病の降圧目標<120は心血管イベントを有意に減らさず、腎イベントは増加",
-   "journal": "The New England Journal of Medicine",
-   "ym": "2026年11月",
-   "design": "RCT",
-   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612922",
-   "basis": "不明",
-   "one": "ブラジル33施設・2型糖尿病高リスク高血圧9,476名で収縮期血圧<120 vs <140 mmHgを比較。到達SBP 121.8 vs 135.4 mmHgだったが主要心血管複合アウトカムはHR 0.90（95%CI 0.77-1.06）で有意差なし、腎複合アウトカムは5.7% vs 3.7%と強化群で多かった。",
-   "points": "BPROAD（陽性）とACCORD BP（陰性）の議論に新たな中立的RCTが加わった。統合解析ではHR 0.84と利益が示唆されるが、腎機能悪化の増加を踏まえると、糖尿病患者全員に<120を一律適用するのではなく、eGFR・フレイル・起立性低血圧を見ながら<130前後を基本に個別化する方針が妥当である。"
-  },
-  {
    "title": "Steatotic Liver Disease Risk Scores to Predict Cirrhosis and Hepatocellular Carcinoma",
    "jt": "脂肪性肝疾患の肝硬変予測はSAFE・FIB-4が有用、HCC予測は不十分",
    "journal": "JAMA Internal Medicine",
@@ -25,17 +14,6 @@
    "points": "プライマリケアでのMASLD/SLDのトリアージにFIB-4（および利用可能ならSAFE）を用いる現行の流れを大規模データで裏付けた。一方、非肝硬変からのHCCを拾う手段は未確立であり、スコアでHCCリスクを過度に安心・不安視しないことが重要である。"
   },
   {
-   "title": "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)",
-   "jt": "Lp(a)を78%下げても心血管イベントは減らず（Lp(a)HORIZON）",
-   "journal": "The New England Journal of Medicine",
-   "ym": "2026年11月",
-   "design": "RCT",
-   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610159",
-   "basis": "不明",
-   "one": "Lp(a)≥70 mg/dLの心血管疾患既往8,323名でアンチセンス薬pelacarsen月1回皮下注 vs プラセボを比較。Lp(a)は平均78%低下したが、MACEまでの時間に差はなく、Lp(a)≥90 mg/dLのサブグループでも中立的だった。",
-   "points": "「Lp(a)を下げればイベントが減る」という仮説が初の大規模アウトカム試験で支持されなかった。Lp(a)はリスク層別化マーカーとしての価値は残るが、現時点では測定結果に基づく治療は従来リスク因子（LDL-C・血圧・喫煙等）の徹底であることを再確認させる。"
-  },
-  {
    "title": "Orforglipron for Obstructive Sleep Apnea: Results From 2 Randomized Clinical Trials (ATTAIN-OSA)",
    "journal": "JAMA",
    "ym": "2026年11月",
@@ -44,16 +22,6 @@
    "basis": "不明",
    "one": "BMI≥27の中等症〜重症OSA患者を対象とした2つの第3相RCT（PAP非使用363名、PAP使用349名）で、経口GLP-1受容体作動薬orforglipronは52週時のAHIをプラセボより約12〜13回/時多く減少させた。消化器系有害事象は約7割と多かった。",
    "points": "肥満合併OSAに対し、経口薬での体重減少がAHI改善につながることを示した。ただしAHIは平均50回/時台から約17回/時の減少にとどまり、多くは中等症以上が残るためPAPの代替ではなく併用・補完と位置づけるべきである。"
-  },
-  {
-   "title": "Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease",
-   "journal": "The New England Journal of Medicine",
-   "ym": "2026年11月",
-   "design": "RCT",
-   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612126",
-   "basis": "不明",
-   "one": "ASCVD・CKD・hsCRP≥2 mg/Lの6,376名（ZEUS試験）でIL-6阻害薬ziltivekimab月1回皮下注 vs プラセボ。hsCRPは大きく低下したが3点MACEは17.6% vs 17.7%（HR 0.99）で差がなく、重篤感染症・蜂窩織炎・VTE・血小板減少が増えた。",
-   "points": "「炎症を下げれば心血管イベントが減る」というCANTOS以来の仮説が、高リスクCKD集団では支持されなかった。hsCRPを治療標的とする考えには慎重であるべきで、CKD合併ASCVDでは従来の確立した治療の最適化が引き続き中心となる。"
   },
   {
    "title": "Recording of Pharmacy First consultations in general practice records in England: an observational study of the service's first year using OpenSAFELY",

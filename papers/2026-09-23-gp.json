@@ -3,17 +3,6 @@
  "week": "2026-09-23",
  "items": [
   {
-   "title": "Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults",
-   "jt": "70歳以上の一次予防スタチン、イベントは減るが「元気な余命」は延びない（STAREE）",
-   "journal": "New England Journal of Medicine",
-   "ym": "2026年8月",
-   "design": "RCT",
-   "url": "https://www.nejm.org/doi/10.1056/NEJMoa2607314",
-   "basis": "不明",
-   "one": "心血管疾患・糖尿病・認知症の既往がない70歳以上9,971名を対象にアトルバスタチン40mgとプラセボを比較した豪州のプラセボ対照RCT。主要心血管イベントは6.0%対8.3%（P<0.001）と有意に減少したが、無障害生存（死亡・認知症・持続的身体障害の複合）には差がなかった。",
-   "points": "「高齢だからスタチンは不要」という消極的判断を見直す根拠になる一方、患者が最も重視する自立期間は延びなかった。予後が5年に満たない患者やフレイル例では開始を控える判断が合理的であり、処方時は「心筋梗塞・脳卒中は減るが寝たきりや認知症を防ぐ根拠はない」と正直に伝えるべきだ。"
-  },
-  {
    "title": "Immediate Ambulatory Electrocardiographic Monitoring in Syncope",
    "jt": "原因不明の失神への即時14日間心電図、診断はつくが再発は減らない（ASPIRED）",
    "journal": "New England Journal of Medicine",

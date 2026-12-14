@@ -3,28 +3,6 @@
  "week": "2026-11-02",
  "items": [
   {
-   "title": "Discontinuation of statins for primary prevention of atherosclerotic cardiovascular disease in adults aged 75 years or older (SAGA/SITE): a multicentre, open-label, pragmatic, non-inferiority randomised trial",
-   "jt": "75歳以上の一次予防スタチンは中止できるか",
-   "journal": "The Lancet Healthy Longevity",
-   "ym": "2026年8月",
-   "design": "RCT",
-   "url": "https://www.thelancet.com/journals/lanhl/article/PIIS2666-7568(26)00068-1/fulltext",
-   "basis": "不明",
-   "one": "75歳以上（平均約80歳）の一次予防スタチンを中止しても、3年間の全死亡・主要心血管イベント・QOLに有意差はなかった（非劣性の枠組み）。中止群ではLDLが約50%上昇した。",
-   "points": "高齢者の一次予防スタチンは、状態の安定した例で中止を検討する選択肢になりうる。ただし対象は比較的健康な集団で、全例に中止を勧める結論ではない。"
-  },
-  {
-   "title": "Continuous Glucose Monitoring in Non–Insulin-Treated Type 2 Diabetes",
-   "jt": "非インスリン2型糖尿病でもCGMでHbA1cが下がる",
-   "journal": "The New England Journal of Medicine",
-   "ym": "2026年10月",
-   "design": "RCT",
-   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608571",
-   "basis": "不明",
-   "one": "プライマリケア施設の非インスリン治療2型糖尿病（HbA1c 7.5%以上）で、26週時のHbA1cはリアルタイムCGM群で約1.6ポイント低下し、通常ケア群より約0.9ポイント大きく低下した（スポンサー報告値）。",
-   "points": "血糖コントロール不良の非インスリン例にもCGMの適応を広げる根拠になりうる。ただしメーカー資金の非盲検試験で、費用対効果・長期の臨床転帰は未確認である。"
-  },
-  {
    "title": "Intensive vs Standard Blood Pressure Lowering in People With and Without Chronic Kidney Disease: A Systematic Review and Meta-Analysis",
    "jt": "強化降圧の心血管益はCKDでも同様",
    "journal": "JAMA Cardiology",

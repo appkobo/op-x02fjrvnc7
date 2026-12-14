@@ -141,12 +141,14 @@
    "one": "糖尿病のない成人309名。治療方針推定で体重は1.7/1.7 mg群−19.4％、1.0/1.0 mg群−18.6％、プラセボ−4.6％。20％以上の減量は47.5％、44.7％対5.6％。有害事象による中止は2.9％、4.9％対4.9％。最大用量（2.4/2.4 mg）の約20％減と近い効果が低用量でも得られた。用量間比較の検出力はない。同号の論評は「最大用量でなく適正用量を」と論じている。確認の程度: 企業発表と報道に基づく。"
   },
   {
-   "title": "Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease (ZEUS)",
-   "journal": "New England Journal of Medicine（2026年11月7日）",
-   "design": "第3相RCT（二重盲検、イベント駆動型）",
+   "title": "Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease",
+   "journal": "The New England Journal of Medicine",
+   "ym": "2026年11月",
+   "design": "RCT",
    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2612126",
    "basis": "不明",
-   "one": "ASCVD、CKD、高感度CRP高値を有する6,376名。抗IL-6抗体ジルチベキマブ月1回は炎症マーカーを下げたが、中央値33か月の3-point MACEは17.6％対17.7％（HR 0.99、95％CI 0.88〜1.11）、腎複合アウトカムもHR 1.05で差がなかった。参加者は高齢で糖尿病罹病期間が長く、心不全合併も多かった。CKD合併糖尿病での抗炎症療法には、まだ確立した選択肢がないことを示す。確認の程度: 報道に基づく。"
+   "one": "ASCVD・CKD・hsCRP≥2 mg/Lの6,376名（ZEUS試験）でIL-6阻害薬ziltivekimab月1回皮下注 vs プラセボ。hsCRPは大きく低下したが3点MACEは17.6% vs 17.7%（HR 0.99）で差がなく、重篤感染症・蜂窩織炎・VTE・血小板減少が増えた。",
+   "points": "「炎症を下げれば心血管イベントが減る」というCANTOS以来の仮説が、高リスクCKD集団では支持されなかった。hsCRPを治療標的とする考えには慎重であるべきで、CKD合併ASCVDでは従来の確立した治療の最適化が引き続き中心となる。"
   },
   {
    "title": "Clinical and metabolic subtypes of recent-onset adult type 1 diabetes: a prospective cohort study",

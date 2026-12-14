@@ -43,46 +43,6 @@
    "why": "肥満合併2型糖尿病という日常診療の中核テーマで、研究デザインが強く（第3相RCT）、今後の治療体系を変えうる新規クラスの重要データであるため。"
   },
   {
-   "title": "Once-weekly semaglutide 7·2 mg in adults with obesity (STEP UP): a randomised, controlled, phase 3b trial",
-   "journal": "The Lancet Diabetes & Endocrinology",
-   "ym": "2025〜2026年",
-   "design": "第3b相 ランダム化比較試験（実薬・プラセボ対照）",
-   "authors": "STEP UP試験グループ",
-   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(25)00226-8/abstract",
-   "basis": "不明",
-   "one": "セマグルチドの高用量7.2mgは、従来承認用量の2.4mgよりもさらに強い減量効果を示し、72週で平均約18.7%の体重減少を達成した。用量を上げることで肥満治療の到達点をさらに引き上げられる可能性を示す。",
-   "sum": [
-    [
-     "研究背景",
-     "セマグルチド2.4mgは肥満症治療の標準の一つだが、より高用量で追加のベネフィットが得られるかは不明であった。"
-    ],
-    [
-     "デザイン",
-     "11か国・95施設での72週間、実薬（2.4mg）およびプラセボ対照の第3b相RCT。"
-    ],
-    [
-     "対象患者",
-     "糖尿病を伴わないBMI 30kg/m²以上の成人。"
-    ],
-    [
-     "介入／比較",
-     "週1回セマグルチド7.2mg、2.4mg、またはプラセボ（いずれも生活習慣介入併用）。"
-    ],
-    [
-     "主要評価項目",
-     "72週時の体重変化率。"
-    ],
-    [
-     "主な結果",
-     "体重変化は7.2mgで約−18.7%、2.4mgで約−15.6%、プラセボで約−3.9%。7.2mg群の約半数が20%以上、約3分の1が25%以上の減量を達成した。腹囲・血圧・血糖・脂質も改善した。"
-    ]
-   ],
-   "points": "・GLP-1受容体作動薬の「用量を上げるほど減量が増える」という用量反応性を大規模に確認した。 ・25%以上の減量は外科手術に迫る水準であり、薬物療法単独での到達域が広がった。",
-   "limits": "・7.2mgと2.4mgの差（約3%ポイント）は統計的に有意だが、臨床的意義の大きさは個々の患者背景で評価すべきである。 ・消化器有害事象や中止率など、用量増加に伴う忍容性の詳細に留意が必要である。 ・糖尿病非合併例が対象で、心血管アウトカムは本試験では評価されていない。",
-   "memo": "・明日からの診療: 本邦の承認用量とは異なるため即時の処方変更にはつながらないが、増量による上乗せ効果の見込みを理解しておく。 ・カンファレンス: 減量目標（例:15%か20%以上か）に応じた用量戦略を議論する材料になる。 ・患者説明: 「増量でさらに減量が期待できるが、消化器症状も増えうる」というトレードオフを説明する枠組みとして有用である。",
-   "why": "最重点テーマである肥満症で、承認薬の高用量化という実装可能性の高いテーマを扱い、実臨床の減量目標設定に直結するため。"
-  },
-  {
    "title": "Efficacy and safety of oral semaglutide 14 mg (flexible dose) in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two phase 3, randomised, placebo-controlled trials",
    "journal": "The Lancet",
    "ym": "2026年",
@@ -123,20 +83,6 @@
    "why": "臨床的関心が高いGLP-1のプレイオトロピー（多面的効果）に関して、質の高い大規模RCTが誇大な期待を明確に否定した点で、実践への影響とエビデンス理解の両面で重要なため。"
   },
   {
-   "title": "Continuous glucose monitoring versus self-monitoring of blood glucose in individuals with type 2 diabetes（RCT）",
-   "journal": "Lancet Diabetes & Endocrinol",
-   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00076-8/fulltext",
-   "basis": "不明",
-   "one": "基礎インスリン使用の2型糖尿病で、リアルタイムCGMがSMBGより血糖コントロールを改善した。オープンラベルである点は割り引く必要があるが、実装可能性が高い知見。"
-  },
-  {
-   "title": "Fasting vs Nonfasting, Dose-adjusted Levothyroxine Ingestion in Hypothyroidism: A Randomized Clinical Trial",
-   "journal": "J Clin Endocrinol Metab",
-   "url": "https://academic.oup.com/jcem/article/111/4/938/8402242",
-   "basis": "不明",
-   "one": "用量調整を許せば、空腹時／非空腹時のいずれの内服でも甲状腺機能が保てることを示唆。服薬タイミングに縛られない柔軟な指導につながりうる。単施設・比較的小規模の可能性に留意。"
-  },
-  {
    "title": "3 months vs 12 months of romosozumab for postmenopausal osteoporosis (LIDA)",
    "journal": "The Lancet",
    "url": "https://pubmed.ncbi.nlm.nih.gov/41621431/",
@@ -149,13 +95,6 @@
    "url": "https://academic.oup.com/jcem/advance-article/doi/10.1210/clinem/dgag115/8519556",
    "basis": "不明",
    "one": "データの乏しかった副腎性クッシング症候群でのオシロドロスタットの有効性・安全性を実臨床で示した。観察研究であり、適応・用量調整の一般化には限界がある。"
-  },
-  {
-   "title": "Efficacy and safety of a biased GLP-1 receptor agonist ecnoglutide in adults with overweight or obesity",
-   "journal": "Lancet Diabetes & Endocrinol",
-   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(25)00141-X/abstract",
-   "basis": "不明",
-   "one": "cAMPバイアス型GLP-1類似体エクノグルチドがプラセボより有意な減量を示した。新規GLP-1薬の選択肢を増やすが、既存薬との直接比較や長期成績は今後の課題。"
   },
   {
    "title": "Beyond weight loss: multisystem benefits of obesity medications",

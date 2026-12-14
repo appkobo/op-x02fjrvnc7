@@ -76,16 +76,6 @@
    "points": "「異常なし」の説明の効果は内容だけでなく伝え方（姿勢、明確な説明、アイコンタクト、協働的な言葉）に左右される。過剰な追加検査や医療機関の渡り歩きを減らすための具体的なコミュニケーション指針となる。ただしビネット実験であり実臨床での効果は未検証である。"
   },
   {
-   "title": "Glucagon-like Peptide-1 Receptor Agonists and Risk for Ischemic Optic Neuropathy: A Target Trial Emulation",
-   "journal": "Annals of Internal Medicine",
-   "ym": "2026年7月",
-   "design": "コホート",
-   "url": "https://doi.org/10.7326/annals-25-00860",
-   "basis": "不明",
-   "one": "米国の保険請求データ（2017〜2022年、18〜65歳の2型糖尿病）でのターゲットトライアル・エミュレーション。GLP-1受容体作動薬開始者は、SGLT2阻害薬・DPP-4阻害薬開始者と比べ虚血性視神経症のリスクがわずかに高かったが、18か月で1,000人に1人未満と絶対リスクは非常に低かった。同号のスウェーデン全国コホートも同様の結果であった。",
-   "points": "GLP-1RA処方時に、突然の片眼視力低下があれば速やかに受診するよう説明する根拠となる。一方、絶対リスクは極めて低く残余交絡も否定できないため、適応のある患者で処方を控える理由にはならない。"
-  },
-  {
    "title": "Continuous Glucose Monitoring in Type 2 Diabetes and Beyond: A Review",
    "journal": "JAMA Internal Medicine",
    "ym": "2026年9月",
@@ -94,16 +84,6 @@
    "basis": "不明",
    "one": "Less is Moreシリーズとして、1型糖尿病・妊娠以外（インスリン非使用の2型糖尿病、前糖尿病、非糖尿病者）での持続血糖モニタリング（CGM）のエビデンスを批判的に検討したレビュー。行動変容の補助としての有用性と、適応拡大に伴う過剰医療化のリスクを論じている。",
    "points": "市販CGMの普及で非糖尿病者やインスリン非使用者からの相談が増えている。エビデンスが乏しい領域での使用を患者と共有意思決定するための整理として有用である。"
-  },
-  {
-   "title": "Comparative Effectiveness of Glucagon-like Peptide-1 Receptor Agonists Versus Oral Agents for Insulin Discontinuation in Type 2 Diabetes: A Target Trial Emulation",
-   "journal": "Annals of Internal Medicine",
-   "ym": "2026年7月",
-   "design": "コホート",
-   "url": "https://doi.org/10.7326/annals-25-05216",
-   "basis": "不明",
-   "one": "米国退役軍人医療のEHRで、基礎インスリン使用中の2型糖尿病患者にGLP-1RA、SGLT2阻害薬、DPP-4阻害薬を追加した8,869マッチドセットを比較。3年間のインスリン中止率は16.7%、17.9%、17.1%で、GLP-1RA追加でインスリン離脱が増えることは示されなかった。",
-   "points": "「GLP-1RAを追加すればインスリンをやめられる」という期待は、日常診療では必ずしも当てはまらない。インスリンの減量・中止（deprescribing）を目指す場合は、薬剤選択だけでなく計画的な減量プロセスが必要である。"
   }
  ]
 }

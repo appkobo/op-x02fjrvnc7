@@ -72,21 +72,24 @@
   },
   {
    "title": "Efficacy and Safety of Baxdrostat in Uncontrolled and Resistant Hypertension",
-   "journal": "NEJM",
-   "design": "Phase 3 RCT",
-   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2507109",
+   "jt": "BaxHTN：バクスドロスタットの未制御・治療抵抗性高血圧Phase 3",
+   "journal": "New England Journal of Medicine",
+   "ym": "2025年（ESC 2025同時公表、NEJMoa2507109）",
+   "design": "多国籍、二重盲検、プラセボ対照、Phase 3 RCT（12週）",
+   "authors": "Brown JM, Tugwood JD, Williams B, et al.",
+   "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2507109",
    "basis": "不明",
-   "one": "796例の対照不十分高血圧で、バクスドロスタット2mgはプラセボ補正で収縮期血圧を−9.8 mmHg低下させ、すべての主要・副次評価項目を達成した。",
-   "points": "アルドステロン合成酵素阻害薬がPhase 3で確立された有効性を示し、治療抵抗性高血圧の標準治療を変えうる。"
-  },
-  {
-   "title": "Efficacy and safety of a biased GLP-1 receptor agonist ecnoglutide in adults with overweight or obesity",
-   "journal": "Lancet Diabetes \\&amp; Endocrinology",
-   "design": "Phase 3 RCT",
-   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(25)00141-X/abstract",
-   "basis": "不明",
-   "one": "多施設Phase 3試験で、エクノグルチド（週1回皮下注）はプラセボに対し48週時点で平均体重を11〜13%減少させた。",
-   "points": "cAMPシグナル選択的（βアレスチン非選択）「バイアスド」GLP-1RAという新世代肥満治療薬の臨床的有効性を示した。"
+   "one": "2剤併用下で収縮期血圧140-170 mmHgの未制御・治療抵抗性高血圧患者において、選択的アルドステロン合成酵素阻害薬バクスドロスタット1〜2 mg/日がプラセボ補正で約9 mmHgの収縮期血圧低下を達成した。新規作用機序のクラスとして初めてPhase 3で有効性を示した試験である。",
+   "sum": [
+    [
+     "概要",
+     "研究背景はミネラルコルチコイド受容体拮抗薬（MRA）が治療抵抗性高血圧の主たる選択肢である一方、女性化乳房・高K血症などの副作用が問題となっていた点である。デザインは多国籍二重盲検プラセボ対照Phase 3、対象は2剤の降圧薬で安定治療下も収縮期血圧140-170 mmHgの成人。2週間のプラセボrun-in後、収縮期≥135 mmHgの患者を1:1:1でバクスドロスタット1 mg、2 mg、プラセボに無作為割付け12週投与。結果は12週時に1 mg群でプラセボ補正−8.7 mmHg、2 mg群で−9.8 mmHg（P<0.001）の収縮期血圧低下を達成。高K血症による中止は1 mg群0.8%、2 mg群1.5%、確認された高K血症>6 mmol/Lは両群も1%、副腎機能低下例はなし。"
+    ]
+   ],
+   "points": "ARNI、SGLT2阻害薬の登場以降の新規作用機序の降圧薬として最も注目されるクラスである。原発性アルドステロン症のスクリーニング不要で、未制御・治療抵抗性高血圧全般に使える可能性がある点が大きな違いである。MRAと比べて副作用プロファイルが良好（女性化乳房なし）で選択肢の幅が広がる。",
+   "limits": "12週という短期評価で、長期の血圧管理・心血管アウトカムへの効果は別試験の結果を要する。日本人を含むアジア人のサブ解析データは限定的であり、本邦未承認である。",
+   "memo": "明日からの診療では、3剤以上で血圧コントロール不十分な症例でMRA追加の是非を検討する際の将来選択肢として認識しておく。カンファレンスでは「新規ASIクラスがPhase 3で約9 mmHg低下」と紹介し、原発性アルドステロン症との関連性を整理する。",
+   "why": "10年以上ぶりの新規作用機序の降圧薬として内分泌・腎臓・循環器に横断的に関わるクラスであり、原発性アルドステロン症診療にも波及する可能性が高い。"
   },
   {
    "title": "Rapid and Sustained Response of Biochemically Uncontrolled Acromegaly to Once-daily Oral Paltusotine (PATHFNDR-2)",

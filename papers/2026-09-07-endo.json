@@ -43,44 +43,14 @@
    "why": "・新規クラス（アミリンアナログ）の合剤を単剤と直接比較した初の第3相試験であり、今後の2型糖尿病・肥満症治療の選択肢を左右する。優先ジャーナルの大規模RCTである点も評価した。"
   },
   {
-   "title": "Glucagon-Like Peptide-1 Receptor Agonists and Risk for Ischemic Optic Neuropathy: A Target Trial Emulation",
-   "jt": "GLP-1受容体作動薬と虚血性視神経症",
+   "title": "Glucagon-like Peptide-1 Receptor Agonists and Risk for Ischemic Optic Neuropathy: A Target Trial Emulation",
    "journal": "Annals of Internal Medicine",
-   "ym": "2026年7月14日",
-   "design": "大規模保険請求データを用いたtarget trial emulation（実薬対照・新規使用者デザイン）",
-   "authors": "Dave CV, et al.（Rutgers University）",
+   "ym": "2026年7月",
+   "design": "コホート",
+   "url": "https://doi.org/10.7326/annals-25-00860",
    "basis": "不明",
-   "one": "2型糖尿病でGLP-1受容体作動薬を開始した患者では、SGLT2阻害薬やDPP-4阻害薬の開始者と比べて虚血性視神経症（ION）がやや多かった。ただし絶対リスクは18ヵ月で1万人あたり数人ときわめて低い。",
-   "sum": [
-    [
-     "研究背景",
-     "セマグルチドと非動脈炎性前部虚血性視神経症（NAION）との関連が2024年以降相次いで報告されてきたが、エビデンスは限られていた。"
-    ],
-    [
-     "デザイン",
-     "2017〜2022年の米国保険請求データを用いたtarget trial emulation。"
-    ],
-    [
-     "対象患者",
-     "18〜65歳の2型糖尿病患者。GLP-1受容体作動薬の新規開始者161,489例、SGLT2阻害薬122,114例、DPP-4阻害薬86,047例。"
-    ],
-    [
-     "介入/比較",
-     "GLP-1受容体作動薬 vs SGLT2阻害薬 vs DPP-4阻害薬（新規開始者どうしの比較）。"
-    ],
-    [
-     "主要評価項目",
-     "18ヵ月間のION発症。"
-    ],
-    [
-     "主な結果",
-     "IONはGLP-1受容体作動薬群で約9/10,000、SGLT2阻害薬群で約6/10,000、DPP-4阻害薬群で約4/10,000。相対的にはGLP-1受容体作動薬群で高かったが、いずれの群でも18ヵ月間の発症は1,000人に1人未満であった。"
-    ]
-   ],
-   "points": "・同じ号に掲載されたスウェーデン全国コホート（Ueda P らによるtarget trial emulation、35〜84歳、GLP-1受容体作動薬107,518例 vs SGLT2阻害薬185,898例）でも、1年時のNAION累積リスクは0.04% vs 0.02%と同方向の結果であった。独立した2つのデータベースで一貫した方向性が示された点は重要である。 ・ただしスウェーデン研究では、糖尿病重症度をより厳密に調整すると群間差が縮小しており、交絡の寄与が示唆される。 ・絶対リスクは低く、GLP-1受容体作動薬の心腎ベネフィットを打ち消すものではない。",
-   "limits": "・観察研究であり、残余交絡（適応による交絡、肥満・睡眠時無呼吸・小さい視神経乳頭など、IONの背景因子の偏り）を排除できない。 ・保険請求データによるIONの同定には誤分類が避けられない。 ・米国研究は18〜65歳に限定されており、高齢者への外挿には注意を要する。 ・因果関係の証明には至っていない。",
-   "memo": "・明日からの診療: GLP-1受容体作動薬の開始時に「片眼の急な視力低下・視野欠損があればすぐ受診を」と伝えることは、負担が小さく妥当な対応である。 ・カンファレンス: 「相対リスクは上がるが絶対リスクは極小」という典型例として、リスクコミュニケーションの題材になる。 ・患者説明: 数字で伝えるなら「1万人が1年半使って、数人多い程度」という水準であり、過度に不安を煽らない伝え方が望ましい。",
-   "why": "きわめて処方頻度の高い薬剤の安全性シグナルであり、優先ジャーナルに同時掲載された2本の独立した大規模研究が同方向を示した点で、臨床的インパクトが大きい。"
+   "one": "米国の保険請求データ（2017〜2022年、18〜65歳の2型糖尿病）でのターゲットトライアル・エミュレーション。GLP-1受容体作動薬開始者は、SGLT2阻害薬・DPP-4阻害薬開始者と比べ虚血性視神経症のリスクがわずかに高かったが、18か月で1,000人に1人未満と絶対リスクは非常に低かった。同号のスウェーデン全国コホートも同様の結果であった。",
+   "points": "GLP-1RA処方時に、突然の片眼視力低下があれば速やかに受診するよう説明する根拠となる。一方、絶対リスクは極めて低く残余交絡も否定できないため、適応のある患者で処方を控える理由にはならない。"
   },
   {
    "title": "Continuous Glucose Monitoring Initiation Is Associated With Reduced Mortality in Older-Onset Type 1 Diabetes Patients: A Target Trial Emulation Study Within the Veterans Health Administration",
@@ -133,10 +103,12 @@
   {
    "title": "Comparative Effectiveness of Glucagon-like Peptide-1 Receptor Agonists Versus Oral Agents for Insulin Discontinuation in Type 2 Diabetes: A Target Trial Emulation",
    "journal": "Annals of Internal Medicine",
-   "design": "退役軍人データのtarget trial emulation",
+   "ym": "2026年7月",
+   "design": "コホート",
+   "url": "https://doi.org/10.7326/annals-25-05216",
    "basis": "不明",
-   "one": "2020〜2022年、8,869組のマッチドセット。3年後のインスリン中止率はGLP-1受容体作動薬16.7%、SGLT2阻害薬17.9%、DPP-4阻害薬17.1%で差はなかった。「GLP-1を足せばインスリンをやめられる」という期待は実臨床では支持されなかった。",
-   "url": "https://doi.org/10.7326/ANNALS-25-05216"
+   "one": "米国退役軍人医療のEHRで、基礎インスリン使用中の2型糖尿病患者にGLP-1RA、SGLT2阻害薬、DPP-4阻害薬を追加した8,869マッチドセットを比較。3年間のインスリン中止率は16.7%、17.9%、17.1%で、GLP-1RA追加でインスリン離脱が増えることは示されなかった。",
+   "points": "「GLP-1RAを追加すればインスリンをやめられる」という期待は、日常診療では必ずしも当てはまらない。インスリンの減量・中止（deprescribing）を目指す場合は、薬剤選択だけでなく計画的な減量プロセスが必要である。"
   },
   {
    "title": "Cagrilintide-semaglutide (CagriSema) as an add-on to basal insulin in adults with type 2 diabetes (REIMAGINE 3): a randomised, double-blind, placebo-controlled, multicentre, phase 3 study",
