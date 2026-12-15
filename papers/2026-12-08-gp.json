@@ -74,13 +74,14 @@
    "points": "「適量飲酒は体に良い」という解釈には使えない。非飲酒者が最も低リスクであったことから、飲まない人に飲酒を勧める根拠はなく、多量飲酒者への介入の重要性を再確認する研究である。"
   },
   {
-   "title": "Reducing the Transition From Acute to Chronic Musculoskeletal Pain Among Older Adults (BETTER Randomized Clinical Trial)",
+   "title": "Educational Video and Telecare for Acute Musculoskeletal Pain in Older Adults: A Randomized Clinical Trial",
    "journal": "JAMA Network Open",
    "ym": "2026年12月",
    "design": "RCT",
    "basis": "不明",
    "one": "救急・urgent careを受診した急性筋骨格系疼痛の50歳以上330人の3群RCTで、教育動画、または動画＋看護師の電話フォロー＋プライマリケアからのメッセージは、通常ケアと比べて6か月後の疼痛スコアを統計学的に有意には改善しなかった（差は約−0.55点、事後解析の統合比較のみ有意）。",
-   "points": "急性痛の慢性化予防として低強度の教育・遠隔フォローを加えても効果は小さい。救急受診後のプライマリケア連携の重要性は残るが、より強度の高い介入や対象の絞り込みが必要と考えられる。"
+   "points": "急性痛の慢性化予防として低強度の教育・遠隔フォローを加えても効果は小さい。救急受診後のプライマリケア連携の重要性は残るが、より強度の高い介入や対象の絞り込みが必要と考えられる。",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2026.46620"
   },
   {
    "title": "Understanding suicide through coroners' narratives: a mixed-methods study of 157 coroners' reports",

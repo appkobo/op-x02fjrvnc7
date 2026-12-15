@@ -128,7 +128,7 @@
    "design": "Phase 3 RCT",
    "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2404881",
    "basis": "不明",
-   "one": "チルゼパチドは中等度〜重度OSA＋肥満患者でAHIを最大62.8%低減。51.5%が疾患消失基準を達成した。",
+   "one": "チルゼパチドは中等度〜重度OSA＋肥満患者で、52週のAHIをプラセボより1時間あたり20.0回（CPAP非使用）、23.8回（CPAP使用）多く減少させた。",
    "points": "GLP-1系薬剤がOSAという新たな適応領域で有効性を示し、CPAP以外の治療選択肢を提供する。"
   },
   {
@@ -168,12 +168,13 @@
    "points": "1型糖尿病発症後の免疫療法によるβ細胞保護の可能性を示す重要な知見である。"
   },
   {
-   "title": "Thyroid organoid models for research and therapy (Review)",
+   "title": "Human thyroid organoids: tools for understanding thyroid diseases and development",
    "journal": "Nature Reviews Endocrinology",
    "design": "Review",
    "basis": "不明",
    "one": "甲状腺オルガノイドモデルの開発が甲状腺の発生、調節異常、疾患研究を前進させた。将来的な細胞療法としての可能性と限界について論じている。",
-   "points": "甲状腺疾患の基礎・橋渡し研究の最新動向を把握でき、将来の再生医療への示唆を含む。"
+   "points": "甲状腺疾患の基礎・橋渡し研究の最新動向を把握でき、将来の再生医療への示唆を含む。",
+   "url": "https://doi.org/10.1038/s41574-026-01249-6"
   }
  ]
 }

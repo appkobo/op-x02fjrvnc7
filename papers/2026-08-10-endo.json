@@ -83,46 +83,6 @@
    "why": "脂質異常症領域でガイドラインを変えうる強いデザイン（RCT2本）の試験であり、膵炎予防という明確な臨床的意義があるため。"
   },
   {
-   "title": "Levothyroxine for subclinical hypothyroidism in older adults: no evidence of benefit on quality of life or cardiovascular outcomes: a systematic review",
-   "jt": "高齢者の潜在性甲状腺機能低下症に対するレボチロキシン：系統的レビュー",
-   "journal": "BMC Geriatrics",
-   "ym": "2026年",
-   "design": "系統的レビュー（PRISMA 2020準拠、RCT＋前向きコホート）",
-   "authors": "BMC Geriatrics掲載の系統的レビュー（PROSPERO: CRD420251176144）",
-   "basis": "不明",
-   "one": "60歳以上の軽症潜在性甲状腺機能低下症（TSH 4.5-10 mIU/L、fT4正常）では、レボチロキシン補充がQOLも心血管イベントも改善するというエビデンスはない。",
-   "sum": [
-    [
-     "研究背景",
-     "高齢者の潜在性甲状腺機能低下症（SCH）は頻度が高いが、TRUST試験など既存RCTで補充療法の利益は一貫して示されていない。"
-    ],
-    [
-     "デザイン",
-     "PubMed/MEDLINE、Embase、Scopus、Cochrane Library等を検索した系統的レビュー。"
-    ],
-    [
-     "対象患者",
-     "60歳以上、TSH 4.5-10 mIU/L・fT4正常のSCH。"
-    ],
-    [
-     "介入/比較",
-     "レボチロキシン補充 vs プラセボまたは無治療。"
-    ],
-    [
-     "主要評価項目",
-     "健康関連QOL（HRQoL）と主要有害心血管イベント（MACE）。"
-    ],
-    [
-     "主な結果",
-     "RCT 2件と前向きコホート6件（追跡60-96か月）を統合。HRQoL・MACEのいずれにも有意な利益を認めず、経過観察（active surveillance）を支持する結果であった。"
-    ]
-   ],
-   "points": "・高齢者SCHへの安易なレボチロキシン開始は避けるべきである。 ・2026年4月に紹介したJAMAのレボチロキシン減処方（deprescribing）研究とも整合する知見である。",
-   "limits": "・組み入れRCTが2件のみで、メタ解析としての検出力は限定的である。 ・TSH>10 mIU/Lの症例や明らかな症候性の症例は対象外であり、結果を外挿できない。 ・掲載誌は総合老年医学誌であり、主要5誌・専門誌ではない点に留意する。",
-   "memo": "・明日からの診療: 高齢者でTSH 4.5-10・fT4正常なら、まず数か月後の再検で持続性を確認し、経過観察を基本とする。 ・カンファレンス: 「高齢者の軽症SCHは治療より監視。開始するなら明確な適応を確認」と共有できる。 ・患者説明: 「数値がやや高いだけの場合、薬を始めるより経過を見る方が良いことが分かってきている」と説明できる。",
-   "why": "重点テーマである甲状腺領域で、日常診療で極めて頻繁に遭遇する臨床疑問に直結する系統的レビューであるため。"
-  },
-  {
    "title": "Finerenone in Patients With Chronic Kidney Disease Due to Glomerular Diseases",
    "journal": "JAMA（2026年6月）",
    "design": "RCTの事前規定サブグループ解析",

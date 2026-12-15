@@ -10,7 +10,8 @@
    "design": "観察研究",
    "basis": "不明",
    "one": "ベンゾ併用で中毒リスク約2倍、併用開始4週以内が最も高リスク。",
-   "points": "併用導入直後を高リスク期とみなし最小処方・短期フォローを。"
+   "points": "併用導入直後を高リスク期とみなし最小処方・短期フォローを。",
+   "url": "https://doi.org/10.1371/journal.pmed.1005035"
   },
   {
    "title": "Effectiveness of hypnotherapy for paediatric abdominal pain in primary care: a randomised controlled trial",
@@ -31,12 +32,13 @@
    "points": "AIの組み込み方が成果を左右。独立推論を引き出す設計が重要。"
   },
   {
-   "title": "Continuity of home-based primary care and emergency/hospital use",
-   "journal": "Annals of Family Medicine",
+   "title": "Effect of Continuity of Care on Emergency Care and Hospital Admissions Among Patients Receiving Home-Based Care: A Population-Based Cohort Study",
+   "journal": "Annals of Family Medicine 24(1)",
    "design": "コホート",
    "basis": "不明",
-   "one": "在宅プライマリケアで担当GPの継続性が75%以上だと救急受診39%減・入院35%減。",
-   "points": "在宅医療における「顔の見える継続性」が救急・入院抑制につながることを示す。"
+   "one": "バルセロナで在宅プライマリケアを受ける1,207名（平均88.5歳）で、担当GP・看護師の継続性が高いほど救急受診と入院が少なかった。担当医による受診が75%以上が目安とされた。",
+   "points": "フレイルな在宅高齢者でも継続性が救急・入院抑制と関連。訪問診療の主治医制の意義を支持",
+   "url": "https://doi.org/10.1370/afm.240637"
   },
   {
    "title": "Effectiveness of remote monitoring for patients with high cardiovascular risk: a 12-month matched cohort study in primary care",

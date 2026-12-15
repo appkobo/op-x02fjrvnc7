@@ -138,7 +138,7 @@
    "design": "第3b相RCT（用量内二重盲検、68週）",
    "url": "https://www.healio.com/news/endocrinology/20261117/lowerdose-cagrisema-reduces-body-weight-vs-placebo",
    "basis": "不明",
-   "one": "糖尿病のない成人309名。治療方針推定で体重は1.7/1.7 mg群−19.4％、1.0/1.0 mg群−18.6％、プラセボ−4.6％。20％以上の減量は47.5％、44.7％対5.6％。有害事象による中止は2.9％、4.9％対4.9％。最大用量（2.4/2.4 mg）の約20％減と近い効果が低用量でも得られた。用量間比較の検出力はない。同号の論評は「最大用量でなく適正用量を」と論じている。確認の程度: 企業発表と報道に基づく。"
+   "one": "糖尿病のない成人309名。68週の体重変化（効能推定量）は1.7/1.7 mg群−20.7％、1.0/1.0 mg群−21.0％、プラセボ−2.0％。5％以上の減量は95.1％、96.3％対33.4％。最大用量（2.4/2.4 mg）の約20％減と近い効果が低用量でも得られた。用量間比較の検出力はない。同号の論評は「最大用量でなく適正用量を」と論じている。"
   },
   {
    "title": "Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease",
@@ -172,7 +172,7 @@
    "design": "実薬対照新規使用者コホート（米国メディケア）",
    "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-2026/poster-session-3-3/concomitant-use-of-dpp4-inhibitors-and-raas-inhibitors-and-risk-of-angioedema-a-retrospective-cohort-study",
    "basis": "不明",
-   "one": "2型糖尿病でDPP-4阻害薬とSGLT2阻害薬の新規開始者を、ACE阻害薬併用、ARB併用、RAAS阻害薬なしで層別化して血管性浮腫を比較。先行の学会抄録（ISPOR 2026）では、ARB併用層でDPP-4阻害薬がHR 1.70（95％CI 1.19〜2.42）と高リスクであった。高齢者で処方頻度の高い組み合わせであり、注意喚起として有用である。確認の程度: 論文本文は未確認で、数値は学会抄録に基づく。"
+   "one": "2型糖尿病でDPP-4阻害薬とSGLT2阻害薬の新規開始者を比較。1年間の血管性浮腫の累積発生は1,000人あたり2.49対1.80で、DPP-4阻害薬で相対リスク1.38（95％CI 1.09〜1.75）と高かった（1年で約1,450人に1件の過剰）。RAAS阻害薬併用の有無で相対リスクの差はなかったが、併用者は元のリスクが高く、絶対的な増加は数値上大きかった。高齢者で処方頻度の高い組み合わせであり、注意喚起として有用である。"
   }
  ]
 }

@@ -33,12 +33,13 @@
    "points": "減薬計画の作成と心理的サポートの併用が標準となるべき。"
   },
   {
-   "title": "Beta-Blockers after Myocardial Infarction with Normal Ejection Fraction (IPD Meta-analysis)",
+   "title": "Beta-Blockers after Myocardial Infarction with Normal Ejection Fraction",
    "journal": "New England Journal of Medicine",
    "design": "SR/メタ解析",
    "basis": "不明",
    "one": "5つのRCT（17,801名）の個別患者データを統合し、LVEF 50%以上の心筋梗塞後患者では、β遮断薬は全死亡・心筋梗塞・心不全の複合エンドポイントを低下させなかった。",
-   "points": "SMART-DECISION試験と合わせ、駆出率が正常な心筋梗塞後患者におけるβ遮断薬の「ルーチン」投与を見直す決定的なエビデンスとなる。プライマリケアでの処方整理の根拠。"
+   "points": "SMART-DECISION試験と合わせ、駆出率が正常な心筋梗塞後患者におけるβ遮断薬の「ルーチン」投与を見直す決定的なエビデンスとなる。プライマリケアでの処方整理の根拠。",
+   "url": "https://doi.org/10.1056/NEJMoa2512686"
   },
   {
    "title": "Efficacy and safety of oral semaglutide in early-stage symptomatic Alzheimer's disease (evoke and evoke+)",
@@ -71,14 +72,6 @@
    "basis": "不明",
    "one": "通常ケア群の21.8日の罹患日数に対し、Vicks First Defence群は17.8日であり、鼻腔スプレーと行動介入が呼吸器感染症の症状日数を約4日短縮した。",
    "points": "低コストで安全なOTC鼻腔スプレーが呼吸器感染症の負担を軽減しうる可能性。抗菌薬の代替としての位置づけの検討に資するデータ。"
-  },
-  {
-   "title": "Chronic kidney disease management in primary care: challenges and possible developments",
-   "journal": "British Journal of General Practice",
-   "design": "その他",
-   "basis": "不明",
-   "one": "プライマリケアにおけるCKD管理の現状の課題と将来の発展について包括的にレビュー。SGLT2阻害薬やGLP-1RAの腎保護効果のエビデンス、AIによるCKD進行予測の可能性を論じた。",
-   "points": "CKD管理はプライマリケアの中核的課題であり、新規薬剤の導入とAIツールの活用が今後のケアの質を変えうることを示唆。腎臓内科との連携のあり方を再考する契機。"
   },
   {
    "title": "Non-specialist delivery of interpersonal psychotherapy vs fluoxetine for major depression and PTSD in Kenyan primary care",

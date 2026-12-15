@@ -42,14 +42,6 @@
    "url": "https://doi.org/10.1370/afm.250537"
   },
   {
-   "title": "Effect of Continuity of Care on Emergency Care and Hospital Admissions Among Patients Receiving Home-Based Care: A Population-Based Cohort Study",
-   "journal": "Annals of Family Medicine 24(1)",
-   "design": "コホート",
-   "basis": "不明",
-   "one": "在宅療養（平均88.5歳）で4回中3回以上同一GPが診ると救急受診が約39%低い",
-   "points": "フレイルな在宅高齢者でも継続性が救急・入院抑制と関連。訪問診療の主治医制の意義を支持"
-  },
-  {
    "title": "Genotype-Guided Antidepressant Prescribing for Patients With Depression: A Randomized Clinical Trial（ADOPT-PGx）",
    "journal": "JAMA Network Open",
    "design": "RCT",
@@ -58,12 +50,13 @@
    "points": "薬理遺伝学的処方の効果は限定的かつ遅発的。ルーチン導入を推奨するには時期尚早"
   },
   {
-   "title": "Comparative Effectiveness of Tirzepatide vs Dulaglutide or Semaglutide on Major Cardiovascular Events in Type 2 Diabetes and CVD",
+   "title": "Comparative Effectiveness of Tirzepatide Versus Dulaglutide or Semaglutide on Major Cardiovascular Events in Type 2 Diabetes",
    "journal": "Diabetes Care 49(5)",
    "design": "観察研究",
    "basis": "不明",
    "one": "T2D＋ASCVD患者でチルゼパチドは主要心血管イベントがGLP-1受容体作動薬と同等〜良好の傾向",
-   "points": "心血管高リスク例での薬剤選択の参考。ただし観察研究であり残余交絡に注意"
+   "points": "心血管高リスク例での薬剤選択の参考。ただし観察研究であり残余交絡に注意",
+   "url": "https://doi.org/10.2337/dc25-3063"
   },
   {
    "title": "Colorectal cancer screening: An update to the American Cancer Society guideline, 2026",
@@ -79,7 +72,8 @@
    "design": "横断/質的",
    "basis": "不明",
    "one": "孤独感は患者体験の悪化と関連（オンタリオ州2,673名）。3項目UCLA尺度でのスクリーニングを提案",
-   "points": "孤独を「臨床的優先課題」として捉える契機。簡便な尺度で拾い上げが可能"
+   "points": "孤独を「臨床的優先課題」として捉える契機。簡便な尺度で拾い上げが可能",
+   "url": "https://doi.org/10.1370/afm.250417"
   },
   {
    "title": "Fast Antimicrobial Susceptibility Testing for Gram-Negative Bacteremia: The FAST Randomized Clinical Trial",

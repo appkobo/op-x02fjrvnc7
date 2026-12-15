@@ -10,7 +10,8 @@
    "design": "RCT",
    "basis": "不明",
    "one": "POCTの追加は、臨床医が処方を予定している患者の抗菌薬処方率を低下させなかった。",
-   "points": "検査の導入だけでなく、処方文化の変革と臨床医教育の併用が不可欠。"
+   "points": "検査の導入だけでなく、処方文化の変革と臨床医教育の併用が不可欠。",
+   "url": "https://doi.org/10.1016/j.lanprc.2025.100104"
   },
   {
    "title": "Oral Semaglutide and Cardiovascular Outcomes in High-Risk Type 2 Diabetes",
@@ -47,20 +48,13 @@
    "points": "検診受診率向上の切り札として期待。特に検診忌避者へのアプローチに有用。日本でもHPV一次検診への移行を見据えた重要なエビデンス。"
   },
   {
-   "title": "GenAI and clinical decision making in general practice",
-   "journal": "British Journal of General Practice",
-   "design": "その他",
-   "basis": "不明",
-   "one": "生成AIが総合診療の臨床判断にどのように関与しうるかを論じ、利点とリスク（診断バイアスの増幅、過度の依存）のバランスを検討。",
-   "points": "AI活用が急速に進む中、プライマリケア医がAIの限界を理解し、臨床的判断力を維持する重要性を強調。"
-  },
-  {
-   "title": "Patient Portal Messaging and Continuity of Care Preferences",
+   "title": "Patient Valuation of Visit Types, Speed of Care, and Continuity With Primary Care Physicians: A Discrete-Choice Survey",
    "journal": "Annals of Family Medicine",
    "design": "横断/質的",
    "basis": "不明",
    "one": "2,268名の調査で、患者は他の医師との早い受診よりも、自分のかかりつけ医からの3日以内のポータルメッセージを最も好むことが判明。",
-   "points": "オンラインツールは継続性を補完する手段であり、代替ではない。かかりつけ医との関係性を維持しながらデジタルを活用する方策が重要。"
+   "points": "オンラインツールは継続性を補完する手段であり、代替ではない。かかりつけ医との関係性を維持しながらデジタルを活用する方策が重要。",
+   "url": "https://doi.org/10.1370/afm.250241"
   },
   {
    "title": "Patterns of antidepressant prescribing around pregnancy",

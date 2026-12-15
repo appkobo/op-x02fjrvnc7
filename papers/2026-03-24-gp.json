@@ -10,7 +10,8 @@
    "design": "RCT",
    "basis": "不明",
    "one": "VTEに対してアピキサバンはリバーロキサバンより出血リスクが54%低い。",
-   "points": "DOACの選択に初のRCTエビデンス。出血リスク重視ならアピキサバン。"
+   "points": "DOACの選択に初のRCTエビデンス。出血リスク重視ならアピキサバン。",
+   "url": "https://doi.org/10.1056/NEJMoa2510703"
   },
   {
    "title": "Evolocumab in Patients without a Previous Myocardial Infarction or Stroke",
@@ -20,7 +21,8 @@
    "design": "RCT",
    "basis": "不明",
    "one": "エボロクマブが一次予防で心血管イベントを25%低減。",
-   "points": "スタチン不十分な高リスク患者への積極的脂質管理の根拠が強化。"
+   "points": "スタチン不十分な高リスク患者への積極的脂質管理の根拠が強化。",
+   "url": "https://doi.org/10.1056/NEJMoa2514428"
   },
   {
    "title": "The Prevalence and Characteristics of Difficult Patient Encounters: A Systematic Review and Meta-analysis",
@@ -41,7 +43,7 @@
    "points": "フレイル高齢者の降圧薬減量は安全かもしれないが、明確な死亡率改善は示されず。「減らすことの害はない」が「減らすことの利益も不明」という結果は、個別化の議論を促す。"
   },
   {
-   "title": "Polymyalgia Rheumatica (Clinical Practice Review)",
+   "title": "Polymyalgia Rheumatica",
    "journal": "New England Journal of Medicine",
    "design": "その他",
    "basis": "不明",
@@ -49,20 +51,14 @@
    "points": "プライマリケアで頻繁に遭遇する疾患のup-to-date。ステロイド節約戦略に注目。"
   },
   {
-   "title": "EHR-Integrated Social Risk Alerts and Blood Pressure Control: A Cluster-Randomized Trial",
+   "title": "Social Risk–Informed Decision Support and Blood Pressure Control in a Primary Care Cluster Randomized Controlled Trial",
    "journal": "Annals of Family Medicine",
    "design": "RCT",
    "basis": "不明",
-   "one": "電子カルテに社会的リスク（食料不安、住居不安等）のアラートを統合したクリニックでは、対照群と比較して血圧コントロールの改善率が9%上昇した。",
-   "points": "社会的決定要因を臨床ワークフローに組み込むことで、慢性疾患管理が改善しうることを示す実践的なエビデンス。"
-  },
-  {
-   "title": "Incentivizing Deprescribing for Health Care Quality Not Quantity",
-   "journal": "Annals of Internal Medicine",
-   "design": "その他",
-   "basis": "不明",
-   "one": "減薬を医療の質の指標として位置づけ、金銭的インセンティブを含むシステムレベルの支援が必要であると主張。低価値ケアの削減と薬剤関連有害事象の減少を目指す。",
-   "points": "減薬を「やるべきだが誰もやらない」状態から脱却するため、制度的な後押しが不可欠であることを提言。"
+   "one": "6診療所にEHR統合の社会的リスク意思決定支援ツールを導入し、44診療所を対照とした。12か月で血圧コントロールは両群で改善し、介入群で有意に大きく改善した。HbA1cコントロールには差がなかった。",
+   "points": "SDH介入を診療フローに組み込むモデル。",
+   "ym": "2026年3月",
+   "url": "https://doi.org/10.1370/afm.250244"
   },
   {
    "title": "Underlying disease risk among patients with fatigue: a population-based cohort study in primary care",
@@ -78,7 +74,8 @@
    "design": "コホート",
    "basis": "不明",
    "one": "肺がん患者の33%が救急経由で診断されており、そのほぼ全員が前年にプライマリケアを受診していた。紹介経路の患者は咳の受診や胸部X線の実施率が高かった。",
-   "points": "救急経由の肺がん診断を減らすには、プライマリケアでの閾値を下げた早期検査が重要。「1年以内に受診歴がある」点は見逃しの可能性を示唆。"
+   "points": "救急経由の肺がん診断を減らすには、プライマリケアでの閾値を下げた早期検査が重要。「1年以内に受診歴がある」点は見逃しの可能性を示唆。",
+   "url": "https://doi.org/10.3399/BJGP.2025.0369"
   },
   {
    "title": "Artificial intelligence in primary care: innovation at a crossroads",

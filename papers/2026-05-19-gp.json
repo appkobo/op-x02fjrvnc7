@@ -13,14 +13,15 @@
    "points": "チーム医療と家庭血圧、プロトコル運用が高血圧コントロールを変える。"
   },
   {
-   "title": "The Effect of Fluvoxamine and Metformin for Fatigue in Patients With Long COVID: An Adaptive Randomized Trial",
+   "title": "Effect of Fluvoxamine and Metformin for Fatigue in Patients With Long COVID: An Adaptive Randomized Trial",
    "jt": "フルボキサミンがLong COVIDの疲労を改善",
    "journal": "Annals of Internal Medicine",
    "ym": "2026年3月",
    "design": "RCT",
    "basis": "不明",
-   "one": "フルボキサミンがLong COVID疲労を有意に改善、メトホルミンは無効。",
-   "points": "Long COVID疲労に対する初期の薬物選択肢としてSSRIを議論する根拠。"
+   "one": "フルボキサミンはLong COVIDの疲労をプラセボより改善した（FSSの差は60日−0.43、90日−0.58）。メトホルミンは用量変更と早期中止のため結論が出なかった。初版は2026年10月に撤回され、修正版が再掲載された（結論は同様）。",
+   "points": "Long COVID疲労に対する初期の薬物選択肢としてSSRIを議論する根拠。",
+   "url": "https://doi.org/10.7326/ANNALS-26-02144"
   },
   {
    "title": "Ambient AI Scribes in Clinical Practice: A Randomized Trial",

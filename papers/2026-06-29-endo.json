@@ -3,12 +3,12 @@
  "week": "2026-06-29",
  "items": [
   {
-   "title": "Survodutide, a Glucagon and GLP-1 Receptor Dual Agonist, in Adults with Obesity (SYNCHRONIZE-1)",
+   "title": "Survodutide Once Weekly for the Treatment of Adults with Obesity",
    "jt": "グルカゴン/GLP-1デュアル作動薬スルボデュチドが肥満症で有意な減量（SYNCHRONIZE-1）",
    "journal": "The New England Journal of Medicine",
    "ym": "2026年6月（オンライン公開）",
    "design": "第3相 二重盲検 ランダム化 プラセボ対照試験",
-   "url": "https://www.boehringer-ingelheim.com/us/human-health/metabolic-diseases/results-phase-iii-synchronize-1-obesity-trial",
+   "url": "https://doi.org/10.1056/NEJMoa2600751",
    "basis": "不明",
    "one": "グルカゴン受容体とGLP-1受容体に同時に作用するデュアル作動薬スルボデュチドが、2型糖尿病を伴わない肥満症の成人で最大16.6%の減量と肝脂肪・内臓脂肪の顕著な減少をもたらした。",
    "sum": [
@@ -39,7 +39,7 @@
    "url": "https://doi.org/10.1210/clinem/dgag440"
   },
   {
-   "title": "Cardiovascular outcomes of semaglutide and tirzepatide in clinical practice",
+   "title": "Cardiovascular outcomes of semaglutide and tirzepatide for patients with type 2 diabetes in clinical practice",
    "journal": "Nature Medicine",
    "design": "Target trial emulation（大規模実臨床コホート）",
    "url": "https://www.nature.com/articles/s41591-025-04102-x",

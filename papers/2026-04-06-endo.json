@@ -59,11 +59,12 @@
    "one": "基礎的な血液検査（血漿Na、浸透圧、コペプチン）と臨床パラメータを組み合わせた新規診断スコアにより、中枢性尿崩症と心因性多飲を非侵襲的に鑑別可能。299名のデータから開発。"
   },
   {
-   "title": "Hyperinsulinaemia as an independent driver of obesity (Chan & Trevaskis)",
+   "title": "Hyperinsulinaemia as a cause of obesity and cardiometabolic diseases",
    "journal": "Nat Rev Endocrinol",
    "design": "総説",
    "basis": "不明",
-   "one": "高インスリン血症が肥満の原因として（結果としてだけでなく）独立した役割を持つことを論じ、インスリン分泌抑制が新たな治療標的となりうることを提言。"
+   "one": "高インスリン血症が肥満の原因として（結果としてだけでなく）独立した役割を持つことを論じ、インスリン分泌抑制が新たな治療標的となりうることを提言。",
+   "url": "https://doi.org/10.1038/s41574-026-01240-1"
   },
   {
    "title": "Global, regional, and national cascades of diabetes care, 2000-23 (GBD Study)",

@@ -42,11 +42,12 @@
   },
   {
    "title": "How decontextualised risk information affects clinicians’ understanding of risk and uncertainty in primary care diagnosis: a qualitative study of clinical vignettes",
-   "journal": "British Journal of General Practice",
+   "journal": "BJGP Open",
    "design": "横断/質的",
    "basis": "不明",
    "one": "文脈から切り離されたリスク情報（例：他科からの検査依頼）は、GPの診断思考を支配し、過剰診療や防衛的医療につながる可能性がある。",
-   "points": "診断推論において、個別の検査結果やリスクスコアに振り回されず、患者全体の文脈で判断することの重要性を再認識させる。"
+   "points": "診断推論において、個別の検査結果やリスクスコアに振り回されず、患者全体の文脈で判断することの重要性を再認識させる。",
+   "url": "https://doi.org/10.3399/BJGPO.2025.0040"
   },
   {
    "title": "Diagnostic Follow-up of Positive Results on Low-Dose Computed Tomography Screening in the Medicare Population",
@@ -71,14 +72,6 @@
    "basis": "不明",
    "one": "高齢患者の減薬への態度は、薬への価値観や意思決定への参加意欲によって5つのタイプに分類できた。減薬への積極性は信頼関係に依存する。",
    "points": "患者中心の減薬を進めるには、画一的なアプローチではなく、患者のタイプに応じた対話と関係構築が不可欠であることを示唆。"
-  },
-  {
-   "title": "Frailty, polypharmacy, and the case for pragmatic prescribing in primary care",
-   "journal": "The Lancet Primary Care",
-   "design": "その他",
-   "basis": "不明",
-   "one": "フレイルを持つ高齢者では、厳格な疾患管理ガイドラインを画一的に適用するのではなく、より緩やかな目標を設定する「現実的な処方（pragmatic prescribing）」が必要であると提唱。",
-   "points": "Multimorbidity時代の処方の考え方を提示。特に中等度〜重度のフレイル患者では、処方の個別化が重要。"
   },
   {
    "title": "The association between multimorbidity and diagnostic interval in symptomatic patients referred for suspected cancer: a cohort study",
