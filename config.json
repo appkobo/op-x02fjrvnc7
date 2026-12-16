@@ -285,6 +285,17 @@
    "exclude": []
   },
   {
+   "id": "x154842",
+   "cat": "kan",
+   "name": "薬剤耐性菌",
+   "sub": "",
+   "theme": "薬剤耐性菌",
+   "match": [
+    "薬剤耐性菌"
+   ],
+   "exclude": []
+  },
+  {
    "id": "ha",
    "cat": "shin",
    "name": "頭痛",
