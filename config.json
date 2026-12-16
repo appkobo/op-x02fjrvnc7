@@ -307,6 +307,28 @@
    "exclude": []
   },
   {
+   "id": "x5715c4",
+   "cat": "shin",
+   "name": "本態性振戦",
+   "sub": "",
+   "theme": "本態性振戦",
+   "match": [
+    "本態性振戦"
+   ],
+   "exclude": []
+  },
+  {
+   "id": "xa8c743",
+   "cat": "shin",
+   "name": "てんかん",
+   "sub": "",
+   "theme": "てんかん",
+   "match": [
+    "てんかん"
+   ],
+   "exclude": []
+  },
+  {
    "id": "b12",
    "cat": "gi",
    "name": "胃切除後のB12欠乏と分割食",

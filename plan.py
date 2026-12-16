@@ -145,6 +145,10 @@ def make(rows_p, drive_p, fetched=False):
     plan["ptrial"] = bool((conf.get("papers") or {}).get("trial", True))
     if plan["phash"] != state.get("phash", PP.phash() if not PP.files() else ""):
         plan["changed"] = True
+    # 分類・名前・並びの設定（config.json）が変わったときも公開し直す
+    plan["chash"] = hashlib.sha1(json.dumps([conf.get("cats"), [[s.get(k) for k in ("id", "cat", "name", "sub")] for s in conf["sheets"]]], ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
+    if plan["chash"] != state.get("chash"):
+        plan["changed"] = True
     if len(remove) > 3 or (state["published"] and not pub):   # 一度に大きく減るのは読み違いの疑い。人に確認する
         dump(plan, J("plan.json"))
         print("changed: STOP（一度に %d 枚の掲載をやめる計画になった。自動では進めない）" % len(remove)); sys.exit(2)
@@ -198,7 +202,7 @@ def news(plan_p):
 def state(plan_p):
     plan = load(plan_p)
     st = {"published": {e["id"]: {k: e[k] for k in KEEP if k in e} for e in plan["publish"]}}
-    for k in ("phash", "pweeks"):
+    for k in ("phash", "pweeks", "chash"):
         if k in plan: st[k] = plan[k]
     dump(st, J("state.json"))
     print("state:", len(plan["publish"]), "枚")
