@@ -15,7 +15,7 @@ HTML版    : 1回目の実行で「changed: FETCH」と取り込むページの�
             鍵（keys.json）が未登録のあいだは、管理者の行はどこにも出さない。
 """
 import sys, os, re, json, hashlib, datetime, zoneinfo, secrets
-KEEP = ["driveId", "modified", "name", "scope", "fid", "fmt", "kid", "src", "hsrc", "link", "enc", "qok"]   # state.json に残す項目
+KEEP = ["driveId", "modified", "name", "scope", "fid", "fmt", "kid", "src", "hsrc", "link", "enc", "qok", "fok"]   # state.json に残す項目
 ADM_FMT = 2   # 管理者のみのシートの保存形式。変えたら全部を暗号化し直す
 HERE = os.path.dirname(os.path.abspath(__file__))
 J = lambda n: os.path.join(HERE, n)
@@ -49,6 +49,7 @@ def make(rows_p, drive_p, fetched=False):
         print("changed: STOP（確認リストの列の並びが変わっている。見出し: %s）" % "、".join(head[0][:8])); sys.exit(2)
     HC = head[0].index("HTML版のリンク") if "HTML版のリンク" in head[0] else None   # HTML版だけで載せるときの取り込み元
     LC = head[0].index("HTML版は最新か")   # 掲載の基準の3つ目。2026-12-03 Akaneの指示で「PDFは最新か」から変更。見出しの名前で探す
+    FC = head[0].index("フロー確認") if "フロー確認" in head[0] else None   # かんたんフローを全員に出す基準（2026-12-16）。「済」のシートだけ。列がなければ全部が試作のまま
     TC = head[0].index("テスト確認") if "テスト確認" in head[0] else None   # 確認テストを全員に出す基準（2026-12-09 Akaneの指示）。「済」のシートだけ。列がなければ全部が試作のまま
     rows = [r for r in allrows if r and r[0] and r[0] != "テーマ"]
     files = load(drive_p)
@@ -59,7 +60,7 @@ def make(rows_p, drive_p, fetched=False):
     pub, blocked, unknown, nokey, fetch, hbad, todo = [], [], [], [], [], [], []
     skid = load(J("sitekey.json"))["kid"] if os.path.exists(J("sitekey.json")) else None   # サイト全体の合言葉の鍵。あれば公開のシートも暗号化して置く
     for r in rows:
-        r = list(r) + [None] * (max(SC, LC, HC or 0, TC or 0) + 8)
+        r = list(r) + [None] * (max(SC, LC, HC or 0, TC or 0, FC or 0) + 8)
         sc = "adm" if str(r[SC] or "").strip().startswith("管理者") else "pub"
         theme = r[0].strip()
         short = re.sub(r"（[^（）]*）$", "", theme)   # 末尾のかっこ書き（出典名など）を外した名前でも探す
@@ -124,6 +125,8 @@ def make(rows_p, drive_p, fetched=False):
         # 確認テスト：「テスト確認＝済」で、問題のファイルがあるものだけ全員に出す。管理者のみのシートのテストは出さない
         e["qok"] = bool(TC is not None and str(r[TC] or "").strip() == "済" and sc == "pub" and os.path.exists(J(os.path.join("quiz", s["id"] + ".json"))))
         e["qwas"] = bool(old and old.get("qok"))
+        e["fok"] = bool(FC is not None and str(r[FC] or "").strip() == "済" and sc == "pub" and os.path.exists(J(os.path.join("flow", s["id"] + ".json"))))
+        e["fwas"] = bool(old and old.get("fok"))
         pub.append(e)
     ids = {e["id"] for e in pub}
     names = {s["id"]: s["name"] for s in conf["sheets"]}
@@ -135,7 +138,7 @@ def make(rows_p, drive_p, fetched=False):
         for x in fetch: print("   ", x["name"], "slug=" + x["slug"], "→", x["to"])
         return
     plan = {"publish": pub, "remove": remove, "blocked": blocked, "unknown": unknown, "nokey": nokey, "hbad": hbad, "todo": todo, "lock": bool(skid),
-            "changed": bool(remove) or any(e["action"] != "keep" for e in pub) or any(e["qok"] != e["qwas"] for e in pub)}
+            "changed": bool(remove) or any(e["action"] != "keep" for e in pub) or any(e["qok"] != e["qwas"] for e in pub) or any(e["fok"] != e["fwas"] for e in pub)}
     # 論文ピックアップ（papers/）：中身が前回の公開から変わっていれば公開し直す。新しく入った週はNewsに使う
     import papers as PP
     plan["phash"] = PP.phash()
@@ -144,6 +147,16 @@ def make(rows_p, drive_p, fetched=False):
     plan["pnew"] = [w for w in plan["pweeks"] if w not in seenw] if "pweeks" in state else []
     plan["ptrial"] = bool((conf.get("papers") or {}).get("trial", True))
     if plan["phash"] != state.get("phash", PP.phash() if not PP.files() else ""):
+        plan["changed"] = True
+    # かんたんフロー（flow/）の中身と、アプリ本体（src/・build.py の版）が変わったときも公開し直す
+    hh = hashlib.sha1()
+    for dn in ("flow", "src"):
+        for root, _, fs in sorted(os.walk(J(dn))):
+            for fn in sorted(fs):
+                hh.update(fn.encode()); hh.update(open(os.path.join(root, fn), "rb").read())
+    hh.update((re.search(r'VERSION = "([^"]*)"', open(J("build.py"), encoding="utf-8").read()) or [0, ""])[1].encode())
+    plan["ahash"] = hh.hexdigest()[:12]
+    if plan["ahash"] != state.get("ahash"):
         plan["changed"] = True
     # 分類・名前・並びの設定（config.json）が変わったときも公開し直す
     plan["chash"] = hashlib.sha1(json.dumps([conf.get("cats"), [[s.get(k) for k in ("id", "cat", "name", "sub")] for s in conf["sheets"]]], ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
@@ -176,6 +189,7 @@ def make(rows_p, drive_p, fetched=False):
     if qon: print("  確認テストを全員に出す（テスト確認＝済）:", "、".join(qon))
     if qoff: print("  確認テストを試作に戻す（テスト確認が済でなくなった）:", "、".join(qoff))
     print("  確認テスト：全員に出しているもの %d、試作のままのもの %d" % (sum(e["qok"] for e in pub), sum(os.path.exists(J(os.path.join("quiz", e["id"] + ".json"))) and not e["qok"] for e in pub)))
+    print("  かんたんフロー：全員に出しているもの %d、試作のままのもの %d" % (sum(e["fok"] for e in pub), sum(os.path.exists(J(os.path.join("flow", e["id"] + ".json"))) and not e["fok"] for e in pub)))
 
 def news(plan_p):
     plan, news = load(plan_p), load(J("news.json"))
@@ -194,6 +208,8 @@ def news(plan_p):
     if plan.get("pnew") and not plan.get("ptrial"):
         fl = sorted({"総合診療" if w.endswith("-gp") else "内分泌・代謝" for w in plan["pnew"]}, reverse=True)
         new.append({"d": d, "t": "今週の論文（" + "、".join(fl) + "）を追加しました"})
+    fon = [e["name"] for e in P if e.get("fok") and not e.get("fwas")]
+    if fon: new.append({"d": d, "t": "「" + "」「".join(fon) + "」に「かんたんフロー」を追加しました"})
     qon = [e["name"] for e in P if e.get("qok") and not e.get("qwas")]
     if qon: new.append({"d": d, "t": "「" + "」「".join(qon) + "」に確認テストを追加しました"})
     dump(new + news, J("news.json"))
@@ -202,7 +218,7 @@ def news(plan_p):
 def state(plan_p):
     plan = load(plan_p)
     st = {"published": {e["id"]: {k: e[k] for k in KEEP if k in e} for e in plan["publish"]}}
-    for k in ("phash", "pweeks", "chash"):
+    for k in ("phash", "pweeks", "chash", "ahash"):
         if k in plan: st[k] = plan[k]
     dump(st, J("state.json"))
     print("state:", len(plan["publish"]), "枚")

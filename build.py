@@ -7,7 +7,7 @@ PDFのフォルダには <id>.pdf を置く。載せるシートは plan.json �
 import sys, os, re, json, shutil, hashlib, subprocess, unicodedata
 from PIL import Image, ImageDraw
 
-VERSION = "1.19"
+VERSION = "1.20"
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "src")
 PDFJS = os.path.join(HERE, "node_modules", "pdfjs-dist", "build")
@@ -123,6 +123,37 @@ def load_quiz(okids, pubnames):
             if not ok:
                 sys.exit("確認テスト %s：%d問目の形がおかしい" % (fn, i + 1))
         res[sid] = {"name": names[sid], "trial": sid not in okids, "h": hashlib.sha1(raw.encode("utf-8")).hexdigest()[:8], "q": d["q"]}
+    return res
+
+
+def load_flow(okids, pubnames):
+    """flow/<シートのid>.json（かんたんフロー）を読み、形を確かめる。おかしければ止める。
+    中身はシートにある内容を場面ごとに短く並べたもの。「フロー確認＝済」のシートだけ全員に出し、ほかは試作の端末にだけ出る"""
+    fd, res = os.path.join(HERE, "flow"), {}
+    names = dict({x["id"]: x["name"] for x in CONF["sheets"]}, **pubnames)
+    S = lambda v, n: isinstance(v, str) and 0 < len(v.strip()) <= n
+    for fn in sorted(os.listdir(fd)) if os.path.isdir(fd) else []:
+        if not fn.endswith(".json"):
+            continue
+        d, sid = json.load(open(os.path.join(fd, fn), encoding="utf-8")), fn[:-5]
+        if d.get("sheet") != sid:
+            sys.exit("かんたんフロー %s：ファイル名と中のidが合わない" % fn)
+        if sid not in names:
+            print("かんたんフロー %s：シートが設定にも掲載中にもないので載せない" % fn)
+            continue
+        sc = d.get("scenes")
+        ok = isinstance(sc, list) and 1 <= len(sc) <= 5
+        for x in sc if ok else []:
+            ok = ok and S(x.get("t"), 24) and isinstance(x.get("steps"), list) and 1 <= len(x["steps"]) <= 8
+            for st in x["steps"] if ok else []:
+                ok = ok and S(st.get("t"), 40) and S(st.get("sec"), 60) and S(st.get("k"), 40) \
+                    and isinstance(st.get("d", []), list) and len(st.get("d", [])) <= 6 and all(S(y, 90) for y in st.get("d", [])) \
+                    and isinstance(st.get("br", []), list) and len(st.get("br", [])) <= 5 and all(isinstance(y, list) and len(y) == 2 and S(y[0], 60) and S(y[1], 70) for y in st.get("br", [])) \
+                    and ("set" not in st or (S(st["set"], 60) and st["set"].startswith("研修医用＞"))) \
+                    and not (set(st) - {"t", "d", "br", "set", "sec", "k"}) and (st.get("d") or st.get("br"))
+        if not ok:
+            sys.exit("かんたんフロー %s：形がおかしい（場面は5つまで、1場面8手順まで、文の長さに上限がある）" % fn)
+        res[sid] = {"name": names[sid], "trial": sid not in okids, "scenes": sc}
     return res
 
 
@@ -245,14 +276,21 @@ def main():
     icon(192, os.path.join(out, "icon-192.png"))
     icon(512, os.path.join(out, "icon-512.png"))
     icon(512, os.path.join(out, "icon-maskable.png"), maskable=True)
+    # かんたんフロー：flow/<id>.json を1つにまとめる
+    flow = load_flow({e["id"] for e in entries if e.get("fok")}, {e["id"]: e["name"] for e in entries})
+    if skeys:
+        encrypt(json.dumps({"flow": flow}, ensure_ascii=False).encode("utf-8"), os.path.join(out, "s", "flow.m"), "sitekey.json")
+    else:
+        json.dump({"flow": flow}, open(os.path.join(out, "flow.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    print("かんたんフロー", ", ".join("%s %d場面%s" % (k, len(v["scenes"]), "（試作）" if v.get("trial") else "") for k, v in flow.items()) or "なし")
     shell = ["./", "index.html", "app.js", "adm.js", "calc.js", "style.css", "catalog.js", "search.js", "lib/pdf.min.js",
              "lib/pdf.worker.min.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"]
     if keys:
         shell += ["a/key.json", "a/index.json"]
     if skeys:
-        shell += ["s/key.json", "s/index.json", "s/site.m", "s/quiz.m", "s/papers.m"]
+        shell += ["s/key.json", "s/index.json", "s/site.m", "s/quiz.m", "s/papers.m", "s/flow.m"]
     else:
-        shell += ["quiz.json", "papers.json"]
+        shell += ["quiz.json", "papers.json", "flow.json"]
     stamp = hashlib.sha1()
     for fn in shell[1:]:
         stamp.update(open(os.path.join(out, fn), "rb").read())

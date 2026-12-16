@@ -172,6 +172,9 @@
       if (ppOk()) { var w0 = PP.weeks[0]; h += '<div class="grp">今週の論文' + (PP.trial ? "（試作）" : "") + '</div><div class="cards"><div class="card" role="button" tabindex="0" data-papers="1"><span class="t"><span class="n">論文ピックアップ</span><span class="s wrap">総合診療・内分泌代謝から週3本ずつ。最新 ' + esc(ppDate(w0.week)) + "（" + PPF[w0.field] + "）</span></span></div></div>"; }
       var qs = Object.keys(QZ).filter(qzOk);
       qs.sort(function (a, b) { var ia = SHEETS.indexOf(BY[a]), ib = SHEETS.indexOf(BY[b]); return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib); });   // シートの並びに合わせる
+      var fl = Object.keys(FL).filter(flOk);
+      fl.sort(function (a, b) { var ia = SHEETS.indexOf(BY[a]), ib = SHEETS.indexOf(BY[b]); return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib); });
+      if (fl.length) h += '<div class="grp">かんたんフロー' + (fl.some(function (i) { return FL[i].trial; }) ? "（試作）" : "") + '</div><div class="qzl">' + fl.map(function (i) { return '<button class="qzb" data-flow="' + i + '" aria-label="' + esc(FL[i].name) + 'のかんたんフロー">' + esc(FL[i].name) + (FL[i].trial ? "<i>試作</i>" : "") + "</button>"; }).join("") + "</div>";
       if (qs.length) h += '<div class="grp">確認テスト' + (qs.some(function (i) { return QZ[i].trial; }) ? "（試作）" : "") + '</div><div class="qzl">' + qs.map(quizCard).join("") + "</div>";
       if (CALC_T.length) h += '<div class="grp">計算</div><div class="cards">' + CALC_T.map(calcCard).join("") + "</div>";
       if (C.links && C.links.length) {
@@ -201,6 +204,8 @@
     if (act && act.dataset.act === "help") { openPanel(helpHtml()); return; }
     if (act && act.dataset.act === "feedback") { openFeedback(null); return; }
     if (e.target.closest("[data-papers]")) { openPapers(true); return; }
+    var ff = e.target.closest("[data-flow]");
+    if (ff) { openFlow(ff.dataset.flow, true); return; }
     var qq = e.target.closest("[data-quiz]");
     if (qq) { openQuiz(qq.dataset.quiz, true); return; }
     var cc = e.target.closest("[data-calc]");
@@ -256,6 +261,7 @@
     $("calc").hidden = name !== "calc";
     $("quiz").hidden = name !== "quiz";
     $("papers").hidden = name !== "papers";
+    $("flow").hidden = name !== "flow";
   }
   function setLoading(msg, err) {
     var l = $("loading");
@@ -277,6 +283,7 @@
     b.setAttribute("aria-label", h ? "PDFで表示する" : "HTML版で表示する");
     $("viewer").classList.toggle("hm", h); hframe.hidden = !h;
     $("btnQuiz").hidden = !qzOk(s.id);
+    $("btnFlow").hidden = !flOk(s.id);
   }
   /* 表を読みやすくする（HTML版）。元のHTMLはA4の紙面用に列の幅を決めてあるので、スマホの幅では
      短い見出しの列が1〜2文字幅につぶれたり、文字が欄からはみ出して重なったりする。そこで表示のときだけ、
@@ -756,6 +763,7 @@
   $("btnFs3").addEventListener("click", function () { $("btnFs").click(); });
   $("btnFs4").addEventListener("click", function () { $("btnFs").click(); });
   $("btnFs5").addEventListener("click", function () { $("btnFs").click(); });
+  $("btnFs6").addEventListener("click", function () { $("btnFs").click(); });
   $("btnCalcBack").addEventListener("click", function () { if (history.state && history.state.calc) history.back(); else goHome(); });
   $("sheetBody").addEventListener("click", function (e) {
     var fsb = e.target.closest("[data-fs]");
@@ -926,6 +934,64 @@
     if (history.state && history.state.quiz) history.back(); else goHome();
   });
 
+  /* ---------- かんたんフロー ----------
+     シートの内容を、場面（外来初診時・結果が出てから・入院時など）ごとに数手順へ縮めたもの。tools ブランチの flow/<id>.json。
+     書いてあるのはシートにある内容だけで、各手順からシートの該当箇所へ飛べる。細かい項目は電子カルテのセットに任せ、
+     画面にはセットの場所（研修医用＞疾患別＞…）だけを出す。カルテとの連携はしない */
+  var FL = {}, flCur = null, flScene = {};
+  function flOk(id) { return !!FL[id] && (!FL[id].trial || st.trial); }
+  function flowLoad() {
+    var p = C.lock ? (siteKey ? fetch("s/flow.m", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP"); return r.arrayBuffer(); }).then(function (b) { return ADM.open(siteKey, b); }).then(function (pt) { return JSON.parse(new TextDecoder().decode(pt)); }) : Promise.reject())
+      : fetch("flow.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP"); return r.json(); });
+    return p.then(function (d) {
+      FL = d.flow || {};
+      if (cur) $("btnFlow").hidden = !flOk(cur.s.id); else if ($("quiz").hidden && $("calc").hidden && $("papers").hidden && $("flow").hidden) renderHome();
+      if (mf && flOk(mf[1]) && !cur && $("flow").hidden) { openFlow(mf[1], true); mf = null; }
+    }, function () {});
+  }
+  function openFlow(id, push) {
+    if (!flOk(id)) return;
+    closeSheetDoc(); setLoading(null); $("viewer").classList.remove("hm"); hframe.hidden = true; showView("flow");
+    flCur = id; $("flTtl").textContent = FL[id].name;
+    if (push) history.pushState({ flow: id }, "", "#flow/" + id);
+    flowRender(); $("flowMain").scrollTop = 0;
+  }
+  var flOpen = {};
+  function flowRender() {
+    var f = FL[flCur], si = Math.min(flScene[flCur] || 0, f.scenes.length - 1), sc = f.scenes[si];
+    var all = sc.steps.every(function (x, i) { return flOpen[flCur + "/" + si + "/" + i]; });
+    var h = '<div class="qbox">' + (f.trial ? '<p class="ppnote">試作。内容の確認がまだ済んでいない。</p>' : "") +
+      '<div class="flt" role="tablist" aria-label="場面">' + f.scenes.map(function (x, i) { return '<button role="tab" data-fls="' + i + '"' + (i === si ? ' class="on" aria-selected="true"' : ' aria-selected="false"') + ">" + esc(x.t) + "</button>"; }).join("") + "</div>" +
+      '<ol class="flw">' + sc.steps.map(function (x, i) {
+        var op = !!flOpen[flCur + "/" + si + "/" + i];
+        return '<li' + (op ? ' class="on"' : "") + '><button class="flh" data-flo="' + i + '" aria-expanded="' + op + '"><span class="fln">' + (i + 1) + "</span><b>" + esc(x.t) + "</b>" + (x.set ? '<i>セット</i>' : "") + '<span class="flc">' + (op ? "▴" : "▾") + "</span></button>" +
+          (op ? '<div class="flb">' +
+            (x.d && x.d.length ? "<ul>" + x.d.map(function (y) { return "<li>" + esc(y) + "</li>"; }).join("") + "</ul>" : "") +
+            (x.br && x.br.length ? '<div class="flr">' + x.br.map(function (y) { return "<p><span>" + esc(y[0]) + "</span><em>→ " + esc(y[1]) + "</em></p>"; }).join("") + "</div>" : "") +
+            (x.set ? '<p class="fls"><span>カルテのセット</span>' + esc(x.set) + "</p>" : "") +
+            '<button class="flk" data-flk="' + i + '">くわしく：' + esc(x.sec) + " ›</button></div>" : "") + "</li>";
+      }).join("") + "</ol>" +
+      '<button class="big ghost" data-flo="all">' + (all ? "すべて閉じる" : "すべて開く") + "</button>" +
+      '<p class="qsec">シートの内容を短く並べたもの。数値の条件や例外はシートで確かめる。</p>' +
+      '<button class="big ghost" data-flk="all">シート全体を開く</button></div>';
+    $("flowMain").innerHTML = h;
+  }
+  $("flowMain").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b || !flCur) return;
+    var si = Math.min(flScene[flCur] || 0, FL[flCur].scenes.length - 1), sc = FL[flCur].scenes[si];
+    if (b.dataset.fls) { flScene[flCur] = +b.dataset.fls; flowRender(); $("flowMain").scrollTop = 0; return; }
+    if (b.dataset.flo === "all") { var all = sc.steps.every(function (x, i) { return flOpen[flCur + "/" + si + "/" + i]; }); sc.steps.forEach(function (x, i) { flOpen[flCur + "/" + si + "/" + i] = !all; }); flowRender(); if (all) $("flowMain").scrollTop = 0; return; }
+    if (b.dataset.flo) {
+      var k = flCur + "/" + si + "/" + b.dataset.flo, y = b.getBoundingClientRect().top; flOpen[k] = !flOpen[k]; flowRender();
+      var nb = $("flowMain").querySelector('[data-flo="' + b.dataset.flo + '"]'); if (nb) $("flowMain").scrollTop += nb.getBoundingClientRect().top - y;   // 押した行が動かないようにする
+      return;
+    }
+    if (b.dataset.flk === "all") { openSheet(flCur, null, true); return; }
+    if (b.dataset.flk) openSheet(flCur, null, true, sc.steps[+b.dataset.flk].k);
+  });
+  $("btnFlow").addEventListener("click", function () { if (cur) openFlow(cur.s.id, true); });
+  $("btnFlBack").addEventListener("click", function () { if (history.state && history.state.flow) history.back(); else goHome(); });
+
   /* ---------- 論文ピックアップ ----------
      毎週の定期作業が選んだ論文（総合診療・内分泌代謝、各3本）。tools ブランチの papers/ を組み立てで1つにまとめたもの。
      AIが自動で集めて要約したもので、人の確認は入っていない。画面にそのことを必ず出す */
@@ -1041,7 +1107,7 @@
         "右上に「PDF」「HTML」と出るシートは、押すと表示を切り替えられる。ふだんはHTMLが読みやすい。",
         "PDF表示では、下の「目次」から項目へ移動できる。拡大はピンチ、ダブルタップ、右下の＋−。倍率の数字を押すと元に戻る。",
         "閉じても、次に開くと前に読んでいた場所から始まる。",
-        "左上の ‹ か、端末の「戻る」で一覧に戻る。"].concat(ppOk() ? ["一覧の「論文ピックアップ」には、総合診療と内分泌・代謝の新しい論文の要約が毎週入る。AIが自動で作ったもので、内容の確認は入っていない。読むきっかけとして使い、診療や発表に使う前に必ず原著を確認する。"] : []).concat(Object.keys(QZ).some(qzOk) ? ["右上に「テスト」と出るシートには確認テストがある。基本（初期研修医向け）と応用（専攻医向け）を選べ、答えるたびに解説と根拠の項目が出る。成績は端末の中だけに残る。"] : [])) +
+        "左上の ‹ か、端末の「戻る」で一覧に戻る。"].concat(Object.keys(FL).some(flOk) ? ["「かんたん」のあるシートは、場面ごと（外来初診時・結果が出てから・入院時など）にやることを数手順で見られる。一覧の「かんたんフロー」か、シートの右上の「かんたん」から開く。各手順の「くわしく」で、シートのその箇所に飛ぶ。「カルテのセット」は、電子カルテのセットの場所を示している。"] : []).concat(ppOk() ? ["一覧の「論文ピックアップ」には、総合診療と内分泌・代謝の新しい論文の要約が毎週入る。AIが自動で作ったもので、内容の確認は入っていない。読むきっかけとして使い、診療や発表に使う前に必ず原著を確認する。"] : []).concat(Object.keys(QZ).some(qzOk) ? ["右上に「テスト」と出るシートには確認テストがある。基本（初期研修医向け）と応用（専攻医向け）を選べ、答えるたびに解説と根拠の項目が出る。成績は端末の中だけに残る。"] : [])) +
       H("4　圏外で使う（病棟・当直の前に）") + L([
         "一度開いたシートは端末に残り、次からは通信なしで開ける。",
         "右上の ⓘ →「すべて端末に保存」で、全部をまとめて入れておける。Wi-Fiのある場所で1回やっておく。",
@@ -1227,7 +1293,7 @@
       if (r[0] !== true) return false;
       if ($("lock")) $("lock").hidden = true;
       if (!cur) renderHome();
-      quizLoad(); papersLoad();
+      quizLoad(); papersLoad(); flowLoad();
       return true;
     }, function () { return false; });
   }
@@ -1293,7 +1359,8 @@
     else if (s.calc) { if ($("calc").hidden) openCalc(s.calc, false); }
     else if (s.quiz) { if ($("quiz").hidden) openQuiz(s.quiz, false); }
     else if (s.papers) { if ($("papers").hidden) openPapers(false); }
-    else if (cur || !$("viewer").hidden || !$("calc").hidden || !$("quiz").hidden || !$("papers").hidden) goHome();
+    else if (s.flow) { if ($("flow").hidden || flCur !== s.flow) openFlow(s.flow, false); }
+    else if (cur || !$("viewer").hidden || !$("calc").hidden || !$("quiz").hidden || !$("papers").hidden || !$("flow").hidden) goHome();
   });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") { if (!$("sheet").hidden) closePanel(); else if (cur) $("btnBack").click(); else if (!$("calc").hidden) $("btnCalcBack").click(); }
@@ -1307,7 +1374,7 @@
   }
   /* 新しい版が出ていたら、一覧を見ているときに1回だけ自動で読み込み直す */
   function checkFresh() {
-    if (cur || !$("sheet").hidden || !$("calc").hidden || !$("quiz").hidden || !$("papers").hidden || !navigator.onLine) return;   // 計算の入力中は読み込み直さない
+    if (cur || !$("sheet").hidden || !$("calc").hidden || !$("quiz").hidden || !$("papers").hidden || !$("flow").hidden || !navigator.onLine) return;   // 計算の入力中は読み込み直さない
     fetch("catalog.js?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {
       var u = (t.match(/"updated":"([^"]*)"/) || [])[1], done = null;
       if (!u || u === C.updated || cur) return;
@@ -1322,7 +1389,7 @@
   document.addEventListener("visibilitychange", function () { if (!document.hidden) checkFresh(); });
   applyFs();
   if (location.hash === "#trial" || location.hash === "#trial-off") { st.trial = location.hash === "#trial"; save(); setTimeout(function () { toast(st.trial ? "試作の表示をオンにした" : "試作の表示をオフにした"); }, 600); location.hash = ""; }
-  var m = location.hash.match(/^#([a-z0-9-]+)(?:\/(\d+))?$/), mc = location.hash.match(/^#calc(?:\/([a-z]+))?$/), mq = location.hash.match(/^#quiz\/([a-z0-9-]+)$/);
+  var m = location.hash.match(/^#([a-z0-9-]+)(?:\/(\d+))?$/), mc = location.hash.match(/^#calc(?:\/([a-z]+))?$/), mq = location.hash.match(/^#quiz\/([a-z0-9-]+)$/), mf = location.hash.match(/^#flow\/([a-z0-9-]+)$/);
   history.replaceState({}, "", location.pathname + location.search);
   renderHome();
   refreshSaved().then(function () { if (!cur) renderHome(); });
@@ -1349,5 +1416,5 @@
       siteKey = rec.key;
       return siteLoad().then(function (ok) { if (ok) { openFirst(); startAdm(); } else if (!SHEETS.length) showLock("読み込めなかった。通信できる場所でもう一度。"); });
     }).catch(ask);
-  } else { quizLoad(); papersLoad(); openFirst(); startAdm(); }
+  } else { quizLoad(); papersLoad(); flowLoad(); openFirst(); startAdm(); }
 })();
