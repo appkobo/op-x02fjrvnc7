@@ -447,8 +447,38 @@
               e.scrollLeft += ((mr.left + mr.width / 2) - (er.left + er.width / 2)) / (k || 1);
             }
           };
+          // シート側の検索が拾わない場所（開閉する項目の外にある表など）にある語は、絞り込みを解いてこちらで印を付ける
+          var unOwn = function () {
+            Array.prototype.forEach.call(d.querySelectorAll("#mw mark.opm"), function (x) { var p = x.parentNode; x.replaceWith(d.createTextNode(x.textContent)); if (p) p.normalize(); });
+          };
+          var ownFind = function (v) {
+            var lv = v.toLowerCase(), root = d.getElementById("mw"); if (!root || !lv) return;
+            var hit = function () {
+              var tw = d.createTreeWalker(root, w.NodeFilter.SHOW_TEXT), r = [], t;
+              while ((t = tw.nextNode())) { if (t.data.toLowerCase().indexOf(lv) >= 0 && !(t.parentElement && t.parentElement.closest("script,style,.wtools"))) r.push(t); }
+              return r;
+            };
+            if (!hit().length) return;          // どこにもなければ、シート側の「該当なし」の表示のままにする
+            q.value = ""; q.dispatchEvent(new Event("input", { bubbles: true })); q.value = v;     // 絞り込みを解く（本文が作り直されるので、探し直す）
+            var ns = hit();
+            ns.forEach(function (t) {
+              var f = d.createDocumentFragment(), low = t.data.toLowerCase(), i = 0, j;
+              while ((j = low.indexOf(lv, i)) >= 0) {
+                f.appendChild(d.createTextNode(t.data.slice(i, j)));
+                var mk = d.createElement("mark"); mk.className = "opm"; mk.textContent = t.data.slice(j, j + v.length); f.appendChild(mk); i = j + v.length;
+              }
+              f.appendChild(d.createTextNode(t.data.slice(i)));
+              var par = t.parentElement; t.replaceWith(f);
+              for (var e = par; e && e !== root; e = e.parentElement) {     // 閉じている項目の中なら開く
+                if (e.classList.contains("wclosed")) { e.classList.remove("wclosed"); var wh = e.querySelector(":scope>.wh"); if (wh) wh.setAttribute("aria-expanded", "true"); }
+                if (e.tagName === "DETAILS") e.open = true;
+              }
+            });
+            if (ns.length) { hitsEl.textContent = ns.length + "件"; var no = d.getElementById("none"); if (no) no.style.display = "none"; }
+          };
           var first = function () {       // 打ち終わってから最初のヒットへ。検索結果から開いたときは、選んだ場所に近いヒットへ
             var m = marks(), k = 0;
+            if (!m.length && q.value.trim()) { ownFind(q.value.trim()); m = marks(); }
             if (want) {
               for (var j = 0; j < m.length; j++) {
                 var bl = m[j].closest("td,th,li,p,dd,dt,h2,h3,h4,summary,div") || m[j].parentNode;
@@ -458,7 +488,7 @@
             }
             go(k);
           };
-          q.addEventListener("input", function () { fi = -1; nv.hidden = true; clearTimeout(ft); if (q.value.trim()) ft = setTimeout(function () { if (cur === my) first(); }, 450); });
+          q.addEventListener("input", function () { unOwn(); fi = -1; nv.hidden = true; clearTimeout(ft); if (q.value.trim()) ft = setTimeout(function () { if (cur === my) first(); }, 450); });
           q.addEventListener("keydown", function (e) { if (e.key !== "Enter") return; e.preventDefault(); clearTimeout(ft); if (fi < 0) first(); else go(fi + (e.shiftKey ? -1 : 1)); });
           nv.addEventListener("click", function (e) { e.stopPropagation();    // 表の整え直し（横の位置が先頭に戻る）を起こさない
             var b = e.target.closest("button"); if (!b) return; clearTimeout(ft); if (fi < 0) first(); else go(fi + (+b.dataset.d)); });
