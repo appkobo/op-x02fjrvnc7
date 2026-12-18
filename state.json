@@ -297,6 +297,21 @@
    "enc": "s",
    "qok": false,
    "fok": false
+  },
+  "x99448d": {
+   "driveId": null,
+   "modified": null,
+   "name": "心房細動",
+   "scope": "pub",
+   "fid": "3e2545a385d93009",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "src": "html",
+   "hsrc": "e3d74347d8c8",
+   "link": "4RPP73UdWfXxjVf6Lh9ck4",
+   "enc": "s",
+   "qok": false,
+   "fok": false
   }
  },
  "phash": "c16fcfd90a9c",
