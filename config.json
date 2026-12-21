@@ -296,6 +296,17 @@
    "exclude": []
   },
   {
+   "id": "xece23b",
+   "cat": "kan",
+   "name": "CD腸炎",
+   "sub": "",
+   "theme": "CD腸炎",
+   "match": [
+    "CD腸炎"
+   ],
+   "exclude": []
+  },
+  {
    "id": "ha",
    "cat": "shin",
    "name": "頭痛",
