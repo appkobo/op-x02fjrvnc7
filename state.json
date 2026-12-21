@@ -12,7 +12,8 @@
    "link": "78UM9fDbXskRY95EqhmVUM",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "96b30a498a"
   },
   "aki": {
    "driveId": "1eQTREh-z5MqSPP4Rokpb3Bn4d3P55Jgv",
@@ -26,7 +27,8 @@
    "link": "2AHrWZ3RXUP1dk5FCM1CJN",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "56b9a32342"
   },
   "pna": {
    "driveId": "1a5AiOMqDTz123R6kh-oc7pyHaNGFWQ50",
@@ -40,7 +42,8 @@
    "link": "KLMpjtZhx3y3qFTf6TZeHm",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "94073b60f3"
   },
   "uti": {
    "driveId": "1PGdAHPuRANAfLxtip8yYrCSp9jzXI6yR",
@@ -54,7 +57,8 @@
    "link": "SGDkKRUuwL77ScPVNkKhzd",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "1e12bb9aa6"
   },
   "hu": {
    "driveId": "1d0w-n2xJjI_x4o5Z2RSnGZnEqo5JvNx1",
@@ -68,7 +72,8 @@
    "link": "VnfDjDdhWruAFt4LKDNaz9",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "090b02519f"
   },
   "ha": {
    "driveId": "1vzdOjAXAk6itoGkQ5ShYnVQe0CDKWMZ-",
@@ -82,7 +87,8 @@
    "link": "36svKmSyt5cMTU1G67Piiy",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "5580f19c9d"
   },
   "an": {
    "driveId": "1RP6aBBXAp4Iamyfm1HddvrVASXfaltGj",
@@ -96,7 +102,8 @@
    "link": "J8RBq5hxWG6oGB8T6W5oHa",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "90e3b24faa"
   },
   "flow": {
    "driveId": "1XdPF39aWdTjAWvuRz2UWEOobgXsP_BUL",
@@ -110,7 +117,8 @@
    "link": "JQYtdK2sAge9VrS4e1f97i",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "733063e77c"
   },
   "ckd": {
    "driveId": "1nZeZuqQKUfRsYzFarpflKhXLAC06PUrJ",
@@ -124,7 +132,8 @@
    "link": "QBL5waikP36wpTyzEadPY1",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "c79c674e43"
   },
   "kca": {
    "driveId": "1JMNHP0bL_F8WiIYU-aQwVvjvmjY0Mkiu",
@@ -138,7 +147,8 @@
    "link": "LnCmeCvUXJGFCz1H1C6hau",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "78f79d801c"
   },
   "na": {
    "driveId": "1hMhBZ75RZ-0rkGSY_t9elO38gfGh6O9M",
@@ -152,7 +162,8 @@
    "link": "DcDwJ8oiaNNj2uRbUGro4A",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "a95aca232e"
   },
   "vol": {
    "driveId": "1O9MxEfgbYwrjtyTSlWzk-pdLmT8biV4W",
@@ -166,7 +177,8 @@
    "link": "AG42W7uQmpMctgJM2TnSSQ",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "225829ce3a"
   },
   "ie": {
    "driveId": "1Z7mQ4OBtGFxjEVm3SZ1pHPSwLwL48D69",
@@ -180,7 +192,8 @@
    "link": "2WzC7HKXfzuk2Ethow6u2m",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "6f7ebd807d"
   },
   "pleura": {
    "driveId": "1mHZ0S_icET8PXz6XKj9kYedsgpD1FjWw",
@@ -194,7 +207,8 @@
    "link": "EDLmQRnZ1dtLW6idpB2JPd",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "95d73b1a83"
   },
   "dem": {
    "driveId": "1NooINvPR_Jy0sIZKsNRIMq7RR6WrxBFD",
@@ -208,7 +222,8 @@
    "link": "1teKW5Aeskisnor2oxaVRf",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "74798c2ecf"
   },
   "crbsi": {
    "driveId": "14-6ehAIdCQzdONiG4wels3bKReAkUSa6",
@@ -222,21 +237,23 @@
    "link": "QgSzwA4mMZDus13EsAEEg1",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "bddfe27c75"
   },
   "x154842": {
    "driveId": "17htgz8EPXRBVtEW1ksPsvgEMB-B1Vrr2",
    "modified": "2026-11-29T13:02:48.773Z",
    "name": "薬剤耐性菌",
    "scope": "pub",
-   "fid": "ebc13a61d25c229e",
+   "fid": "6d16b61f3f6b5a46",
    "fmt": 2,
    "kid": "b8d68f4d969a",
    "hsrc": "ba70658910d0",
    "link": "2Q9QW1hjpQUd7bhY5iUczM",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "2d77f45821"
   },
   "ward": {
    "driveId": null,
@@ -251,14 +268,15 @@
    "link": "JzuN9KyqpVro5U6Wc6kVKf",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "57d160baa5"
   },
   "x5715c4": {
    "driveId": null,
    "modified": null,
    "name": "本態性振戦",
    "scope": "pub",
-   "fid": "37cdcddd1be6ab30",
+   "fid": "e88da234d8593ad5",
    "fmt": 2,
    "kid": "b8d68f4d969a",
    "src": "html",
@@ -266,14 +284,15 @@
    "link": "L7Cuc2ThxWhxcR5ntXhjZP",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "c3d281e8d9"
   },
   "xa8c743": {
    "driveId": null,
    "modified": null,
    "name": "てんかん",
    "scope": "pub",
-   "fid": "bd090bfe539137d8",
+   "fid": "8ab802936da72c7b",
    "fmt": 2,
    "kid": "b8d68f4d969a",
    "src": "html",
@@ -281,14 +300,15 @@
    "link": "3iTM1WwYucSCeZHVp4CcCF",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "02dc0c51d3"
   },
   "xece23b": {
    "driveId": null,
    "modified": null,
    "name": "CD腸炎",
    "scope": "pub",
-   "fid": "6b3b433e8599a2d4",
+   "fid": "86c883725b4fe25d",
    "fmt": 2,
    "kid": "b8d68f4d969a",
    "src": "html",
@@ -296,7 +316,8 @@
    "link": "46bWskXc3VWqttHoeFFXuJ",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "da70911015"
   },
   "x99448d": {
    "driveId": null,
@@ -311,7 +332,24 @@
    "link": "4RPP73UdWfXxjVf6Lh9ck4",
    "enc": "s",
    "qok": false,
-   "fok": false
+   "fok": false,
+   "mh": "26d4eab956"
+  },
+  "x17f3c4": {
+   "driveId": null,
+   "modified": null,
+   "name": "胆管炎・胆嚢炎",
+   "scope": "pub",
+   "fid": "f62fbf2ee03456ed",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "src": "html",
+   "hsrc": "faa98d07c245",
+   "link": "SSRKMHM46ppqujMCybs4xz",
+   "enc": "s",
+   "qok": false,
+   "fok": false,
+   "mh": "6eaf68256b"
   }
  },
  "phash": "c16fcfd90a9c",
