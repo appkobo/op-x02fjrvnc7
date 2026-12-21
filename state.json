@@ -324,7 +324,7 @@
    "modified": null,
    "name": "心房細動",
    "scope": "pub",
-   "fid": "6a757e4628152185",
+   "fid": "19229b58d7206417",
    "fmt": 2,
    "kid": "b8d68f4d969a",
    "src": "html",
@@ -333,14 +333,14 @@
    "enc": "s",
    "qok": false,
    "fok": false,
-   "mh": "26d4eab956"
+   "mh": "6ac33a8f4e"
   },
   "x17f3c4": {
    "driveId": null,
    "modified": null,
    "name": "胆管炎・胆嚢炎",
    "scope": "pub",
-   "fid": "f62fbf2ee03456ed",
+   "fid": "ab5a0676415fc66c",
    "fmt": 2,
    "kid": "b8d68f4d969a",
    "src": "html",
@@ -349,7 +349,7 @@
    "enc": "s",
    "qok": false,
    "fok": false,
-   "mh": "6eaf68256b"
+   "mh": "ba87226083"
   }
  },
  "phash": "c16fcfd90a9c",
@@ -416,6 +416,6 @@
   "2026-12-07-endo",
   "2026-12-08-gp"
  ],
- "chash": "1dbc410573a6",
+ "chash": "b121127c9c4a",
  "ahash": "37b4cc7db4da"
 }
