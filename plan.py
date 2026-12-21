@@ -15,7 +15,7 @@ HTML版    : 1回目の実行で「changed: FETCH」と取り込むページの�
             鍵（keys.json）が未登録のあいだは、管理者の行はどこにも出さない。
 """
 import sys, os, re, json, hashlib, datetime, zoneinfo, secrets
-KEEP = ["driveId", "modified", "name", "scope", "fid", "fmt", "kid", "src", "hsrc", "link", "enc", "qok", "fok"]   # state.json に残す項目
+KEEP = ["driveId", "modified", "name", "scope", "fid", "fmt", "kid", "src", "hsrc", "link", "enc", "qok", "fok", "mh"]   # state.json に残す項目
 ADM_FMT = 2   # 管理者のみのシートの保存形式。変えたら全部を暗号化し直す
 HERE = os.path.dirname(os.path.abspath(__file__))
 J = lambda n: os.path.join(HERE, n)
@@ -105,6 +105,11 @@ def make(rows_p, drive_p, fetched=False):
         if enc:
             same = same and old.get("enc") == enc and old.get("fmt") == ADM_FMT and old.get("kid") == k and bool(old.get("fid"))
             e["enc"], e["fmt"], e["kid"] = enc, ADM_FMT, k
+            # 分類・名前・補足は暗号化したファイルの中に入っている。中身が同じでも、ここが変われば作り直す
+            # （前の記録に mh がないとき：自動で番号が付いたシートは「その他」で作られているので、いま「その他」でなければ作り直す）
+            e["mh"] = hashlib.sha1(json.dumps([s["cat"], s["name"], s["sub"]], ensure_ascii=False).encode()).hexdigest()[:10]
+            if same and old.get("mh", None if (s["id"].startswith("x") and s["cat"] != "etc") else e["mh"]) != e["mh"]:
+                same = False; e["quiet"] = True      # 中身は変わっていないので、お知らせには「更新」と出さない
             e["fid"] = old["fid"] if same else secrets.token_hex(8)   # 置き場所の名前。中身が変わるたびに新しくする
         else:
             same = same and not old.get("enc")
@@ -113,6 +118,7 @@ def make(rows_p, drive_p, fetched=False):
             if not f:      # HTML版だけのシートを作り直す必要があるのに、HTML版が手元にない
                 if old and old.get("scope", "pub") == sc and old.get("enc") == enc and (not enc or old.get("kid") == k):
                     e = dict(e, **{x: old[x] for x in KEEP if x in old}); e["action"] = "keep"   # 公開中のものをそのまま残す
+                    if "mh" not in old: e.pop("mh", None)    # 作り直せなかったので、次の回にもう一度試す
                 else:
                     continue
             else:
@@ -197,7 +203,7 @@ def news(plan_p):
     # Newsは誰でも見られる。管理者のみのシートの名前は書かない
     P = [e for e in plan["publish"] if e.get("scope", "pub") == "pub"]
     add = [e["name"] for e in P if e["action"] == "add" or (e["action"] == "update" and e.get("was") == "adm")]
-    upd = [e["name"] for e in P if e["action"] == "update" and e.get("was") != "adm"]
+    upd = [e["name"] for e in P if e["action"] == "update" and e.get("was") != "adm" and not e.get("quiet")]
     rem = [e["name"] for e in plan["remove"] if e.get("scope", "pub") == "pub"]
     hid = [e["name"] for e in plan["publish"] if e.get("scope") == "adm" and e.get("was") == "pub"]
     new = []
