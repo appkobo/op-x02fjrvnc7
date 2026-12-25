@@ -15,6 +15,21 @@
    "fok": false,
    "mh": "96b30a498a"
   },
+  "hf": {
+   "driveId": "1kVeu1h5Dnj4nGSxOZ8pZYZc5Fj0Thhgo",
+   "modified": "2026-11-23T22:44:34.242Z",
+   "name": "心不全",
+   "scope": "pub",
+   "fid": "78a32be409b3ae5c",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "hsrc": "da273d9347bb",
+   "link": "2y5c9CuBrav1vNoLt8UyYy",
+   "enc": "s",
+   "qok": false,
+   "fok": false,
+   "mh": "c5b9019ae2"
+  },
   "aki": {
    "driveId": "1eQTREh-z5MqSPP4Rokpb3Bn4d3P55Jgv",
    "modified": "2026-11-23T22:44:12.500Z",
