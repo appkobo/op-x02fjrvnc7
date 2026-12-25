@@ -381,6 +381,22 @@
    "qok": false,
    "fok": false,
    "mh": "1a554238d7"
+  },
+  "x026935": {
+   "driveId": null,
+   "modified": null,
+   "name": "副腎不全/副腎クリーゼ",
+   "scope": "pub",
+   "fid": "8318cf017c6ef82c",
+   "fmt": 2,
+   "kid": "b8d68f4d969a",
+   "src": "html",
+   "hsrc": "2a2c6d903809",
+   "link": "A7MNJFjErjzwvavjmW2nZq",
+   "enc": "s",
+   "qok": false,
+   "fok": false,
+   "mh": "79b5336e52"
   }
  },
  "phash": "c16fcfd90a9c",
