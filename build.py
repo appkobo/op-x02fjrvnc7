@@ -91,6 +91,8 @@ def clean_html(hs):
     """取り込んだHTML版をサイト用に整える。載せられない形なら None"""
     hs = re.sub(r'<link[^>]*fonts\.(?:googleapis|gstatic)\.com[^>]*>', "", hs)      # 外部の書体は読み込まない（圏外でも待たされない）
     hs = hs.replace("<head>", '<head><meta name="robots" content="noindex, nofollow">', 1)
+    # ほかのシートの元のアーティファクトへのリンクは、本人しか開けない。リンクを外して文字だけ残す
+    hs = re.sub(r'<a\b[^>]*href\s*=\s*["\']https://claude\.ai/(?:code/)?artifact/[^"\']*["\'][^>]*>(.*?)</a>', r"\1", hs, flags=re.S)
     if re.search(r'(?:src|href)\s*=\s*["\'](?!#|data:)', hs) or 'id="mw"' not in hs:   # 外部ファイルを参照するものは使わない
         return None
     return hs

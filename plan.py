@@ -33,6 +33,7 @@ def html_check(path):
     """取り込んだHTML版が載せられる形か。だめなら理由を返す"""
     s = open(path, encoding="utf-8", errors="replace").read()
     s = re.sub(r'<link[^>]*fonts\.(?:googleapis|gstatic)\.com[^>]*>', "", s)
+    s = re.sub(r'<a\b[^>]*href\s*=\s*["\']https://claude\.ai/(?:code/)?artifact/[^"\']*["\'][^>]*>(.*?)</a>', r"\1", s, flags=re.S)   # ほかのシートのアーティファクトへのリンクは、組み立てで外す（build.py clean_html）
     if 'id="mw"' not in s or "wtop" not in s: return "one-pagerのHTML版の形ではない"
     if re.search(r'(?:src|href)\s*=\s*["\'](?!#|data:)', s): return "外部のファイルを参照している"
     if len(s) < 2000: return "中身が短すぎる"
